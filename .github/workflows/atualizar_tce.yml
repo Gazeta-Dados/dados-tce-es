@@ -1,49 +1,41 @@
-name: Robô TCE-ES (JSON + Prints 2026)
+name: Robô TCE-ES Previdência (RPPS + Atuarial)
 
 on:
   schedule:
-    - cron: '0 9 5 * *'
+    - cron: '0 11 12 * *'
 
   workflow_dispatch:
     inputs:
       modo_execucao:
-        description: 'Qual escopo você quer coletar?'
+        description: 'Modo de execução'
         required: true
-        default: 'historico_completo'
+        default: 'teste_rapido'
         type: choice
         options:
           - teste_rapido
-          - historico_completo
           - mensal
+          - historico_completo
           - apenas_tabular
       bloco:
-        description: 'Qual bloco de municípios rodar (se histórico completo)?'
+        description: 'Bloco de entes (usado em historico_completo)'
         required: true
-        default: '1'
+        default: 'estado'
         type: choice
         options:
-          - '1'
-          - '2'
-          - '3'
-          - '4'
-          - '5'
-          - '6'
-          - '7'
-          - '8'
-          - 'todos'
-      gerar_prints:
-        description: 'Gerar prints de 2026 para a revista impressa?'
-        required: true
-        default: true
-        type: boolean
+          - estado
+          - mun_1
+          - mun_2
+          - mun_3
+          - mun_4
+          - todos
 
 permissions:
   contents: write
 
 jobs:
-  coletar_json:
+  coletar_previdencia_tce:
     runs-on: ubuntu-latest
-    timeout-minutes: 360
+    timeout-minutes: 120
 
     steps:
       - name: 1. Baixar repositório
@@ -54,34 +46,23 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: 3. Instalar Playwright e Chromium
+      - name: 3. Instalar dependências e Chromium
         run: |
           pip install playwright
           playwright install chromium
           playwright install-deps chromium
 
-      - name: 4. Executar o Robô Coletor (JSON)
+      - name: 4. Executar Coletor TCE-ES Previdência
         env:
           MODO_EXECUCAO: ${{ github.event_name == 'schedule' && 'mensal' || inputs.modo_execucao }}
-          BLOCO: ${{ github.event_name == 'schedule' && 'todos' || inputs.bloco }}
-          GERAR_PRINTS: ${{ github.event_name == 'schedule' && 'false' || inputs.gerar_prints }}
-        run: |
-          python coletor_tce.py
-          python coletor_es_detalhado.py
+          BLOCO: ${{ github.event_name == 'schedule' && 'estado' || inputs.bloco }}
+        run: python coletor_tce_previdencia.py
 
-      - name: 5. Pacote de Prints de 2026 (Para Revista Impressa)
-        if: ${{ github.event_name == 'workflow_dispatch' && inputs.gerar_prints == true }}
-        uses: actions/upload-artifact@v6
-        with:
-          name: prints-tce-es-2026-bloco-${{ inputs.bloco }}
-          path: prints_edicao_impressa/
-          retention-days: 90
-
-      - name: 6. Salvar JSONs atualizados no repositório
+      - name: 5. Salvar JSONs e CSVs atualizados no repositório
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
-          git config --local user.name "Robô TCE-ES"
+          git config --local user.name "Robô TCE-ES Previdência"
           git pull --rebase origin ${{ github.ref_name }} || true
-          git add dados/
-          git diff --staged --quiet || git commit -m "📊 Atualização JSON TCE-ES (Bloco ${{ inputs.bloco }}) ($(date +'%Y-%m-%d'))"
+          git add dados/previdencia_ug_bruto.json dados/previdencia_ug_tabular.json dados/previdencia_ug_tabular.csv
+          git diff --staged --quiet || git commit -m "🏦 Atualização Previdência TCE-ES ($(date +'%Y-%m-%d'))"
           git push
