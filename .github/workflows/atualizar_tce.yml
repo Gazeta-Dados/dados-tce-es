@@ -1,19 +1,29 @@
-name: Robô TCE-ES Previdência (RPPS + Atuarial)
+name: TCE-ES (Finanças do ES + Previdência)
 
 on:
   schedule:
-    - cron: '0 11 12 * *'
+    - cron: '0 10 10 * *'
 
   workflow_dispatch:
     inputs:
+      coletor:
+        description: 'Qual coletor executar'
+        required: true
+        default: 'todos'
+        type: choice
+        options:
+          - todos
+          - principal
+          - detalhado
+          - previdencia
       modo_execucao:
         description: 'Modo de execução'
         required: true
-        default: 'teste_rapido'
+        default: 'mensal'
         type: choice
         options:
-          - teste_rapido
           - mensal
+          - teste_rapido
           - historico_completo
           - apenas_tabular
       bloco:
@@ -33,9 +43,9 @@ permissions:
   contents: write
 
 jobs:
-  coletar_previdencia_tce:
+  coletar_tce_es:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 180
 
     steps:
       - name: 1. Baixar repositório
@@ -52,17 +62,32 @@ jobs:
           playwright install chromium
           playwright install-deps chromium
 
-      - name: 4. Executar Coletor TCE-ES Previdência
+      - name: 4. Executar Coletor Principal TCE-ES
+        if: ${{ github.event_name == 'schedule' || inputs.coletor == 'todos' || inputs.coletor == 'principal' }}
+        env:
+          MODO_EXECUCAO: ${{ github.event_name == 'schedule' && 'mensal' || inputs.modo_execucao }}
+          BLOCO: ${{ github.event_name == 'schedule' && 'todos' || inputs.bloco }}
+        run: python coletor_tce.py
+
+      - name: 5. Executar Coletor Detalhado (Mensal + Funções)
+        if: ${{ github.event_name == 'schedule' || inputs.coletor == 'todos' || inputs.coletor == 'detalhado' }}
+        env:
+          MODO_EXECUCAO: ${{ github.event_name == 'schedule' && 'mensal' || inputs.modo_execucao }}
+          BLOCO: ${{ github.event_name == 'schedule' && 'todos' || inputs.bloco }}
+        run: python coletor_es_detalhado.py
+
+      - name: 6. Executar Coletor Previdência (RPPS + Atuarial)
+        if: ${{ github.event_name == 'schedule' || inputs.coletor == 'todos' || inputs.coletor == 'previdencia' }}
         env:
           MODO_EXECUCAO: ${{ github.event_name == 'schedule' && 'mensal' || inputs.modo_execucao }}
           BLOCO: ${{ github.event_name == 'schedule' && 'estado' || inputs.bloco }}
         run: python coletor_tce_previdencia.py
 
-      - name: 5. Salvar JSONs e CSVs atualizados no repositório
+      - name: 7. Salvar JSONs e CSVs atualizados no repositório
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
-          git config --local user.name "Robô TCE-ES Previdência"
+          git config --local user.name "Robô TCE-ES"
           git pull --rebase origin ${{ github.ref_name }} || true
-          git add dados/previdencia_ug_bruto.json dados/previdencia_ug_tabular.json dados/previdencia_ug_tabular.csv
-          git diff --staged --quiet || git commit -m "🏦 Atualização Previdência TCE-ES ($(date +'%Y-%m-%d'))"
+          git add dados/
+          git diff --staged --quiet || git commit -m "📊 Atualização TCE-ES (Finanças do ES + Previdência) ($(date +'%Y-%m-%d'))"
           git push
