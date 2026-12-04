@@ -14,7 +14,6 @@ ANO_ATUAL = datetime.now().year
 PASTA_DADOS = "dados"
 os.makedirs(PASTA_DADOS, exist_ok=True)
 
-# Arquivos separados por tema: Execução Mensal, Despesas por Função e Previdência
 ARQUIVO_BRUTO_ANTIGO = os.path.join(PASTA_DADOS, "es_mensal_previdencia_bruto.json")
 
 ARQUIVO_BRUTO_MENSAL = os.path.join(PASTA_DADOS, "execucao_mensal_bruto.json")
@@ -23,10 +22,6 @@ ARQUIVO_TABULAR_MENSAL_CSV = os.path.join(PASTA_DADOS, "execucao_mensal_tabular.
 
 ARQUIVO_TABULAR_FUNCOES_JSON = os.path.join(PASTA_DADOS, "despesas_funcoes_tabular.json")
 ARQUIVO_TABULAR_FUNCOES_CSV = os.path.join(PASTA_DADOS, "despesas_funcoes_tabular.csv")
-
-ARQUIVO_BRUTO_PREV = os.path.join(PASTA_DADOS, "previdencia_bruto.json")
-ARQUIVO_TABULAR_PREV_JSON = os.path.join(PASTA_DADOS, "previdencia_tabular.json")
-ARQUIVO_TABULAR_PREV_CSV = os.path.join(PASTA_DADOS, "previdencia_tabular.csv")
 
 MUNICIPIOS_ES_IBGE = [
     ("3200102", "Afonso Cláudio"), ("3200169", "Água Doce do Norte"), ("3200136", "Águia Branca"),
@@ -62,10 +57,6 @@ MUNICIPIOS_ES = [nome for _, nome in MUNICIPIOS_ES_IBGE]
 ROTAS_MENSAL = {
     "receitas": "gestaoOrcamentaria/receitas",
     "despesas": "gestaoOrcamentaria/despesas",
-}
-
-ROTAS_PREVIDENCIA = {
-    "previdencia": "gestaoFiscal/previdencia",
 }
 
 MESES_MAP = {
@@ -108,26 +99,25 @@ def to_mi(valor):
         return None
 
 
-def carregar_base_tema(caminho_novo, caminho_antigo=None, chaves_filtro=None):
-    if os.path.exists(caminho_novo):
-        with open(caminho_novo, "r", encoding="utf-8") as f:
+def carregar_base_mensal():
+    if os.path.exists(ARQUIVO_BRUTO_MENSAL):
+        with open(ARQUIVO_BRUTO_MENSAL, "r", encoding="utf-8") as f:
             return json.load(f)
 
     base = {"ultima_atualizacao": "", "entes": {}}
-    if caminho_antigo and os.path.exists(caminho_antigo):
-        with open(caminho_antigo, "r", encoding="utf-8") as f:
+    chaves_filtro = set(ROTAS_MENSAL.keys())
+
+    if os.path.exists(ARQUIVO_BRUTO_ANTIGO):
+        with open(ARQUIVO_BRUTO_ANTIGO, "r", encoding="utf-8") as f:
             antigo = json.load(f)
 
         if "entes" in antigo:
             for slug, ent in antigo.get("entes", {}).items():
                 anos_filtrados = {}
                 for ano_str, secoes in ent.get("anos", {}).items():
-                    if chaves_filtro:
-                        sub = {k: v for k, v in secoes.items() if k in chaves_filtro}
-                        if sub:
-                            anos_filtrados[ano_str] = sub
-                    else:
-                        anos_filtrados[ano_str] = secoes
+                    sub = {k: v for k, v in secoes.items() if k in chaves_filtro}
+                    if sub:
+                        anos_filtrados[ano_str] = sub
                 if anos_filtrados:
                     base["entes"][slug] = {
                         "nome": ent.get("nome", slug),
@@ -137,12 +127,9 @@ def carregar_base_tema(caminho_novo, caminho_antigo=None, chaves_filtro=None):
         elif "anos" in antigo:
             anos_filtrados = {}
             for ano_str, secoes in antigo.get("anos", {}).items():
-                if chaves_filtro:
-                    sub = {k: v for k, v in secoes.items() if k in chaves_filtro}
-                    if sub:
-                        anos_filtrados[ano_str] = sub
-                else:
-                    anos_filtrados[ano_str] = secoes
+                sub = {k: v for k, v in secoes.items() if k in chaves_filtro}
+                if sub:
+                    anos_filtrados[ano_str] = sub
             if anos_filtrados:
                 base["entes"]["estado-es"] = {
                     "nome": "Espírito Santo",
@@ -324,7 +311,6 @@ def exportar_mensal(base_mensal):
                             if m_num and idx_real is not None and len(vals) > idx_real:
                                 meses_dict[m_num]["receita_realizada_acumulada_mi"] = to_mi(vals[idx_real])
 
-            # Multiseries de receitas/despesas aparece tanto em receitas quanto em despesas
             for origem_secao in ("despesas", "receitas"):
                 api_origem = secoes.get(origem_secao, {}).get("series_api", {})
                 for ep, payload in api_origem.items():
@@ -386,7 +372,6 @@ def exportar_despesas_funcoes(base_mensal):
             ano_int = int(ano_str)
             desp_api = secoes.get("despesas", {}).get("series_api", {})
 
-            # 1. Maiores despesas liquidadas por função (quadro principal)
             maiores = desp_api.get("EstadoControllers_Despesa_GetMaioresDespesasLiquidadasPorFuncao", [])
             if isinstance(maiores, list):
                 for item in maiores:
@@ -404,7 +389,6 @@ def exportar_despesas_funcoes(base_mensal):
                             "valor_liquidado_mi": to_mi(item.get("value")),
                         })
 
-            # 2. Classificação funcional completa (função + subfunções)
             treemap = desp_api.get("EstadoControllers_Despesa_GetTreemapDespesaLiquidadaPorClassificacaoFuncional", [])
             if isinstance(treemap, list):
                 for fn in treemap:
@@ -450,70 +434,13 @@ def exportar_despesas_funcoes(base_mensal):
     print(f"[DESPESAS POR FUNÇÃO] {len(linhas_funcoes)} linhas salvas em {ARQUIVO_TABULAR_FUNCOES_CSV}.")
 
 
-def exportar_previdencia(base_prev):
-    linhas_prev = []
-
-    for slug, ent in sorted(base_prev.get("entes", {}).items()):
-        nome = ent.get("nome", slug)
-        tipo = ent.get("tipo", "Estado" if slug == "estado-es" else "Município")
-        ibge = MAPA_SLUG_IBGE.get(slug, "")
-
-        for ano_str, secoes in sorted(ent.get("anos", {}).items()):
-            ano_int = int(ano_str)
-            prev_sec = secoes.get("previdencia", {})
-            prev_api = prev_sec.get("series_api", {})
-            url_fonte = prev_sec.get("url_fonte", "")
-
-            for ep, payload in prev_api.items():
-                if "GetEvolucaoMensal" in ep and isinstance(payload, dict):
-                    labels = [str(l).lower() for l in payload.get("labels", [])]
-                    idx_prev = next((i for i, l in enumerate(labels) if "prev" in l), None)
-                    idx_real = next((i for i, l in enumerate(labels) if "real" in l), None)
-                    for s in payload.get("series", []):
-                        m_num = normalizar_mes(s.get("name"))
-                        vals = s.get("values", [])
-                        if m_num:
-                            linhas_prev.append({
-                                "codigo_ibge": ibge,
-                                "ente": nome,
-                                "tipo": tipo,
-                                "ano": ano_int,
-                                "mes_num": m_num,
-                                "mes": MESES_NOME[m_num],
-                                "serie": ep,
-                                "previsto_mi": to_mi(vals[idx_prev]) if idx_prev is not None and len(vals) > idx_prev else None,
-                                "realizado_mi": to_mi(vals[idx_real]) if idx_real is not None and len(vals) > idx_real else None,
-                                "url_fonte": url_fonte,
-                            })
-
-    with open(ARQUIVO_TABULAR_PREV_JSON, "w", encoding="utf-8") as f:
-        json.dump(linhas_prev, f, ensure_ascii=False, indent=2)
-    if linhas_prev:
-        with open(ARQUIVO_TABULAR_PREV_CSV, "w", encoding="utf-8-sig", newline="") as f:
-            writer = csv.DictWriter(f, fieldnames=list(linhas_prev[0].keys()), delimiter=",")
-            writer.writeheader()
-            writer.writerows(linhas_prev)
-
-    print(f"[PREVIDÊNCIA] {len(linhas_prev)} linhas salvas em {ARQUIVO_TABULAR_PREV_CSV}.")
-
-
 async def main():
-    base_mensal = carregar_base_tema(
-        ARQUIVO_BRUTO_MENSAL,
-        caminho_antigo=ARQUIVO_BRUTO_ANTIGO,
-        chaves_filtro=set(ROTAS_MENSAL.keys())
-    )
-    base_prev = carregar_base_tema(
-        ARQUIVO_BRUTO_PREV,
-        caminho_antigo=ARQUIVO_BRUTO_ANTIGO,
-        chaves_filtro=set(ROTAS_PREVIDENCIA.keys())
-    )
+    base_mensal = carregar_base_mensal()
 
     if MODO_EXECUCAO == "apenas_tabular":
-        print(f"[MODO APENAS_TABULAR] Gerando arquivos tabulares a partir de {ARQUIVO_BRUTO_MENSAL} e {ARQUIVO_BRUTO_PREV}...")
+        print(f"[MODO APENAS_TABULAR] Gerando arquivos tabulares a partir de {ARQUIVO_BRUTO_MENSAL}...")
         exportar_mensal(base_mensal)
         exportar_despesas_funcoes(base_mensal)
-        exportar_previdencia(base_prev)
         return
 
     entes_alvo, anos_alvo = definir_escopo()
@@ -533,35 +460,24 @@ async def main():
             for tipo_ente, nome_ente, slug_ente in entes_alvo:
                 if slug_ente not in base_mensal["entes"]:
                     base_mensal["entes"][slug_ente] = {"nome": nome_ente, "tipo": tipo_ente, "anos": {}}
-                if slug_ente not in base_prev["entes"]:
-                    base_prev["entes"][slug_ente] = {"nome": nome_ente, "tipo": tipo_ente, "anos": {}}
 
                 for ano in anos_alvo:
                     ano_str = str(ano)
                     if ano_str not in base_mensal["entes"][slug_ente]["anos"]:
                         base_mensal["entes"][slug_ente]["anos"][ano_str] = {}
-                    if ano_str not in base_prev["entes"][slug_ente]["anos"]:
-                        base_prev["entes"][slug_ente]["anos"][ano_str] = {}
 
                     for chave, rota in ROTAS_MENSAL.items():
                         dados_rota = await coletar_rota_api(context, tipo_ente, slug_ente, ano, chave, rota)
                         base_mensal["entes"][slug_ente]["anos"][ano_str][chave] = dados_rota
 
-                    for chave, rota in ROTAS_PREVIDENCIA.items():
-                        dados_prev = await coletar_rota_api(context, tipo_ente, slug_ente, ano, chave, rota)
-                        base_prev["entes"][slug_ente]["anos"][ano_str][chave] = dados_prev
-
                 salvar_json(ARQUIVO_BRUTO_MENSAL, base_mensal)
-                salvar_json(ARQUIVO_BRUTO_PREV, base_prev)
         finally:
             await browser.close()
 
     salvar_json(ARQUIVO_BRUTO_MENSAL, base_mensal)
-    salvar_json(ARQUIVO_BRUTO_PREV, base_prev)
 
     exportar_mensal(base_mensal)
     exportar_despesas_funcoes(base_mensal)
-    exportar_previdencia(base_prev)
 
 
 if __name__ == "__main__":
