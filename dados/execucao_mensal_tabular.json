@@ -1682,13 +1682,13 @@
     "mes": "Out",
     "competencia": "Out/2026",
     "receita_prevista_mensal_mi": 2758.8332,
-    "receita_realizada_mensal_mi": 2796.4352,
+    "receita_realizada_mensal_mi": 2796.4729,
     "receita_prevista_acumulada_mi": 27588.3324,
-    "receita_realizada_acumulada_mi": 28610.5155,
-    "despesa_empenhada_mensal_mi": 1046.0133,
-    "despesa_liquidada_mensal_mi": 2683.4144,
-    "despesa_paga_mensal_mi": 2642.8758,
-    "despesa_corrente_mensal_mi": 2088.4443,
-    "despesa_capital_mensal_mi": 594.9701
+    "receita_realizada_acumulada_mi": 28610.5531,
+    "despesa_empenhada_mensal_mi": 1055.0268,
+    "despesa_liquidada_mensal_mi": 2696.337,
+    "despesa_paga_mensal_mi": 2652.7586,
+    "despesa_corrente_mensal_mi": 2101.3386,
+    "despesa_capital_mensal_mi": 594.9984
   }
 ]
