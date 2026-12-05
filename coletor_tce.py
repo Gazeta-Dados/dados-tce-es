@@ -178,6 +178,35 @@ def preencher_se_nulo(row, campo, valor):
         row[campo] = valor
 
 
+def to_mi_api(valor):
+    if valor is None:
+        return None
+    try:
+        return round(float(valor) / 1e6, 4)
+    except (ValueError, TypeError):
+        return None
+
+
+def classificar_funcao_campo(nome_ou_label, codigo=""):
+    cod = str(codigo or "").strip().zfill(2)
+    texto = unicodedata.normalize("NFD", str(nome_ou_label or "").lower())
+    texto = "".join(c for c in texto if unicodedata.category(c) != "Mn")
+
+    if cod == "12" or "educacao" in texto:
+        return "desp_func_educacao_mi"
+    if cod == "10" or "saude" in texto:
+        return "desp_func_saude_mi"
+    if cod == "04" or "administracao" in texto:
+        return "desp_func_administracao_mi"
+    if cod == "15" or "urbanismo" in texto:
+        return "desp_func_urbanismo_mi"
+    if cod == "08" or "assistencia social" in texto:
+        return "desp_func_assistencia_social_mi"
+    if "outras" in texto:
+        return "desp_func_outras_mi"
+    return None
+
+
 def extrair_pares_detalhes_com_contexto(detalhes, titulo_quadro=""):
     res = {}
     if not detalhes:
@@ -393,7 +422,8 @@ def exportar_tabular(base_consolidada):
                             elif c2 == "19":
                                 row["rec_outras_correntes_total_mi"] = v2_mi
 
-            for k_api, v_api in desp.get("series_api", {}).items():
+            desp_api = desp.get("series_api", {})
+            for k_api, v_api in desp_api.items():
                 if "GetSumarioLiquidada" in k_api and isinstance(v_api, dict):
                     if v_api.get("mediaMensal") is not None:
                         row["despesa_media_mensal_mi"] = round(float(v_api["mediaMensal"]) / 1e6, 4)
@@ -406,20 +436,41 @@ def exportar_tabular(base_consolidada):
                         row["despesa_ranking_mun"] = int(v_api["rankingMunicipal"])
                 elif "GetMaioresDespesasLiquidadasPorFuncao" in k_api and isinstance(v_api, list):
                     for item in v_api:
-                        nm = (item.get("name") or "").lower()
-                        val_mi = round(float(item.get("value", 0)) / 1e6, 4)
-                        if "educação" in nm:
-                            row["desp_func_educacao_mi"] = val_mi
-                        elif "saúde" in nm:
-                            row["desp_func_saude_mi"] = val_mi
-                        elif "administração" in nm:
-                            row["desp_func_administracao_mi"] = val_mi
-                        elif "urbanismo" in nm:
-                            row["desp_func_urbanismo_mi"] = val_mi
-                        elif "assistência social" in nm:
-                            row["desp_func_assistencia_social_mi"] = val_mi
-                        elif "outras" in nm:
-                            row["desp_func_outras_mi"] = val_mi
+                        if not isinstance(item, dict):
+                            continue
+                        campo_fn = classificar_funcao_campo(item.get("name"), item.get("codigo"))
+                        if campo_fn:
+                            val_mi = to_mi_api(item.get("value"))
+                            if val_mi is not None:
+                                row[campo_fn] = val_mi
+
+            # Fallback de funções no treemap funcional
+            treemap_fn = desp_api.get("EstadoControllers_Despesa_GetTreemapDespesaLiquidadaPorClassificacaoFuncional")
+            if isinstance(treemap_fn, list):
+                for fn_item in treemap_fn:
+                    if not isinstance(fn_item, dict):
+                        continue
+                    campo_fn = classificar_funcao_campo(fn_item.get("label") or fn_item.get("name"), fn_item.get("codigo"))
+                    if campo_fn and row[campo_fn] is None:
+                        val_mi = to_mi_api(fn_item.get("value"))
+                        if val_mi is not None:
+                            row[campo_fn] = val_mi
+
+            # Pessoal e encargos sociais (código '31') no treemap de natureza da despesa
+            treemap_nat = desp_api.get("EstadoControllers_Despesa_GetTreemapDespesaLiquidadaPorClassificacaoNatureza")
+            if isinstance(treemap_nat, list):
+                for n1 in treemap_nat:
+                    if not isinstance(n1, dict):
+                        continue
+                    if str(n1.get("codigo", "")).strip() == "31":
+                        val_31 = to_mi_api(n1.get("value"))
+                        if val_31 is not None:
+                            row["desp_pessoal_encargos_mi"] = val_31
+                    for n2 in n1.get("data", []) or []:
+                        if isinstance(n2, dict) and str(n2.get("codigo", "")).strip() == "31":
+                            val_31_n2 = to_mi_api(n2.get("value"))
+                            if val_31_n2 is not None and row["desp_pessoal_encargos_mi"] is None:
+                                row["desp_pessoal_encargos_mi"] = val_31_n2
 
             # 2. Quadros da Tela (todos os entes e anos)
             for q in (rec.get("quadros") or rec.get("quadros_extraidos_tela") or []):
@@ -614,6 +665,7 @@ def exportar_tabular(base_consolidada):
 
     print(f"[TABULAR] Gerados {ARQUIVO_JSON_TABULAR} e {ARQUIVO_CSV_TABULAR} com {len(linhas)} linhas.")
 
+
 async def coletar_pagina_json(context, tipo_ente, slug_ente, ano, chave_pagina, rota):
     tirar_print = GERAR_PRINTS and (ano == ANO_ATUAL)
 
@@ -626,7 +678,8 @@ async def coletar_pagina_json(context, tipo_ente, slug_ente, ano, chave_pagina, 
 
     resultado_pagina = {
         "url_fonte": url,
-        "quadros": []
+        "quadros": [],
+        "series_api": {}
     }
 
     if tirar_print:
@@ -635,6 +688,21 @@ async def coletar_pagina_json(context, tipo_ente, slug_ente, ano, chave_pagina, 
         resultado_pagina["print_auditoria"] = caminho_print
 
     page = await context.new_page()
+
+    async def on_response(response):
+        try:
+            req_url = response.url
+            if "/api/" in req_url and response.status == 200:
+                ct = response.headers.get("content-type", "")
+                if "application/json" in ct:
+                    body = await response.json()
+                    endpoint = req_url.split("/api/")[-1].split("?")[0].replace("/", "_")
+                    if "Settings_GetAll" not in endpoint:
+                        resultado_pagina["series_api"][endpoint] = body
+        except Exception:
+            pass
+
+    page.on("response", on_response)
 
     try:
         await page.goto(url, wait_until="domcontentloaded", timeout=60000)
@@ -701,7 +769,7 @@ async def coletar_pagina_json(context, tipo_ente, slug_ente, ano, chave_pagina, 
                     "metricas": metricas
                 })
 
-        print(f"   [OK] [{ano}] {slug_ente} | {chave_pagina}: {len(resultado_pagina['quadros'])} quadros limpos.")
+        print(f"   [OK] [{ano}] {slug_ente} | {chave_pagina}: {len(resultado_pagina['quadros'])} quadros limpos, {len(resultado_pagina['series_api'])} APIs.")
 
     except Exception as e:
         print(f"   [ERRO] {slug_ente} ({ano}) - {chave_pagina}: {e}")
@@ -709,6 +777,7 @@ async def coletar_pagina_json(context, tipo_ente, slug_ente, ano, chave_pagina, 
         await page.close()
 
     return resultado_pagina
+
 
 async def main():
     if os.path.exists(ARQUIVO_JSON_CONSOLIDADO):
@@ -808,7 +877,7 @@ async def main():
 
                 for chave_pagina, rota in PAGINAS_ALVO.items():
                     if not forcar_atualizacao_ano:
-                        if chave_pagina in dados_ano and dados_ano[chave_pagina].get("quadros"):
+                        if chave_pagina in dados_ano and dados_ano[chave_pagina].get("quadros") and dados_ano[chave_pagina].get("series_api"):
                             continue
 
                     dados_ano[chave_pagina] = await coletar_pagina_json(
@@ -829,6 +898,7 @@ async def main():
 
     exportar_tabular(base_consolidada)
     print(f"Concluido! Arquivos salvos em: {ARQUIVO_JSON_CONSOLIDADO}, {ARQUIVO_JSON_TABULAR} e {ARQUIVO_CSV_TABULAR}")
+
 
 if __name__ == "__main__":
     asyncio.run(main())
