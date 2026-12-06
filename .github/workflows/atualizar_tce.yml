@@ -60,32 +60,91 @@ jobs:
             git commit -m "chore(tce): dados bloco ${{ matrix.bloco }} [skip ci]" && git push && exit 0 || sleep 5
           done
 
-  coletar_detalhado_e_previdencia:
-    name: Detalhado (Mensal/Funções) e Previdência
+  coletar_detalhado:
+    name: Detalhado (Mensal/Funções) ${{ matrix.bloco }}
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        bloco: ["estado", "mun_1", "mun_2", "mun_3", "mun_4"]
     steps:
-      - name: Baixar repositório
-        uses: actions/checkout@v4
-
-      - name: Configurar Python
-        uses: actions/setup-python@v5
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-
       - name: Instalar dependências
         run: |
           pip install playwright requests
           playwright install --with-deps chromium
-
-      - name: Executar coletor detalhado e previdência
+      - name: Coletar mensal e funções do bloco
         env:
-          BLOCO: "todos"
+          BLOCO: ${{ matrix.bloco }}
           MODO_EXECUCAO: ${{ github.event.inputs.modo || 'mensal' }}
-        run: |
-          python coletor_es_detalhado.py
-          python coletor_tce_previdencia.py || true
+        run: python coletor_es_detalhado.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: detalhado-${{ matrix.bloco }}
+          path: dados/execucao_mensal_bruto.json
 
+  coletar_previdencia:
+    name: Previdência ${{ matrix.bloco }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        bloco: ["estado", "mun_1", "mun_2", "mun_3", "mun_4"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Instalar dependências
+        run: |
+          pip install playwright requests
+          playwright install --with-deps chromium
+      - name: Coletar previdência do bloco
+        env:
+          BLOCO: ${{ matrix.bloco }}
+          MODO_EXECUCAO: ${{ github.event.inputs.modo || 'mensal' }}
+        run: python coletor_tce_previdencia.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: previdencia-${{ matrix.bloco }}
+          path: dados/previdencia_ug_bruto.json
+
+  consolidar_detalhado_previdencia:
+    name: Juntar blocos e gerar tabelas
+    needs: [coletar_detalhado, coletar_previdencia]
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Instalar dependências
+        run: pip install playwright requests
+      - uses: actions/download-artifact@v4
+        with:
+          path: partes
+      - name: Juntar blocos e gerar CSV/JSON
+        env:
+          MODO_EXECUCAO: apenas_tabular
+        run: |
+          mkdir -p partes/detalhado partes/previdencia
+          mv partes/detalhado-*/ partes/detalhado/ 2>/dev/null || true
+          mv partes/previdencia-*/ partes/previdencia/ 2>/dev/null || true
+          if ls partes/detalhado/*/execucao_mensal_bruto.json >/dev/null 2>&1; then
+            python consolidar_blocos.py dados/execucao_mensal_bruto.json partes/detalhado
+            python coletor_es_detalhado.py
+          fi
+          if ls partes/previdencia/*/previdencia_ug_bruto.json >/dev/null 2>&1; then
+            python consolidar_blocos.py dados/previdencia_ug_bruto.json partes/previdencia
+            python coletor_tce_previdencia.py
+          fi
       - name: Commit e push
         run: |
           git config --global user.name 'Robô TCE-ES'
