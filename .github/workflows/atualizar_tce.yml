@@ -1,75 +1,50 @@
 name: Atualizar Dados TCE-ES
-
 on:
   schedule:
-    - cron: '0 3 * * *'  # 00:00 de Brasília
+    - cron: '0 3 * * *'
   workflow_dispatch:
     inputs:
       modo:
-        description: 'Modo de execução (mensal, historico_completo, teste_rapido)'
-        required: true
-        default: 'mensal'
+        description: Modo de coleta
         type: choice
-        options:
-          - mensal
-          - historico_completo
-          - teste_rapido
-
+        default: mensal
+        options: [mensal, historico_completo, teste_rapido]
+      ano:
+        description: 'Ano histórico (2019 em diante); obrigatório no histórico para evitar timeout'
+        type: string
+        default: ''
 permissions:
   contents: write
-
+concurrency:
+  group: tce-publicacao
+  cancel-in-progress: false
 jobs:
-  coletar_principal:
-    name: Bloco Principal ${{ matrix.bloco }}
+  validar:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
-    strategy:
-      fail-fast: false
-      matrix:
-        bloco: ["1", "2", "3", "4", "5", "6", "7", "8"]
-
     steps:
-      - name: Baixar repositório
-        uses: actions/checkout@v4
-
-      - name: Configurar Python
-        uses: actions/setup-python@v5
-        with:
-          python-version: '3.11'
-
-      - name: Instalar dependências
-        run: |
-          pip install playwright requests
-          playwright install --with-deps chromium
-
-      - name: Executar coletor_tce
+      - name: Validar ano histórico
         env:
-          BLOCO: ${{ matrix.bloco }}
-          MODO_EXECUCAO: ${{ github.event.inputs.modo || 'mensal' }}
+          MODO: ${{ inputs.modo || 'mensal' }}
+          ANO: ${{ inputs.ano }}
         run: |
-          python coletor_tce.py
-
-      - name: Commit e push das cidades do bloco
-        run: |
-          git config --global user.name 'Robô TCE-ES'
-          git config --global user.email 'robo@gazeta.dados'
-          for i in {1..5}; do
-            git pull --rebase origin main || true
-            git add dados/
-            git diff --quiet && git diff --staged --quiet && exit 0
-            git commit -m "chore(tce): dados bloco ${{ matrix.bloco }} [skip ci]" && git push && exit 0 || sleep 5
-          done
-
-  coletar_detalhado:
-    name: Detalhado (Mensal/Funções) ${{ matrix.bloco }}
+          if [ "$MODO" = historico_completo ] && ! [[ "$ANO" =~ ^20[0-9]{2}$ ]]; then
+            echo "Informe um único ano histórico. Execute novamente para cada ano faltante."
+            exit 1
+          fi
+  principal:
+    name: Principal ${{ matrix.bloco }}
+    needs: validar
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 90
     strategy:
       fail-fast: false
+      max-parallel: 8
       matrix:
-        bloco: ["estado", "mun_1", "mun_2", "mun_3", "mun_4"]
+        bloco: ${{ fromJSON(inputs.modo == 'teste_rapido' && '["1"]' || '["1","2","3","4","5","6","7","8"]') }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
@@ -77,26 +52,69 @@ jobs:
         run: |
           pip install playwright requests
           playwright install --with-deps chromium
-      - name: Coletar mensal e funções do bloco
+      - name: Coletar bloco
         env:
           BLOCO: ${{ matrix.bloco }}
-          MODO_EXECUCAO: ${{ github.event.inputs.modo || 'mensal' }}
+          MODO_EXECUCAO: ${{ inputs.modo || 'mensal' }}
+          ANO_COLETA: ${{ inputs.ano }}
+        run: python coletor_tce.py
+      - name: Guardar resultados mesmo após falha
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: principal-${{ matrix.bloco }}
+          path: dados/tce_es_consolidado.json
+          if-no-files-found: warn
+          retention-days: 14
+  detalhado:
+    name: Mensal e funções ${{ matrix.bloco }}
+    needs: validar
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        bloco: ${{ fromJSON(inputs.modo == 'teste_rapido' && '["estado"]' || '["estado","mun_1","mun_2","mun_3","mun_4","mun_5","mun_6","mun_7","mun_8"]') }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Instalar dependências
+        run: |
+          pip install playwright requests
+          playwright install --with-deps chromium
+      - name: Coletar bloco
+        env:
+          BLOCO: ${{ matrix.bloco }}
+          MODO_EXECUCAO: ${{ inputs.modo || 'mensal' }}
+          ANO_COLETA: ${{ inputs.ano }}
         run: python coletor_es_detalhado.py
-      - uses: actions/upload-artifact@v4
+      - name: Guardar resultados mesmo após falha
+        if: always()
+        uses: actions/upload-artifact@v4
         with:
           name: detalhado-${{ matrix.bloco }}
           path: dados/execucao_mensal_bruto.json
-
-  coletar_previdencia:
+          if-no-files-found: warn
+          retention-days: 14
+  previdencia:
     name: Previdência ${{ matrix.bloco }}
+    needs: validar
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 90
     strategy:
       fail-fast: false
+      max-parallel: 8
       matrix:
-        bloco: ["estado", "mun_1", "mun_2", "mun_3", "mun_4"]
+        bloco: ${{ fromJSON(inputs.modo == 'teste_rapido' && '["estado"]' || '["estado","mun_1","mun_2","mun_3","mun_4","mun_5","mun_6","mun_7","mun_8"]') }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
@@ -104,54 +122,71 @@ jobs:
         run: |
           pip install playwright requests
           playwright install --with-deps chromium
-      - name: Coletar previdência do bloco
+      - name: Coletar bloco
         env:
           BLOCO: ${{ matrix.bloco }}
-          MODO_EXECUCAO: ${{ github.event.inputs.modo || 'mensal' }}
+          MODO_EXECUCAO: ${{ inputs.modo || 'mensal' }}
+          ANO_COLETA: ${{ inputs.ano }}
         run: python coletor_tce_previdencia.py
-      - uses: actions/upload-artifact@v4
+      - name: Guardar resultados mesmo após falha
+        if: always()
+        uses: actions/upload-artifact@v4
         with:
           name: previdencia-${{ matrix.bloco }}
           path: dados/previdencia_ug_bruto.json
-
-  consolidar_detalhado_previdencia:
-    name: Juntar blocos e gerar tabelas
-    needs: [coletar_detalhado, coletar_previdencia]
-    if: always()
+          if-no-files-found: warn
+          retention-days: 14
+  consolidar:
+    name: Consolidar e publicar uma única vez
+    needs: [validar, principal, detalhado, previdencia]
+    if: ${{ always() && needs.validar.result == 'success' && inputs.modo != 'teste_rapido' }}
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Instalar dependências
-        run: pip install playwright requests
+      - run: pip install playwright requests
       - uses: actions/download-artifact@v4
         with:
           path: partes
-      - name: Juntar blocos e gerar CSV/JSON
+      - name: Consolidar dados preservando o histórico
         env:
           MODO_EXECUCAO: apenas_tabular
         run: |
-          mkdir -p partes/detalhado partes/previdencia
-          mv partes/detalhado-*/ partes/detalhado/ 2>/dev/null || true
-          mv partes/previdencia-*/ partes/previdencia/ 2>/dev/null || true
-          if ls partes/detalhado/*/execucao_mensal_bruto.json >/dev/null 2>&1; then
-            python consolidar_blocos.py dados/execucao_mensal_bruto.json partes/detalhado
-            python coletor_es_detalhado.py
-          fi
-          if ls partes/previdencia/*/previdencia_ug_bruto.json >/dev/null 2>&1; then
-            python consolidar_blocos.py dados/previdencia_ug_bruto.json partes/previdencia
-            python coletor_tce_previdencia.py
-          fi
-      - name: Commit e push
-        run: |
-          git config --global user.name 'Robô TCE-ES'
-          git config --global user.email 'robo@gazeta.dados'
-          for i in {1..5}; do
-            git pull --rebase origin main || true
-            git add dados/
-            git diff --quiet && git diff --staged --quiet && exit 0
-            git commit -m "chore(tce): detalhado e previdência [skip ci]" && git push && exit 0 || sleep 5
+          mkdir -p dados
+          for pair in 'tce_es_consolidado.json:coletor_tce.py' 'execucao_mensal_bruto.json:coletor_es_detalhado.py' 'previdencia_ug_bruto.json:coletor_tce_previdencia.py'; do
+            file=${pair%%:*}
+            script=${pair#*:}
+            if [ -n "$(find partes -type f -name "$file" -print -quit)" ]; then
+              python consolidar_blocos.py "dados/$file" partes
+              python "$script"
+            else
+              echo "::warning::Sem artifact de $file; histórico existente preservado."
+              touch /tmp/tce-incompleto
+            fi
           done
+      - name: Publicar dados consolidados
+        env:
+          BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          git config user.name 'Robô TCE-ES'
+          git config user.email 'robo@gazeta.dados'
+          git add dados/
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "chore(tce): consolidar todos os blocos [skip ci]"
+          git push origin "HEAD:$BRANCH"
+      - name: Informar coleta incompleta sem perder resultados
+        if: always()
+        env:
+          PRINCIPAL: ${{ needs.principal.result }}
+          DETALHADO: ${{ needs.detalhado.result }}
+          PREVIDENCIA: ${{ needs.previdencia.result }}
+        run: |
+          if [ -f /tmp/tce-incompleto ] || [ "$PRINCIPAL" != success ] || [ "$DETALHADO" != success ] || [ "$PREVIDENCIA" != success ]; then
+            echo 'Resultados disponíveis foram preservados; há blocos incompletos. Consulte os jobs e repita o ano necessário.'
+            exit 1
+          fi
