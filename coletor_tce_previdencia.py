@@ -9,9 +9,7 @@ from playwright.async_api import async_playwright
 
 MODO_EXECUCAO = os.getenv("MODO_EXECUCAO", "mensal")  # 'mensal', 'historico_completo', 'teste_rapido', 'apenas_tabular'
 BLOCO_ID = os.getenv("BLOCO", "todos")
-AGORA = datetime.now()
-ANO_ATUAL = AGORA.year
-MES_ATUAL = AGORA.month
+ANO_ATUAL = datetime.now().year
 
 PASTA_DADOS = "dados"
 os.makedirs(PASTA_DADOS, exist_ok=True)
@@ -27,6 +25,7 @@ UGS_ESTADO = [
 ]
 
 # Rotas da previdência por UG
+# Nota: resultadoAtuarial no Estado costuma existir para 500E0900001 e 500E0900002
 ROTAS_PREV_UG = [
     ("receitas", "previdencia/receitas/{ug}"),
     ("despesas", "previdencia/despesas/{ug}"),
@@ -86,12 +85,6 @@ for cod, nome in MUNICIPIOS_ES_IBGE:
     MAPA_SLUG_IBGE[gerar_slug(nome)] = cod
 
 
-def anos_execucao_mensal():
-    if MES_ATUAL == 1:
-        return [ANO_ATUAL - 1, ANO_ATUAL]
-    return [ANO_ATUAL]
-
-
 def normalizar_mes(label):
     if not label:
         return None
@@ -106,157 +99,6 @@ def to_mi(valor):
         return round(float(valor) / 1_000_000.0, 4)
     except (ValueError, TypeError):
         return None
-
-
-def parse_valor_com_escala_mi(texto):
-    if texto is None:
-        return None
-    if isinstance(texto, (int, float)):
-        return round(float(texto) / 1e6, 4) if abs(float(texto)) > 10000 else round(float(texto), 4)
-    m = re.search(r"(-?\d{1,3}(?:\.\d{3})*(?:,\d+)?|-?\d+(?:\.\d+)?)\s*([BMKbmk])?", str(texto))
-    if not m:
-        return None
-    num_str = m.group(1)
-    if "," in num_str:
-        num_str = num_str.replace(".", "").replace(",", ".")
-    try:
-        val = float(num_str)
-    except ValueError:
-        return None
-    suf = (m.group(2) or "").upper()
-    if suf == "B":
-        val *= 1000.0
-    elif suf == "M":
-        val *= 1.0
-    elif suf == "K":
-        val /= 1000.0
-    elif abs(val) > 10000:
-        # Valor sem sufixo vindo em reais inteiros
-        val /= 1_000_000.0
-    return round(val, 4)
-
-
-def limpar_nome_indicador(ep_chave):
-    # Remove prefixo de controller e query string para gerar nome legível do indicador
-    base_ep = ep_chave.split("?")[0]
-    sufixo = base_ep.split("_")[-1]
-    sufixo = re.sub(r"^Get", "", sufixo)
-    # Converte CamelCase para snake_case
-    snake = re.sub(r"(?<!^)(?=[A-Z])", "_", sufixo).lower()
-    if "?" in ep_chave:
-        q = ep_chave.split("?", 1)[1]
-        snake = f"{snake}__{q}"
-    return snake
-
-
-def extrair_metricas_numericas_previdencia(chave_rota, series_api, quadros):
-    """Converte totais e resultado atuarial da API e dos quadros de tela em colunas numéricas."""
-    metricas = {
-        "receita_prevista_mi": None,
-        "receita_arrecadada_mi": None,
-        "despesa_prevista_mi": None,
-        "despesa_empenhada_mi": None,
-        "despesa_liquidada_mi": None,
-        "despesa_paga_mi": None,
-        "ativo_total_mi": None,
-        "passivo_atuarial_mi": None,
-        "provisoes_matematicas_mi": None,
-        "resultado_atuarial_mi": None,
-        "taxa_juros_atuarial_pct": None,
-    }
-
-    # 1. Extração via payloads JSON das APIs capturadas
-    for ep, payload in series_api.items():
-        ep_low = ep.lower()
-        if isinstance(payload, dict):
-            for k, v in payload.items():
-                if not isinstance(v, (int, float)):
-                    continue
-                k_low = k.lower()
-                if "previsao" in k_low or "prevista" in k_low:
-                    if chave_rota == "receitas" and metricas["receita_prevista_mi"] is None:
-                        metricas["receita_prevista_mi"] = to_mi(v)
-                    elif chave_rota == "despesas" and metricas["despesa_prevista_mi"] is None:
-                        metricas["despesa_prevista_mi"] = to_mi(v)
-                elif "arrecadada" in k_low or "realizada" in k_low:
-                    if metricas["receita_arrecadada_mi"] is None:
-                        metricas["receita_arrecadada_mi"] = to_mi(v)
-                elif "empenhada" in k_low and metricas["despesa_empenhada_mi"] is None:
-                    metricas["despesa_empenhada_mi"] = to_mi(v)
-                elif "liquidada" in k_low and metricas["despesa_liquidada_mi"] is None:
-                    metricas["despesa_liquidada_mi"] = to_mi(v)
-                elif "paga" in k_low and metricas["despesa_paga_mi"] is None:
-                    metricas["despesa_paga_mi"] = to_mi(v)
-                elif "ativo" in k_low and metricas["ativo_total_mi"] is None:
-                    metricas["ativo_total_mi"] = to_mi(v)
-                elif "provis" in k_low and metricas["provisoes_matematicas_mi"] is None:
-                    metricas["provisoes_matematicas_mi"] = to_mi(v)
-                elif "passivo" in k_low and metricas["passivo_atuarial_mi"] is None:
-                    metricas["passivo_atuarial_mi"] = to_mi(v)
-                elif ("resultado" in k_low or "deficit" in k_low or "superavit" in k_low) and metricas["resultado_atuarial_mi"] is None:
-                    metricas["resultado_atuarial_mi"] = to_mi(v)
-                elif ("juros" in k_low or "taxa" in k_low) and metricas["taxa_juros_atuarial_pct"] is None:
-                    metricas["taxa_juros_atuarial_pct"] = round(float(v), 4)
-
-        elif isinstance(payload, list) and "resultado" in ep_low:
-            for item in payload:
-                if not isinstance(item, dict):
-                    continue
-                nm = str(item.get("nome") or item.get("name") or item.get("descricao") or "").lower()
-                val = item.get("valor") if item.get("valor") is not None else item.get("value")
-                if val is None or not isinstance(val, (int, float)):
-                    continue
-                if "ativo" in nm and metricas["ativo_total_mi"] is None:
-                    metricas["ativo_total_mi"] = to_mi(val)
-                elif "provis" in nm and metricas["provisoes_matematicas_mi"] is None:
-                    metricas["provisoes_matematicas_mi"] = to_mi(val)
-                elif "passivo" in nm and metricas["passivo_atuarial_mi"] is None:
-                    metricas["passivo_atuarial_mi"] = to_mi(val)
-                elif ("resultado" in nm or "déficit" in nm or "deficit" in nm or "superávit" in nm or "superavit" in nm) and metricas["resultado_atuarial_mi"] is None:
-                    metricas["resultado_atuarial_mi"] = to_mi(val)
-
-    # 2. Fallback/complemento via quadros capturados da tela (pares rótulo -> valor)
-    for q in quadros:
-        if not isinstance(q, list):
-            continue
-        for i in range(len(q) - 1):
-            rotulo = q[i].strip().lower()
-            prox = q[i + 1].strip()
-            if not re.search(r"\d", prox):
-                continue
-
-            if "%" in prox and ("juros" in rotulo or "taxa" in rotulo):
-                m_pct = re.search(r"(-?\d+(?:[.,]\d+)?)", prox)
-                if m_pct and metricas["taxa_juros_atuarial_pct"] is None:
-                    metricas["taxa_juros_atuarial_pct"] = round(float(m_pct.group(1).replace(",", ".")), 4)
-                continue
-
-            val_mi = parse_valor_com_escala_mi(prox)
-            if val_mi is None:
-                continue
-
-            if "receita prevista" in rotulo and metricas["receita_prevista_mi"] is None:
-                metricas["receita_prevista_mi"] = val_mi
-            elif "receita arrecadada" in rotulo and metricas["receita_arrecadada_mi"] is None:
-                metricas["receita_arrecadada_mi"] = val_mi
-            elif "despesa prevista" in rotulo and metricas["despesa_prevista_mi"] is None:
-                metricas["despesa_prevista_mi"] = val_mi
-            elif "despesa empenhada" in rotulo and metricas["despesa_empenhada_mi"] is None:
-                metricas["despesa_empenhada_mi"] = val_mi
-            elif "despesa liquidada" in rotulo and metricas["despesa_liquidada_mi"] is None:
-                metricas["despesa_liquidada_mi"] = val_mi
-            elif "despesa paga" in rotulo and metricas["despesa_paga_mi"] is None:
-                metricas["despesa_paga_mi"] = val_mi
-            elif ("ativo total" in rotulo or "bens e direitos" in rotulo) and metricas["ativo_total_mi"] is None:
-                metricas["ativo_total_mi"] = val_mi
-            elif ("provisões matemáticas" in rotulo or "provisoes matematicas" in rotulo) and metricas["provisoes_matematicas_mi"] is None:
-                metricas["provisoes_matematicas_mi"] = val_mi
-            elif "passivo" in rotulo and metricas["passivo_atuarial_mi"] is None:
-                metricas["passivo_atuarial_mi"] = val_mi
-            elif ("resultado atuarial" in rotulo or "déficit atuarial" in rotulo or "superávit atuarial" in rotulo) and metricas["resultado_atuarial_mi"] is None:
-                metricas["resultado_atuarial_mi"] = val_mi
-
-    return metricas
 
 
 def carregar_base():
@@ -274,25 +116,29 @@ def salvar_json(caminho, dados):
 
 def definir_escopo():
     if MODO_EXECUCAO == "teste_rapido":
-        return [("Estado", "Espírito Santo", "estado-es"), ("Município", "Vitória", "vitoria")], [2025, 2026]
-
-    anos = anos_execucao_mensal() if MODO_EXECUCAO == "mensal" else list(range(2019, ANO_ATUAL + 1))
-    entes = [("Estado", "Espírito Santo", "estado-es")]
-    todos_mun = [("Município", nome, gerar_slug(nome)) for _, nome in MUNICIPIOS_ES_IBGE]
-
+        return [("Estado", "Espírito Santo", "estado-es")], [ANO_ATUAL - 1, ANO_ATUAL]
+    if MODO_EXECUCAO not in {"mensal", "historico_completo"}:
+        raise ValueError(f"MODO_EXECUCAO inválido: {MODO_EXECUCAO}")
+    ano = os.getenv("ANO_COLETA", "").strip()
+    if ano:
+        if not ano.isdigit() or not 2019 <= int(ano) <= ANO_ATUAL:
+            raise ValueError(f"ANO_COLETA inválido: {ano}")
+        anos = [int(ano)]
+    else:
+        anos = ([ANO_ATUAL - 1, ANO_ATUAL] if datetime.now().month == 1 else [ANO_ATUAL]) if MODO_EXECUCAO == "mensal" else list(range(2019, ANO_ATUAL + 1))
+    estado = [("Estado", "Espírito Santo", "estado-es")]
+    municipios = [("Município", nome, gerar_slug(nome)) for _, nome in MUNICIPIOS_ES_IBGE]
     if BLOCO_ID == "estado":
-        return entes, anos
-    if BLOCO_ID == "mun_1":
-        return todos_mun[:20], anos
-    if BLOCO_ID == "mun_2":
-        return todos_mun[20:40], anos
-    if BLOCO_ID == "mun_3":
-        return todos_mun[40:60], anos
-    if BLOCO_ID == "mun_4":
-        return todos_mun[60:], anos
-    # Tanto em 'mensal' quanto em 'historico_completo' com BLOCO='todos', inclui Estado + todos os Municípios
-    return entes + todos_mun, anos
-
+        return estado, anos
+    if BLOCO_ID == "todos":
+        return estado + municipios, anos
+    if BLOCO_ID.startswith("mun_") and BLOCO_ID[4:].isdigit():
+        bloco = int(BLOCO_ID[4:])
+        if 1 <= bloco <= 8:
+            tamanho, resto = divmod(len(municipios), 8)
+            inicio = (bloco - 1) * tamanho + min(bloco - 1, resto)
+            return municipios[inicio:inicio + tamanho + (bloco <= resto)], anos
+    raise ValueError(f"BLOCO inválido: {BLOCO_ID}")
 
 async def aguardar_e_rolar(page):
     try:
@@ -376,7 +222,6 @@ async def descobrir_ugs_municipio(context, slug_ente, ano):
 async def coletar_url_ug(context, url):
     page = await context.new_page()
     api_capturada = {}
-    chamadas_multiplas = []
     quadros_tela = []
 
     async def on_response(response):
@@ -386,18 +231,9 @@ async def coletar_url_ug(context, url):
                 ct = response.headers.get("content-type", "")
                 if "application/json" in ct:
                     body = await response.json()
-                    partes_url = req_url.split("/api/")[-1].split("?", 1)
-                    endpoint = partes_url[0].replace("/", "_")
-                    query_str = partes_url[1] if len(partes_url) > 1 else ""
+                    endpoint = req_url.split("/api/")[-1].split("?")[0].replace("/", "_")
                     if "Settings_GetAll" not in endpoint:
-                        # Diferencia chamadas repetidas com query strings diferentes para não sobrescrever séries
-                        chave_unica = f"{endpoint}?{query_str}" if (endpoint in api_capturada and query_str) else endpoint
-                        api_capturada[chave_unica] = body
-                        chamadas_multiplas.append({
-                            "endpoint": endpoint,
-                            "query": query_str,
-                            "dados": body
-                        })
+                        api_capturada[endpoint] = body
         except Exception:
             pass
 
@@ -427,7 +263,6 @@ async def coletar_url_ug(context, url):
     return {
         "url_fonte": url,
         "series_api": api_capturada,
-        "chamadas_api_multiplas": chamadas_multiplas,
         "quadros_tela": quadros_tela
     }
 
@@ -460,65 +295,51 @@ def exportar_previdencia_ug(base_prev):
                     series_api = r_data.get("series_api", {})
                     quadros = r_data.get("quadros_tela", [])
 
-                    # 1. Séries mensais separadas por indicador (evita sobrescrita entre séries)
-                    for ep, payload in sorted(series_api.items()):
-                        if "EvolucaoMensal" not in ep:
-                            continue
+                    # 1. Séries mensais quando existirem
+                    meses_row = {m: {
+                        "codigo_ibge": ibge,
+                        "ente": nome,
+                        "tipo": tipo,
+                        "ano": ano_int,
+                        "ug": ug_cod,
+                        "ug_nome": ug_nome,
+                        "secao": chave_rota,
+                        "mes_num": m,
+                        "mes": MESES_NOME[m],
+                        "competencia": f"{MESES_NOME[m]}/{ano_int}",
+                        "valor_1_mi": None,
+                        "valor_2_mi": None,
+                        "url_fonte": url_fonte,
+                    } for m in range(1, 13)}
 
-                        indicador_nome = limpar_nome_indicador(ep)
-                        meses_serie = {m: {
-                            "codigo_ibge": ibge,
-                            "ente": nome,
-                            "tipo": tipo,
-                            "ano": ano_int,
-                            "ug": ug_cod,
-                            "ug_nome": ug_nome,
-                            "secao": chave_rota,
-                            "indicador": indicador_nome,
-                            "mes_num": m,
-                            "mes": MESES_NOME[m],
-                            "competencia": f"{MESES_NOME[m]}/{ano_int}",
-                            "valor_1_mi": None,
-                            "valor_2_mi": None,
-                            "serie_1_label": "",
-                            "serie_2_label": "",
-                            "url_fonte": url_fonte,
-                        } for m in range(1, 13)}
+                    teve_mensal = False
+                    for ep, payload in series_api.items():
+                        if "EvolucaoMensal" in ep:
+                            if isinstance(payload, list):
+                                for item in payload:
+                                    if isinstance(item, dict):
+                                        m_num = normalizar_mes(item.get("nome") or item.get("mes"))
+                                        if m_num and item.get("valor") is not None:
+                                            meses_row[m_num]["valor_1_mi"] = to_mi(item.get("valor"))
+                                            teve_mensal = True
+                            elif isinstance(payload, dict):
+                                for s in payload.get("series", []):
+                                    m_num = normalizar_mes(s.get("name"))
+                                    vals = s.get("values", [])
+                                    if m_num and vals:
+                                        meses_row[m_num]["valor_1_mi"] = to_mi(vals[0]) if len(vals) > 0 else None
+                                        meses_row[m_num]["valor_2_mi"] = to_mi(vals[1]) if len(vals) > 1 else None
+                                        teve_mensal = True
 
-                        teve_dado = False
-                        if isinstance(payload, list):
-                            for item in payload:
-                                if isinstance(item, dict):
-                                    m_num = normalizar_mes(item.get("nome") or item.get("mes"))
-                                    if m_num and item.get("valor") is not None:
-                                        meses_serie[m_num]["valor_1_mi"] = to_mi(item.get("valor"))
-                                        meses_serie[m_num]["serie_1_label"] = "valor"
-                                        teve_dado = True
-                        elif isinstance(payload, dict):
-                            labels = payload.get("labels", [])
-                            lbl1 = str(labels[0]) if len(labels) > 0 else "serie_1"
-                            lbl2 = str(labels[1]) if len(labels) > 1 else ""
-                            for s in payload.get("series", []):
-                                m_num = normalizar_mes(s.get("name"))
-                                vals = s.get("values", [])
-                                if m_num and vals:
-                                    meses_serie[m_num]["valor_1_mi"] = to_mi(vals[0]) if len(vals) > 0 else None
-                                    meses_serie[m_num]["valor_2_mi"] = to_mi(vals[1]) if len(vals) > 1 else None
-                                    meses_serie[m_num]["serie_1_label"] = lbl1
-                                    meses_serie[m_num]["serie_2_label"] = lbl2
-                                    teve_dado = True
+                    if teve_mensal:
+                        for m in range(1, 13):
+                            r = meses_row[m]
+                            if r["valor_1_mi"] is not None or r["valor_2_mi"] is not None:
+                                linhas.append(r)
 
-                        if teve_dado:
-                            for m in range(1, 13):
-                                r = meses_serie[m]
-                                if r["valor_1_mi"] is not None or r["valor_2_mi"] is not None:
-                                    linhas.append(r)
-
-                    # 2. Resumo anual com colunas numéricas para totais e resultado atuarial
-                    metricas_num = extrair_metricas_numericas_previdencia(chave_rota, series_api, quadros)
+                    # 2. Resumo / indicadores / quadros da rota (inclui resultado atuarial e totais)
                     resumo_texto = " | ".join(" : ".join(q) for q in quadros if q)
-
-                    linha_resumo = {
+                    linhas.append({
                         "codigo_ibge": ibge,
                         "ente": nome,
                         "tipo": tipo,
@@ -526,33 +347,23 @@ def exportar_previdencia_ug(base_prev):
                         "ug": ug_cod,
                         "ug_nome": ug_nome,
                         "secao": f"{chave_rota}_resumo",
-                        "indicador": "resumo_anual",
                         "mes_num": None,
                         "mes": "",
                         "competencia": str(ano_int),
                         "valor_1_mi": None,
                         "valor_2_mi": None,
-                        "serie_1_label": "",
-                        "serie_2_label": "",
                         "url_fonte": url_fonte,
                         "endpoints_capturados": len(series_api),
                         "resumo_quadros": resumo_texto[:1000],
-                    }
-                    linha_resumo.update(metricas_num)
-                    linhas.append(linha_resumo)
+                    })
 
     with open(ARQUIVO_TABULAR_PREV_JSON, "w", encoding="utf-8") as f:
         json.dump(linhas, f, ensure_ascii=False, indent=2)
 
     if linhas:
         fieldnames = [
-            "codigo_ibge", "ente", "tipo", "ano", "ug", "ug_nome", "secao", "indicador",
+            "codigo_ibge", "ente", "tipo", "ano", "ug", "ug_nome", "secao",
             "mes_num", "mes", "competencia", "valor_1_mi", "valor_2_mi",
-            "serie_1_label", "serie_2_label",
-            "receita_prevista_mi", "receita_arrecadada_mi",
-            "despesa_prevista_mi", "despesa_empenhada_mi", "despesa_liquidada_mi", "despesa_paga_mi",
-            "ativo_total_mi", "passivo_atuarial_mi", "provisoes_matematicas_mi",
-            "resultado_atuarial_mi", "taxa_juros_atuarial_pct",
             "url_fonte", "endpoints_capturados", "resumo_quadros"
         ]
         with open(ARQUIVO_TABULAR_PREV_CSV, "w", encoding="utf-8-sig", newline="") as f:
