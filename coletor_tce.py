@@ -857,25 +857,23 @@ async def main():
         ]
     elif MODO_EXECUCAO == "historico_completo":
         anos_alvo = list(range(2019, ANO_ATUAL + 1))
-        blocos_equilibrados = dividir_em_blocos_equilibrados(MUNICIPIOS_ES, num_blocos=8)
+            anos_alvo = anos_execucao_mensal() if MODO_EXECUCAO == "mensal" else list(range(2019, ANO_ATUAL + 1))
+    blocos_equilibrados = dividir_em_blocos_equilibrados(MUNICIPIOS_ES, num_blocos=8)
 
+    mun_selecionados = []
+    if BLOCO_ID in {"1", "2", "3", "4", "5", "6", "7", "8"}:
+        mun_selecionados = blocos_equilibrados[int(BLOCO_ID) - 1]
+    elif BLOCO_ID == "todos":
         mun_selecionados = MUNICIPIOS_ES
-        if BLOCO_ID in {"1", "2", "3", "4", "5", "6", "7", "8"}:
-            mun_selecionados = blocos_equilibrados[int(BLOCO_ID) - 1]
 
-        entes_alvo = []
-        if BLOCO_ID in ["1", "todos"]:
-            entes_alvo.append({"tipo": "Estado", "nome": "Espírito Santo", "slug": "estado-es"})
+    entes_alvo = []
+    if BLOCO_ID in ["estado", "todos", "1"]:
+        entes_alvo.append({"tipo": "Estado", "nome": "Espírito Santo", "slug": "estado-es"})
 
-        for m in mun_selecionados:
-            entes_alvo.append({"tipo": "Município", "nome": m, "slug": gerar_slug(m)})
+    for m in mun_selecionados:
+        entes_alvo.append({"tipo": "Município", "nome": m, "slug": gerar_slug(m)})
 
-        print(f"--- EXECUTANDO BLOCO: {BLOCO_ID} ({len(mun_selecionados)} municipios selecionados) ---")
-    else:
-        anos_alvo = anos_execucao_mensal()
-        entes_alvo = [{"tipo": "Estado", "nome": "Espírito Santo", "slug": "estado-es"}] + [
-            {"tipo": "Município", "nome": m, "slug": gerar_slug(m)} for m in MUNICIPIOS_ES
-        ]
+    print(f"--- EXECUTANDO BLOCO: {BLOCO_ID} ({len(entes_alvo)} entes selecionados) | Anos: {anos_alvo} ---")
 
     async with async_playwright() as p:
         browser = await p.chromium.launch(
