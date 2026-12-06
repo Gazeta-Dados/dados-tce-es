@@ -1,93 +1,88 @@
-name: TCE-ES (Finanças do ES + Previdência)
+name: Coleta TCE-ES (Paralela)
 
 on:
   schedule:
-    - cron: '0 10 10 * *'
-
+    # Executa toda madrugada às 03:00 UTC (00:00 Brasília)
+    - cron: '0 3 * * *'
   workflow_dispatch:
     inputs:
-      coletor:
-        description: 'Qual coletor executar'
-        required: true
-        default: 'todos'
-        type: choice
-        options:
-          - todos
-          - principal
-          - detalhado
-          - previdencia
-      modo_execucao:
-        description: 'Modo de execução'
-        required: true
-        default: 'mensal'
-        type: choice
-        options:
-          - mensal
-          - teste_rapido
-          - historico_completo
-          - apenas_tabular
-      bloco:
-        description: 'Bloco de entes (usado em historico_completo)'
-        required: true
-        default: 'estado'
-        type: choice
-        options:
-          - estado
-          - mun_1
-          - mun_2
-          - mun_3
-          - mun_4
-          - todos
-
-permissions:
-  contents: write
+      ano:
+        description: 'Ano para coleta (deixe vazio para padrão)'
+        required: false
+        default: '2026'
 
 jobs:
-  coletar_tce_es:
+  coletar_blocos:
+    name: Coletar ${{ matrix.bloco }}
     runs-on: ubuntu-latest
-    timeout-minutes: 180
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        bloco: [estado, mun_1, mun_2, mun_3, mun_4]
 
     steps:
-      - name: 1. Baixar repositório
-        uses: actions/checkout@v6
+      - name: Baixar código
+        uses: actions/checkout@v4
 
-      - name: 2. Configurar Python 3.11
-        uses: actions/setup-python@v6
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+
+      - name: Instalar dependências
+        run: |
+          pip install -r requirements.txt
+          playwright install --with-deps chromium
+
+      - name: Executar coletor do bloco
+        env:
+          BLOCO_ALVO: ${{ matrix.bloco }}
+          ANO_ALVO: ${{ github.event.inputs.ano || '2026' }}
+        run: |
+          python coletor_tce.py --bloco "$BLOCO_ALVO" --ano "$ANO_ALVO"
+
+      - name: Salvar artefato parcial
+        uses: actions/upload-artifact@v4
+        with:
+          name: dados-${{ matrix.bloco }}
+          path: dados/parcial_*.json
+          retention-days: 1
+
+  consolidar_e_publicar:
+    name: Consolidar e Atualizar DataDash
+    needs: coletar_blocos
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar código
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
         with:
           python-version: '3.11'
 
-      - name: 3. Instalar dependências e Chromium
+      - name: Baixar todos os blocos coletados
+        uses: actions/download-artifact@v4
+        with:
+          path: dados/parciais
+
+      - name: Juntar parciais e gerar consolidado
         run: |
-          pip install playwright
-          playwright install chromium
-          playwright install-deps chromium
+          python consolidar_blocos.py
+          python coletor_tce_previdencia.py || true
 
-      - name: 4. Executar Coletor Principal TCE-ES
-        if: ${{ github.event_name == 'schedule' || inputs.coletor == 'todos' || inputs.coletor == 'principal' }}
-        env:
-          MODO_EXECUCAO: ${{ github.event_name == 'schedule' && 'mensal' || inputs.modo_execucao }}
-          BLOCO: ${{ github.event_name == 'schedule' && 'todos' || inputs.bloco }}
-        run: python coletor_tce.py
-
-      - name: 5. Executar Coletor Detalhado (Mensal + Funções)
-        if: ${{ github.event_name == 'schedule' || inputs.coletor == 'todos' || inputs.coletor == 'detalhado' }}
-        env:
-          MODO_EXECUCAO: ${{ github.event_name == 'schedule' && 'mensal' || inputs.modo_execucao }}
-          BLOCO: ${{ github.event_name == 'schedule' && 'todos' || inputs.bloco }}
-        run: python coletor_es_detalhado.py
-
-      - name: 6. Executar Coletor Previdência (RPPS + Atuarial)
-        if: ${{ github.event_name == 'schedule' || inputs.coletor == 'todos' || inputs.coletor == 'previdencia' }}
-        env:
-          MODO_EXECUCAO: ${{ github.event_name == 'schedule' && 'mensal' || inputs.modo_execucao }}
-          BLOCO: ${{ github.event_name == 'schedule' && 'estado' || inputs.bloco }}
-        run: python coletor_tce_previdencia.py
-
-      - name: 7. Salvar JSONs e CSVs atualizados no repositório
+      - name: Commit e push no repositório
         run: |
-          git config --local user.email "github-actions[bot]@users.noreply.github.com"
-          git config --local user.name "Robô TCE-ES"
-          git pull --rebase origin ${{ github.ref_name }} || true
+          git config --global user.name 'Robô TCE-ES'
+          git config --global user.email 'robo@gazeta.dados'
           git add dados/
-          git diff --staged --quiet || git commit -m "📊 Atualização TCE-ES (Finanças do ES + Previdência) ($(date +'%Y-%m-%d'))"
-          git push
+          git diff --quiet && git diff --staged --quiet || (git commit -m "chore(dados): atualização tce-es [skip ci]" && git push)
+
+      - name: Enviar dados consolidados ao DataDash
+        env:
+          ROBO_API_TOKEN: ${{ secrets.ROBO_API_TOKEN }}
+          DATADASH_URL: ${{ secrets.DATADASH_URL || 'https://datadashstudio.lovable.app' }}
+        run: |
+          python enviar_datadash.py || echo "Aviso: Envio via API pendente de configuração de secret."
