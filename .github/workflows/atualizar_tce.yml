@@ -10,7 +10,7 @@ on:
         default: mensal
         options: [mensal, historico_completo, teste_rapido]
       ano:
-        description: 'Ano histórico (2019 em diante); obrigatório no histórico para evitar timeout'
+        description: 'Deixe vazio para todo o histórico (2019 até o ano atual); opcional para repetir um ano'
         type: string
         default: ''
 permissions:
@@ -21,18 +21,23 @@ concurrency:
 jobs:
   validar:
     runs-on: ubuntu-latest
+    outputs:
+      anos: ${{ steps.plano.outputs.anos }}
     steps:
-      - name: Validar ano histórico
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.sha }}
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.11'
+      - name: Planejar todos os anos em blocos independentes
+        id: plano
         env:
           MODO: ${{ inputs.modo || 'mensal' }}
           ANO: ${{ inputs.ano }}
-        run: |
-          if [ "$MODO" = historico_completo ] && ! [[ "$ANO" =~ ^20[0-9]{2}$ ]]; then
-            echo "Informe um único ano histórico. Execute novamente para cada ano faltante."
-            exit 1
-          fi
+        run: python planejar_coleta.py
   principal:
-    name: Principal ${{ matrix.bloco }}
+    name: Principal ${{ matrix.ano }} / ${{ matrix.bloco }}
     needs: validar
     runs-on: ubuntu-latest
     timeout-minutes: 90
@@ -40,12 +45,13 @@ jobs:
       fail-fast: false
       max-parallel: 8
       matrix:
+        ano: ${{ fromJSON(needs.validar.outputs.anos) }}
         bloco: ${{ fromJSON(inputs.modo == 'teste_rapido' && '["1"]' || '["1","2","3","4","5","6","7","8"]') }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           ref: ${{ github.sha }}
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: '3.11'
       - name: Instalar dependências
@@ -56,18 +62,18 @@ jobs:
         env:
           BLOCO: ${{ matrix.bloco }}
           MODO_EXECUCAO: ${{ inputs.modo || 'mensal' }}
-          ANO_COLETA: ${{ inputs.ano }}
+          ANO_COLETA: ${{ matrix.ano }}
         run: python coletor_tce.py
       - name: Guardar resultados mesmo após falha
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
-          name: principal-${{ matrix.bloco }}
+          name: principal-${{ matrix.ano }}-${{ matrix.bloco }}
           path: dados/tce_es_consolidado.json
           if-no-files-found: warn
           retention-days: 14
   detalhado:
-    name: Mensal e funções ${{ matrix.bloco }}
+    name: Mensal e funções ${{ matrix.ano }} / ${{ matrix.bloco }}
     needs: validar
     runs-on: ubuntu-latest
     timeout-minutes: 90
@@ -75,12 +81,13 @@ jobs:
       fail-fast: false
       max-parallel: 8
       matrix:
+        ano: ${{ fromJSON(needs.validar.outputs.anos) }}
         bloco: ${{ fromJSON(inputs.modo == 'teste_rapido' && '["estado"]' || '["estado","mun_1","mun_2","mun_3","mun_4","mun_5","mun_6","mun_7","mun_8"]') }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           ref: ${{ github.sha }}
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: '3.11'
       - name: Instalar dependências
@@ -91,18 +98,18 @@ jobs:
         env:
           BLOCO: ${{ matrix.bloco }}
           MODO_EXECUCAO: ${{ inputs.modo || 'mensal' }}
-          ANO_COLETA: ${{ inputs.ano }}
+          ANO_COLETA: ${{ matrix.ano }}
         run: python coletor_es_detalhado.py
       - name: Guardar resultados mesmo após falha
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
-          name: detalhado-${{ matrix.bloco }}
+          name: detalhado-${{ matrix.ano }}-${{ matrix.bloco }}
           path: dados/execucao_mensal_bruto.json
           if-no-files-found: warn
           retention-days: 14
   previdencia:
-    name: Previdência ${{ matrix.bloco }}
+    name: Previdência ${{ matrix.ano }} / ${{ matrix.bloco }}
     needs: validar
     runs-on: ubuntu-latest
     timeout-minutes: 90
@@ -110,12 +117,13 @@ jobs:
       fail-fast: false
       max-parallel: 8
       matrix:
+        ano: ${{ fromJSON(needs.validar.outputs.anos) }}
         bloco: ${{ fromJSON(inputs.modo == 'teste_rapido' && '["estado"]' || '["estado","mun_1","mun_2","mun_3","mun_4","mun_5","mun_6","mun_7","mun_8"]') }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           ref: ${{ github.sha }}
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: '3.11'
       - name: Instalar dependências
@@ -126,13 +134,13 @@ jobs:
         env:
           BLOCO: ${{ matrix.bloco }}
           MODO_EXECUCAO: ${{ inputs.modo || 'mensal' }}
-          ANO_COLETA: ${{ inputs.ano }}
+          ANO_COLETA: ${{ matrix.ano }}
         run: python coletor_tce_previdencia.py
       - name: Guardar resultados mesmo após falha
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
-          name: previdencia-${{ matrix.bloco }}
+          name: previdencia-${{ matrix.ano }}-${{ matrix.bloco }}
           path: dados/previdencia_ug_bruto.json
           if-no-files-found: warn
           retention-days: 14
@@ -143,14 +151,14 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           ref: ${{ github.sha }}
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: '3.11'
       - run: pip install playwright requests
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v8
         with:
           path: partes
       - name: Consolidar dados preservando o histórico
@@ -187,6 +195,6 @@ jobs:
           PREVIDENCIA: ${{ needs.previdencia.result }}
         run: |
           if [ -f /tmp/tce-incompleto ] || [ "$PRINCIPAL" != success ] || [ "$DETALHADO" != success ] || [ "$PREVIDENCIA" != success ]; then
-            echo 'Resultados disponíveis foram preservados; há blocos incompletos. Consulte os jobs e repita o ano necessário.'
+            echo 'Resultados disponíveis foram preservados; há blocos incompletos. Consulte os jobs e repita o ano necessário ou execute o histórico completo novamente.'
             exit 1
           fi
