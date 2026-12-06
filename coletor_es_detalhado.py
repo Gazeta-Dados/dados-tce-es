@@ -9,9 +9,7 @@ from playwright.async_api import async_playwright
 
 MODO_EXECUCAO = os.getenv("MODO_EXECUCAO", "mensal")  # 'mensal', 'historico_completo', 'teste_rapido', 'apenas_tabular'
 BLOCO_ID = os.getenv("BLOCO", "todos")
-AGORA = datetime.now()
-ANO_ATUAL = AGORA.year
-MES_ATUAL = AGORA.month
+ANO_ATUAL = datetime.now().year
 
 PASTA_DADOS = "dados"
 os.makedirs(PASTA_DADOS, exist_ok=True)
@@ -85,12 +83,6 @@ for cod, nome in MUNICIPIOS_ES_IBGE:
     MAPA_SLUG_IBGE[gerar_slug(nome)] = cod
 
 
-def anos_execucao_mensal():
-    if MES_ATUAL == 1:
-        return [ANO_ATUAL - 1, ANO_ATUAL]
-    return [ANO_ATUAL]
-
-
 def normalizar_mes(label):
     if not label:
         return None
@@ -155,25 +147,29 @@ def salvar_json(caminho, dados):
 
 def definir_escopo():
     if MODO_EXECUCAO == "teste_rapido":
-        return [("Estado", "Espírito Santo", "estado-es"), ("Município", "Afonso Cláudio", "afonso-claudio")], [2024, 2025]
-
-    anos = anos_execucao_mensal() if MODO_EXECUCAO == "mensal" else list(range(2019, ANO_ATUAL + 1))
-    entes = [("Estado", "Espírito Santo", "estado-es")]
-    todos_mun = [("Município", nome, gerar_slug(nome)) for nome in MUNICIPIOS_ES]
-
+        return [("Estado", "Espírito Santo", "estado-es")], [ANO_ATUAL - 1, ANO_ATUAL]
+    if MODO_EXECUCAO not in {"mensal", "historico_completo"}:
+        raise ValueError(f"MODO_EXECUCAO inválido: {MODO_EXECUCAO}")
+    ano = os.getenv("ANO_COLETA", "").strip()
+    if ano:
+        if not ano.isdigit() or not 2019 <= int(ano) <= ANO_ATUAL:
+            raise ValueError(f"ANO_COLETA inválido: {ano}")
+        anos = [int(ano)]
+    else:
+        anos = ([ANO_ATUAL - 1, ANO_ATUAL] if datetime.now().month == 1 else [ANO_ATUAL]) if MODO_EXECUCAO == "mensal" else list(range(2019, ANO_ATUAL + 1))
+    estado = [("Estado", "Espírito Santo", "estado-es")]
+    municipios = [("Município", nome, gerar_slug(nome)) for _, nome in MUNICIPIOS_ES_IBGE]
     if BLOCO_ID == "estado":
-        return entes, anos
-    if BLOCO_ID == "mun_1":
-        return todos_mun[:20], anos
-    if BLOCO_ID == "mun_2":
-        return todos_mun[20:40], anos
-    if BLOCO_ID == "mun_3":
-        return todos_mun[40:60], anos
-    if BLOCO_ID == "mun_4":
-        return todos_mun[60:], anos
-    # Tanto em 'mensal' quanto em 'historico_completo' com BLOCO='todos', inclui Estado + todos os Municípios
-    return entes + todos_mun, anos
-
+        return estado, anos
+    if BLOCO_ID == "todos":
+        return estado + municipios, anos
+    if BLOCO_ID.startswith("mun_") and BLOCO_ID[4:].isdigit():
+        bloco = int(BLOCO_ID[4:])
+        if 1 <= bloco <= 8:
+            tamanho, resto = divmod(len(municipios), 8)
+            inicio = (bloco - 1) * tamanho + min(bloco - 1, resto)
+            return municipios[inicio:inicio + tamanho + (bloco <= resto)], anos
+    raise ValueError(f"BLOCO inválido: {BLOCO_ID}")
 
 async def coletar_rota_api(context, tipo_ente, slug_ente, ano, chave, rota):
     if tipo_ente == "Estado":
@@ -183,7 +179,6 @@ async def coletar_rota_api(context, tipo_ente, slug_ente, ano, chave, rota):
 
     page = await context.new_page()
     api_capturada = {}
-    chamadas_multiplas = []
     quadros_tela = []
 
     async def on_response(response):
@@ -193,17 +188,9 @@ async def coletar_rota_api(context, tipo_ente, slug_ente, ano, chave, rota):
                 ct = response.headers.get("content-type", "")
                 if "application/json" in ct:
                     body = await response.json()
-                    partes_url = req_url.split("/api/")[-1].split("?", 1)
-                    endpoint = partes_url[0].replace("/", "_")
-                    query_str = partes_url[1] if len(partes_url) > 1 else ""
+                    endpoint = req_url.split("/api/")[-1].split("?")[0].replace("/", "_")
                     if "Settings_GetAll" not in endpoint:
-                        chave_unica = f"{endpoint}?{query_str}" if (endpoint in api_capturada and query_str) else endpoint
-                        api_capturada[chave_unica] = body
-                        chamadas_multiplas.append({
-                            "endpoint": endpoint,
-                            "query": query_str,
-                            "dados": body
-                        })
+                        api_capturada[endpoint] = body
         except Exception:
             pass
 
@@ -262,7 +249,6 @@ async def coletar_rota_api(context, tipo_ente, slug_ente, ano, chave, rota):
     return {
         "url_fonte": url,
         "series_api": api_capturada,
-        "chamadas_api_multiplas": chamadas_multiplas,
         "quadros_tela": quadros_tela
     }
 
@@ -389,62 +375,56 @@ def exportar_despesas_funcoes(base_mensal):
             ano_int = int(ano_str)
             desp_api = secoes.get("despesas", {}).get("series_api", {})
 
-            maiores = []
-            treemap = []
-
-            # Busca pelo sufixo do endpoint para capturar tanto Estado quanto Municípios
-            for k_api, v_api in desp_api.items():
-                if "GetMaioresDespesasLiquidadasPorFuncao" in k_api and isinstance(v_api, list):
-                    maiores = v_api
-                elif "GetTreemapDespesaLiquidadaPorClassificacaoFuncional" in k_api and isinstance(v_api, list):
-                    treemap = v_api
-
-            for item in maiores:
-                if isinstance(item, dict) and item.get("name"):
-                    linhas_funcoes.append({
-                        "codigo_ibge": ibge,
-                        "ente": nome,
-                        "tipo": tipo,
-                        "ano": ano_int,
-                        "nivel": "funcao_destaque",
-                        "codigo_funcao": str(item.get("codigo") or ""),
-                        "codigo_subfuncao": "",
-                        "funcao": item.get("name"),
-                        "subfuncao": "",
-                        "valor_liquidado_mi": to_mi(item.get("value")),
-                    })
-
-            for fn in treemap:
-                if not isinstance(fn, dict):
-                    continue
-                cod_fn = str(fn.get("codigo") or "")
-                label_fn = str(fn.get("label") or fn.get("name") or "")
-                linhas_funcoes.append({
-                    "codigo_ibge": ibge,
-                    "ente": nome,
-                    "tipo": tipo,
-                    "ano": ano_int,
-                    "nivel": "funcao_completa",
-                    "codigo_funcao": cod_fn,
-                    "codigo_subfuncao": "",
-                    "funcao": label_fn,
-                    "subfuncao": "",
-                    "valor_liquidado_mi": to_mi(fn.get("value")),
-                })
-                for sub in fn.get("data", []) or []:
-                    if isinstance(sub, dict):
+            maiores = desp_api.get("EstadoControllers_Despesa_GetMaioresDespesasLiquidadasPorFuncao", [])
+            if isinstance(maiores, list):
+                for item in maiores:
+                    if isinstance(item, dict) and item.get("name"):
                         linhas_funcoes.append({
                             "codigo_ibge": ibge,
                             "ente": nome,
                             "tipo": tipo,
                             "ano": ano_int,
-                            "nivel": "subfuncao",
-                            "codigo_funcao": cod_fn,
-                            "codigo_subfuncao": str(sub.get("codigo") or ""),
-                            "funcao": label_fn,
-                            "subfuncao": str(sub.get("label") or sub.get("name") or ""),
-                            "valor_liquidado_mi": to_mi(sub.get("value")),
+                            "nivel": "funcao_destaque",
+                            "codigo_funcao": "",
+                            "codigo_subfuncao": "",
+                            "funcao": item.get("name"),
+                            "subfuncao": "",
+                            "valor_liquidado_mi": to_mi(item.get("value")),
                         })
+
+            treemap = desp_api.get("EstadoControllers_Despesa_GetTreemapDespesaLiquidadaPorClassificacaoFuncional", [])
+            if isinstance(treemap, list):
+                for fn in treemap:
+                    if not isinstance(fn, dict):
+                        continue
+                    cod_fn = str(fn.get("codigo") or "")
+                    label_fn = str(fn.get("label") or "")
+                    linhas_funcoes.append({
+                        "codigo_ibge": ibge,
+                        "ente": nome,
+                        "tipo": tipo,
+                        "ano": ano_int,
+                        "nivel": "funcao_completa",
+                        "codigo_funcao": cod_fn,
+                        "codigo_subfuncao": "",
+                        "funcao": label_fn,
+                        "subfuncao": "",
+                        "valor_liquidado_mi": to_mi(fn.get("value")),
+                    })
+                    for sub in fn.get("data", []) or []:
+                        if isinstance(sub, dict):
+                            linhas_funcoes.append({
+                                "codigo_ibge": ibge,
+                                "ente": nome,
+                                "tipo": tipo,
+                                "ano": ano_int,
+                                "nivel": "subfuncao",
+                                "codigo_funcao": cod_fn,
+                                "codigo_subfuncao": str(sub.get("codigo") or ""),
+                                "funcao": label_fn,
+                                "subfuncao": str(sub.get("label") or ""),
+                                "valor_liquidado_mi": to_mi(sub.get("value")),
+                            })
 
     with open(ARQUIVO_TABULAR_FUNCOES_JSON, "w", encoding="utf-8") as f:
         json.dump(linhas_funcoes, f, ensure_ascii=False, indent=2)
@@ -491,7 +471,8 @@ async def main():
 
                     for chave, rota in ROTAS_MENSAL.items():
                         dados_rota = await coletar_rota_api(context, tipo_ente, slug_ente, ano, chave, rota)
-                        base_mensal["entes"][slug_ente]["anos"][ano_str][chave] = dados_rota
+                        if dados_rota["series_api"] or dados_rota["quadros_tela"]:
+                            base_mensal["entes"][slug_ente]["anos"][ano_str][chave] = dados_rota
 
                 salvar_json(ARQUIVO_BRUTO_MENSAL, base_mensal)
         finally:
