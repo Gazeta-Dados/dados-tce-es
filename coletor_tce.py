@@ -876,6 +876,12 @@ async def main():
         for municipio in mun_selecionados:
             entes_alvo.append({"tipo": "Município", "nome": municipio, "slug": gerar_slug(municipio)})
 
+    ano_unico = os.getenv("ANO_COLETA", "").strip()
+    if ano_unico:
+        if not ano_unico.isdigit() or not 2019 <= int(ano_unico) <= ANO_ATUAL:
+            raise ValueError(f"ANO_COLETA inválido: {ano_unico}")
+        anos_alvo = [int(ano_unico)]
+
     print(f"--- EXECUTANDO BLOCO: {BLOCO_ID} ({len(entes_alvo)} entes selecionados) | Anos: {anos_alvo} ---")
 
     async with async_playwright() as p:
