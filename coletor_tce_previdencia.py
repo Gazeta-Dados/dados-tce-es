@@ -175,6 +175,9 @@ async def descobrir_ugs_municipio(context, slug_ente, ano):
     url_base = f"https://paineldecontrole.tcees.tc.br/municipio/{ano}/{slug_ente}/previdencia/receitas"
     page = await context.new_page()
     ugs_encontradas = {}
+    regex_ug = re.compile(r"\b\d{3}E0[89]0000[12]\b")
+    # O portal redireciona para a URL com o código da UG e carrega as UGs pela API.
+    page.on("request", lambda req: [ugs_encontradas.setdefault(c, "") for c in regex_ug.findall(req.url)])
 
     try:
         await page.goto(url_base, wait_until="domcontentloaded", timeout=45000)
@@ -199,9 +202,16 @@ async def descobrir_ugs_municipio(context, slug_ente, ano):
             return out;
         }""")
 
+        for _ in range(20):  # espera o redirecionamento para a UG (até ~20 s)
+            if ugs_encontradas or regex_ug.search(page.url):
+                break
+            await asyncio.sleep(1)
+        await asyncio.sleep(2)
+        encontrados += [{"codigo": c, "texto": ""} for c in regex_ug.findall(page.url)]
+        encontrados += [{"codigo": c, "texto": ""} for c in list(ugs_encontradas) if not ugs_encontradas[c]]
         for item in encontrados:
             cod = item.get("codigo", "").strip()
-            if cod and cod not in ugs_encontradas:
+            if cod and not ugs_encontradas.get(cod):
                 desc = item.get("texto", "").strip()
                 if not desc:
                     if cod.endswith("E0800001"):
