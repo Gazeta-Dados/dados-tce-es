@@ -1,28 +1,32 @@
-name: Coleta TCE-ES (Paralela)
+name: Atualizar Dados TCE-ES
 
 on:
   schedule:
-    # Executa toda madrugada às 03:00 UTC (00:00 Brasília)
-    - cron: '0 3 * * *'
+    - cron: '0 3 * * *'  # 00:00 de Brasília
   workflow_dispatch:
     inputs:
-      ano:
-        description: 'Ano para coleta (deixe vazio para padrão)'
-        required: false
-        default: '2026'
+      modo:
+        description: 'Modo de execução (mensal, historico_completo, teste_rapido)'
+        required: true
+        default: 'mensal'
+        type: choice
+        options:
+          - mensal
+          - historico_completo
+          - teste_rapido
 
 jobs:
-  coletar_blocos:
-    name: Coletar ${{ matrix.bloco }}
+  coletar_principal:
+    name: Bloco Principal ${{ matrix.bloco }}
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 45
     strategy:
       fail-fast: false
       matrix:
-        bloco: [estado, mun_1, mun_2, mun_3, mun_4]
+        bloco: ["1", "2", "3", "4", "5", "6", "7", "8"]
 
     steps:
-      - name: Baixar código
+      - name: Baixar repositório
         uses: actions/checkout@v4
 
       - name: Configurar Python
@@ -33,56 +37,55 @@ jobs:
 
       - name: Instalar dependências
         run: |
-          pip install -r requirements.txt
+          pip install -r requirements.txt || pip install playwright
           playwright install --with-deps chromium
 
-      - name: Executar coletor do bloco
+      - name: Executar coletor_tce
         env:
-          BLOCO_ALVO: ${{ matrix.bloco }}
-          ANO_ALVO: ${{ github.event.inputs.ano || '2026' }}
+          BLOCO: ${{ matrix.bloco }}
+          MODO_EXECUCAO: ${{ github.event.inputs.modo || 'mensal' }}
         run: |
-          python coletor_tce.py --bloco "$BLOCO_ALVO" --ano "$ANO_ALVO"
+          python coletor_tce.py
 
-      - name: Salvar artefato parcial
-        uses: actions/upload-artifact@v4
-        with:
-          name: dados-${{ matrix.bloco }}
-          path: dados/parcial_*.json
-          retention-days: 1
+      - name: Commit e push das cidades do bloco
+        run: |
+          git config --global user.name 'Robô TCE-ES'
+          git config --global user.email 'robo@gazeta.dados'
+          git pull --rebase origin main || true
+          git add dados/
+          git diff --quiet && git diff --staged --quiet || (git commit -m "chore(tce): dados bloco ${{ matrix.bloco }} [skip ci]" && git push)
 
-  consolidar_e_publicar:
-    name: Consolidar e Atualizar DataDash
-    needs: coletar_blocos
+  coletar_detalhado_e_previdencia:
+    name: Detalhado (Mensal/Funções) e Previdência
     runs-on: ubuntu-latest
+    timeout-minutes: 60
     steps:
-      - name: Baixar código
+      - name: Baixar repositório
         uses: actions/checkout@v4
 
       - name: Configurar Python
         uses: actions/setup-python@v5
         with:
           python-version: '3.11'
+          cache: 'pip'
 
-      - name: Baixar todos os blocos coletados
-        uses: actions/download-artifact@v4
-        with:
-          path: dados/parciais
-
-      - name: Juntar parciais e gerar consolidado
+      - name: Instalar dependências
         run: |
-          python consolidar_blocos.py
+          pip install -r requirements.txt || pip install playwright
+          playwright install --with-deps chromium
+
+      - name: Executar coletor detalhado e previdência
+        env:
+          BLOCO: "todos"
+          MODO_EXECUCAO: ${{ github.event.inputs.modo || 'mensal' }}
+        run: |
+          python coletor_es_detalhado.py
           python coletor_tce_previdencia.py || true
 
-      - name: Commit e push no repositório
+      - name: Commit e push
         run: |
           git config --global user.name 'Robô TCE-ES'
           git config --global user.email 'robo@gazeta.dados'
+          git pull --rebase origin main || true
           git add dados/
-          git diff --quiet && git diff --staged --quiet || (git commit -m "chore(dados): atualização tce-es [skip ci]" && git push)
-
-      - name: Enviar dados consolidados ao DataDash
-        env:
-          ROBO_API_TOKEN: ${{ secrets.ROBO_API_TOKEN }}
-          DATADASH_URL: ${{ secrets.DATADASH_URL || 'https://datadashstudio.lovable.app' }}
-        run: |
-          python enviar_datadash.py || echo "Aviso: Envio via API pendente de configuração de secret."
+          git diff --quiet && git diff --staged --quiet || (git commit -m "chore(tce): detalhado e previdência [skip ci]" && git push)
