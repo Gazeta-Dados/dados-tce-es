@@ -5362,6 +5362,21 @@
               "displayValue": null
             }
           ],
+          "MunicipioControllers_Endividamento_GetDividaConsolidadaLiquidaAnual": {
+            "mes": 10,
+            "ano": 2026,
+            "nome": null,
+            "idEsferaAdministrativa": 0,
+            "nomeEsferaAdministrativa": null,
+            "valor": null,
+            "valor2": null,
+            "colunas": [],
+            "valores": {
+              "declarado": -119970633.7,
+              "valor": -119970633.7,
+              "valorPercentual": -20.635688758652414
+            }
+          },
           "MunicipioControllers_LimiteDespesaReceita_GetLimiteDespesaReceita": {
             "valorApurado": "81,11",
             "valorAlerta": 85.0,
@@ -5421,21 +5436,6 @@
               "displayValue": null
             }
           ],
-          "MunicipioControllers_Endividamento_GetDividaConsolidadaLiquidaAnual": {
-            "mes": 10,
-            "ano": 2026,
-            "nome": null,
-            "idEsferaAdministrativa": 0,
-            "nomeEsferaAdministrativa": null,
-            "valor": null,
-            "valor2": null,
-            "colunas": [],
-            "valores": {
-              "declarado": -119970633.7,
-              "valor": -119970633.7,
-              "valorPercentual": -20.635688758652414
-            }
-          },
           "MunicipioControllers_Educacao_GetIndicadoresVAATDespesaCapitalFUNDEBAplicadoAnual": [
             {
               "ano": 2022,
@@ -5465,38 +5465,6 @@
               "ano": 2026,
               "nome": "Out / 2026",
               "valor": 1521488.9,
-              "displayValue": null
-            }
-          ],
-          "MunicipioControllers_Educacao_GetIndicadoresVAATDespesaCapitalFUNDEBPercentualAplicadoAnual": [
-            {
-              "ano": 2022,
-              "nome": "2022",
-              "valor": null,
-              "displayValue": null
-            },
-            {
-              "ano": 2023,
-              "nome": "2023",
-              "valor": null,
-              "displayValue": null
-            },
-            {
-              "ano": 2024,
-              "nome": "2024",
-              "valor": null,
-              "displayValue": null
-            },
-            {
-              "ano": 2025,
-              "nome": "2025",
-              "valor": 16.88,
-              "displayValue": null
-            },
-            {
-              "ano": 2026,
-              "nome": "Out / 2026",
-              "valor": 19.76,
               "displayValue": null
             }
           ],
@@ -5564,7 +5532,7 @@
               "displayValue": null
             }
           ],
-          "MunicipioControllers_Educacao_GetIndicadoresVAATEducacaoInfantilFUNDEBPercentualAplicadoAnual": [
+          "MunicipioControllers_Educacao_GetIndicadoresVAATDespesaCapitalFUNDEBPercentualAplicadoAnual": [
             {
               "ano": 2022,
               "nome": "2022",
@@ -5586,109 +5554,13 @@
             {
               "ano": 2025,
               "nome": "2025",
-              "valor": 98.43,
+              "valor": 16.88,
               "displayValue": null
             },
             {
               "ano": 2026,
               "nome": "Out / 2026",
-              "valor": 89.17,
-              "displayValue": null
-            }
-          ],
-          "MunicipioControllers_Educacao_GetIndicadoresVAATEducacaoInfantilFUNDEBPercentualExigidoAnual": [
-            {
-              "ano": 2022,
-              "nome": "2022",
-              "valor": null,
-              "displayValue": null
-            },
-            {
-              "ano": 2023,
-              "nome": "2023",
-              "valor": null,
-              "displayValue": null
-            },
-            {
-              "ano": 2024,
-              "nome": "2024",
-              "valor": null,
-              "displayValue": null
-            },
-            {
-              "ano": 2025,
-              "nome": "2025",
-              "valor": 46.24,
-              "displayValue": null
-            },
-            {
-              "ano": 2026,
-              "nome": "Out / 2026",
-              "valor": 49.57,
-              "displayValue": null
-            }
-          ],
-          "MunicipioControllers_Educacao_GetIndicadoresTempoIntegralFUNDEBPercentualAplicadoAnual": [
-            {
-              "ano": 2022,
-              "nome": "2022",
-              "valor": null,
-              "displayValue": null
-            },
-            {
-              "ano": 2023,
-              "nome": "2023",
-              "valor": null,
-              "displayValue": null
-            },
-            {
-              "ano": 2024,
-              "nome": "2024",
-              "valor": null,
-              "displayValue": null
-            },
-            {
-              "ano": 2025,
-              "nome": "2025",
-              "valor": null,
-              "displayValue": null
-            },
-            {
-              "ano": 2026,
-              "nome": "Out / 2026",
-              "valor": 0.0,
-              "displayValue": null
-            }
-          ],
-          "MunicipioControllers_Educacao_GetIndicadoresTempoIntegralFUNDEBAplicadoAnual": [
-            {
-              "ano": 2022,
-              "nome": "2022",
-              "valor": null,
-              "displayValue": null
-            },
-            {
-              "ano": 2023,
-              "nome": "2023",
-              "valor": null,
-              "displayValue": null
-            },
-            {
-              "ano": 2024,
-              "nome": "2024",
-              "valor": null,
-              "displayValue": null
-            },
-            {
-              "ano": 2025,
-              "nome": "2025",
-              "valor": null,
-              "displayValue": null
-            },
-            {
-              "ano": 2026,
-              "nome": "Out / 2026",
-              "valor": 0.0,
+              "valor": 19.76,
               "displayValue": null
             }
           ],
@@ -5724,7 +5596,7 @@
               "displayValue": null
             }
           ],
-          "MunicipioControllers_Educacao_GetIndicadoresTempoIntegralFUNDEBExigidoAnual": [
+          "MunicipioControllers_Educacao_GetIndicadoresTempoIntegralFUNDEBPercentualAplicadoAnual": [
             {
               "ano": 2022,
               "nome": "2022",
@@ -5752,29 +5624,39 @@
             {
               "ano": 2026,
               "nome": "Out / 2026",
-              "valor": 4408935.54,
+              "valor": 0.0,
               "displayValue": null
             }
           ],
-          "MunicipioControllers_ReceitaDespesa_GetReceitaXDespesaResumoPorEsferaAdministrativaBarrasHorizontais?idEsferaAdministrativa=73&anoExercicio=2026": [
+          "MunicipioControllers_Educacao_GetIndicadoresVAATEducacaoInfantilFUNDEBPercentualAplicadoAnual": [
             {
-              "nome": "Receita prevista",
-              "valor": 500050753.04,
+              "ano": 2022,
+              "nome": "2022",
+              "valor": null,
               "displayValue": null
             },
             {
-              "nome": "Receita arrecadada",
-              "valor": 536985901.46,
+              "ano": 2023,
+              "nome": "2023",
+              "valor": null,
               "displayValue": null
             },
             {
-              "nome": "Despesa prevista",
-              "valor": 500050753.04,
+              "ano": 2024,
+              "nome": "2024",
+              "valor": null,
               "displayValue": null
             },
             {
-              "nome": "Despesa liquidada",
-              "valor": 470236728.81,
+              "ano": 2025,
+              "nome": "2025",
+              "valor": 98.43,
+              "displayValue": null
+            },
+            {
+              "ano": 2026,
+              "nome": "Out / 2026",
+              "valor": 89.17,
               "displayValue": null
             }
           ],
@@ -5810,7 +5692,7 @@
               "displayValue": null
             }
           ],
-          "MunicipioControllers_Educacao_GetIndicadoresVAATDespesaCapitalFUNDEBAplicadoAnual?idEsferaAdministrativa=73&anoExercicio=2026": [
+          "MunicipioControllers_Educacao_GetIndicadoresTempoIntegralFUNDEBAplicadoAnual": [
             {
               "ano": 2022,
               "nome": "2022",
@@ -5832,17 +5714,17 @@
             {
               "ano": 2025,
               "nome": "2025",
-              "valor": 1483885.43,
+              "valor": null,
               "displayValue": null
             },
             {
               "ano": 2026,
               "nome": "Out / 2026",
-              "valor": 1521488.9,
+              "valor": 0.0,
               "displayValue": null
             }
           ],
-          "MunicipioControllers_Educacao_GetIndicadoresVAATDespesaCapitalFUNDEBExigidoAnual?idEsferaAdministrativa=73&anoExercicio=2026": [
+          "MunicipioControllers_Educacao_GetIndicadoresTempoIntegralFUNDEBExigidoAnual": [
             {
               "ano": 2022,
               "nome": "2022",
@@ -5864,13 +5746,45 @@
             {
               "ano": 2025,
               "nome": "2025",
-              "valor": 1317867.69,
+              "valor": null,
               "displayValue": null
             },
             {
               "ano": 2026,
               "nome": "Out / 2026",
-              "valor": 1154976.22,
+              "valor": 4408935.54,
+              "displayValue": null
+            }
+          ],
+          "MunicipioControllers_Educacao_GetIndicadoresVAATEducacaoInfantilFUNDEBPercentualExigidoAnual": [
+            {
+              "ano": 2022,
+              "nome": "2022",
+              "valor": null,
+              "displayValue": null
+            },
+            {
+              "ano": 2023,
+              "nome": "2023",
+              "valor": null,
+              "displayValue": null
+            },
+            {
+              "ano": 2024,
+              "nome": "2024",
+              "valor": null,
+              "displayValue": null
+            },
+            {
+              "ano": 2025,
+              "nome": "2025",
+              "valor": 46.24,
+              "displayValue": null
+            },
+            {
+              "ano": 2026,
+              "nome": "Out / 2026",
+              "valor": 49.57,
               "displayValue": null
             }
           ],
@@ -5984,39 +5898,44 @@
               "comDebito": false
             }
           ],
-          "MunicipioControllers_Educacao_GetIndicadoresVAATDespesaCapitalFUNDEBPercentualExigidoAnual?idEsferaAdministrativa=73&anoExercicio=2026": [
+          "MunicipioControllers_ReceitaDespesa_GetReceitaXDespesaResumoPorEsferaAdministrativaBarrasHorizontais?idEsferaAdministrativa=73&anoExercicio=2026": [
             {
-              "ano": 2022,
-              "nome": "2022",
-              "valor": null,
+              "nome": "Receita prevista",
+              "valor": 500050753.04,
               "displayValue": null
             },
             {
-              "ano": 2023,
-              "nome": "2023",
-              "valor": null,
+              "nome": "Receita arrecadada",
+              "valor": 536985901.46,
               "displayValue": null
             },
             {
-              "ano": 2024,
-              "nome": "2024",
-              "valor": null,
+              "nome": "Despesa prevista",
+              "valor": 500050753.04,
               "displayValue": null
             },
             {
-              "ano": 2025,
-              "nome": "2025",
-              "valor": 15.0,
-              "displayValue": null
-            },
-            {
-              "ano": 2026,
-              "nome": "Out / 2026",
-              "valor": 15.0,
+              "nome": "Despesa liquidada",
+              "valor": 470236728.81,
               "displayValue": null
             }
           ],
-          "MunicipioControllers_Educacao_GetIndicadoresVAATDespesaCapitalFUNDEBPercentualAplicadoAnual?idEsferaAdministrativa=73&anoExercicio=2026": [
+          "MunicipioControllers_Educacao_GetSumario": {
+            "aplicacao": 86723082.83,
+            "valorDeclarado": 86723082.83,
+            "aplicacaoPercentual": 24.71,
+            "aplicacaoPerCapita": 6076.874979328709,
+            "participacaoMunicipal": 45896759.390641026,
+            "participacaoPerCapitaMunicipal": 6620.985935690414,
+            "rankingMunicipal": 8,
+            "rankingPerCapitaMunicipal": 56,
+            "receitaArrecadadaFUNDEBComputada": 110223388.4,
+            "aplicacaoPercentualMagisterioComputada": 74.56,
+            "receitaArrecadadaFUNDEB": 110223388.4,
+            "aplicacaoPercentualMagisterio": 74.56,
+            "valorComplementacaoCovid": 0
+          },
+          "MunicipioControllers_Educacao_GetIndicadoresVAATDespesaCapitalFUNDEBExigidoAnual?idEsferaAdministrativa=73&anoExercicio=2026": [
             {
               "ano": 2022,
               "nome": "2022",
@@ -6038,81 +5957,27 @@
             {
               "ano": 2025,
               "nome": "2025",
-              "valor": 16.88,
+              "valor": 1317867.69,
               "displayValue": null
             },
             {
               "ano": 2026,
               "nome": "Out / 2026",
-              "valor": 19.76,
+              "valor": 1154976.22,
               "displayValue": null
             }
           ],
           "MunicipioControllers_PrestacaoConta_GetProcessosPrefeituraECamara": [],
-          "MunicipioControllers_Educacao_GetIndicadoresVAATEducacaoInfantilFUNDEBAplicadoAnual?idEsferaAdministrativa=73&anoExercicio=2026": [
-            {
-              "ano": 2022,
-              "nome": "2022",
-              "valor": null,
-              "displayValue": null
-            },
-            {
-              "ano": 2023,
-              "nome": "2023",
-              "valor": null,
-              "displayValue": null
-            },
-            {
-              "ano": 2024,
-              "nome": "2024",
-              "valor": null,
-              "displayValue": null
-            },
-            {
-              "ano": 2025,
-              "nome": "2025",
-              "valor": 8647997.24,
-              "displayValue": null
-            },
-            {
-              "ano": 2026,
-              "nome": "Out / 2026",
-              "valor": 6865809.29,
-              "displayValue": null
-            }
-          ],
-          "MunicipioControllers_Educacao_GetIndicadoresVAATEducacaoInfantilFUNDEBExigidoAnual?idEsferaAdministrativa=73&anoExercicio=2026": [
-            {
-              "ano": 2022,
-              "nome": "2022",
-              "valor": null,
-              "displayValue": null
-            },
-            {
-              "ano": 2023,
-              "nome": "2023",
-              "valor": null,
-              "displayValue": null
-            },
-            {
-              "ano": 2024,
-              "nome": "2024",
-              "valor": null,
-              "displayValue": null
-            },
-            {
-              "ano": 2025,
-              "nome": "2025",
-              "valor": 4062546.8,
-              "displayValue": null
-            },
-            {
-              "ano": 2026,
-              "nome": "Out / 2026",
-              "valor": 3816811.42,
-              "displayValue": null
-            }
-          ],
+          "MunicipioControllers_Saude_GetSumario": {
+            "aplicacao": 51320740.54,
+            "valorDeclarado": 51320740.54,
+            "aplicacaoPercentual": 14.92,
+            "aplicacaoPerCapita": 644.6438374094032,
+            "participacaoMunicipal": 33461737.707692306,
+            "participacaoPerCapitaMunicipal": 628.8145545851149,
+            "rankingMunicipal": 12,
+            "rankingPerCapitaMunicipal": 56
+          },
           "MunicipioControllers_Educacao_GetIndicadoresTempoIntegralFUNDEBExigidoAnual?idEsferaAdministrativa=73&anoExercicio=2026": [
             {
               "ano": 2022,
@@ -6142,127 +6007,6 @@
               "ano": 2026,
               "nome": "Out / 2026",
               "valor": 4408935.54,
-              "displayValue": null
-            }
-          ],
-          "MunicipioControllers_Educacao_GetSumario": {
-            "aplicacao": 86723082.83,
-            "valorDeclarado": 86723082.83,
-            "aplicacaoPercentual": 24.71,
-            "aplicacaoPerCapita": 6076.874979328709,
-            "participacaoMunicipal": 45896759.390641026,
-            "participacaoPerCapitaMunicipal": 6620.985935690414,
-            "rankingMunicipal": 8,
-            "rankingPerCapitaMunicipal": 56,
-            "receitaArrecadadaFUNDEBComputada": 110223388.4,
-            "aplicacaoPercentualMagisterioComputada": 74.56,
-            "receitaArrecadadaFUNDEB": 110223388.4,
-            "aplicacaoPercentualMagisterio": 74.56,
-            "valorComplementacaoCovid": 0
-          },
-          "MunicipioControllers_Educacao_GetIndicadoresTempoIntegralFUNDEBPercentualExigidoAnual?idEsferaAdministrativa=73&anoExercicio=2026": [
-            {
-              "ano": 2022,
-              "nome": "2022",
-              "valor": null,
-              "displayValue": null
-            },
-            {
-              "ano": 2023,
-              "nome": "2023",
-              "valor": null,
-              "displayValue": null
-            },
-            {
-              "ano": 2024,
-              "nome": "2024",
-              "valor": null,
-              "displayValue": null
-            },
-            {
-              "ano": 2025,
-              "nome": "2025",
-              "valor": 4.0,
-              "displayValue": null
-            },
-            {
-              "ano": 2026,
-              "nome": "Out / 2026",
-              "valor": 4.0,
-              "displayValue": null
-            }
-          ],
-          "MunicipioControllers_Saude_GetSumario": {
-            "aplicacao": 51320740.54,
-            "valorDeclarado": 51320740.54,
-            "aplicacaoPercentual": 14.92,
-            "aplicacaoPerCapita": 644.6438374094032,
-            "participacaoMunicipal": 33461737.707692306,
-            "participacaoPerCapitaMunicipal": 628.8145545851149,
-            "rankingMunicipal": 12,
-            "rankingPerCapitaMunicipal": 56
-          },
-          "MunicipioControllers_Educacao_GetIndicadoresVAATEducacaoInfantilFUNDEBPercentualExigidoAnual?idEsferaAdministrativa=73&anoExercicio=2026": [
-            {
-              "ano": 2022,
-              "nome": "2022",
-              "valor": null,
-              "displayValue": null
-            },
-            {
-              "ano": 2023,
-              "nome": "2023",
-              "valor": null,
-              "displayValue": null
-            },
-            {
-              "ano": 2024,
-              "nome": "2024",
-              "valor": null,
-              "displayValue": null
-            },
-            {
-              "ano": 2025,
-              "nome": "2025",
-              "valor": 46.24,
-              "displayValue": null
-            },
-            {
-              "ano": 2026,
-              "nome": "Out / 2026",
-              "valor": 49.57,
-              "displayValue": null
-            }
-          ],
-          "MunicipioControllers_Educacao_GetIndicadoresVAATEducacaoInfantilFUNDEBPercentualAplicadoAnual?idEsferaAdministrativa=73&anoExercicio=2026": [
-            {
-              "ano": 2022,
-              "nome": "2022",
-              "valor": null,
-              "displayValue": null
-            },
-            {
-              "ano": 2023,
-              "nome": "2023",
-              "valor": null,
-              "displayValue": null
-            },
-            {
-              "ano": 2024,
-              "nome": "2024",
-              "valor": null,
-              "displayValue": null
-            },
-            {
-              "ano": 2025,
-              "nome": "2025",
-              "valor": 98.43,
-              "displayValue": null
-            },
-            {
-              "ano": 2026,
-              "nome": "Out / 2026",
-              "valor": 89.17,
               "displayValue": null
             }
           ],
@@ -6298,7 +6042,7 @@
               "displayValue": null
             }
           ],
-          "MunicipioControllers_Educacao_GetIndicadoresTempoIntegralFUNDEBPercentualAplicadoAnual?idEsferaAdministrativa=73&anoExercicio=2026": [
+          "MunicipioControllers_Educacao_GetIndicadoresTempoIntegralFUNDEBPercentualExigidoAnual?idEsferaAdministrativa=73&anoExercicio=2026": [
             {
               "ano": 2022,
               "nome": "2022",
@@ -6320,13 +6064,205 @@
             {
               "ano": 2025,
               "nome": "2025",
-              "valor": null,
+              "valor": 4.0,
               "displayValue": null
             },
             {
               "ano": 2026,
               "nome": "Out / 2026",
-              "valor": 0.0,
+              "valor": 4.0,
+              "displayValue": null
+            }
+          ],
+          "MunicipioControllers_Educacao_GetIndicadoresVAATEducacaoInfantilFUNDEBPercentualAplicadoAnual?idEsferaAdministrativa=73&anoExercicio=2026": [
+            {
+              "ano": 2022,
+              "nome": "2022",
+              "valor": null,
+              "displayValue": null
+            },
+            {
+              "ano": 2023,
+              "nome": "2023",
+              "valor": null,
+              "displayValue": null
+            },
+            {
+              "ano": 2024,
+              "nome": "2024",
+              "valor": null,
+              "displayValue": null
+            },
+            {
+              "ano": 2025,
+              "nome": "2025",
+              "valor": 98.43,
+              "displayValue": null
+            },
+            {
+              "ano": 2026,
+              "nome": "Out / 2026",
+              "valor": 89.17,
+              "displayValue": null
+            }
+          ],
+          "MunicipioControllers_Educacao_GetIndicadoresVAATDespesaCapitalFUNDEBAplicadoAnual?idEsferaAdministrativa=73&anoExercicio=2026": [
+            {
+              "ano": 2022,
+              "nome": "2022",
+              "valor": null,
+              "displayValue": null
+            },
+            {
+              "ano": 2023,
+              "nome": "2023",
+              "valor": null,
+              "displayValue": null
+            },
+            {
+              "ano": 2024,
+              "nome": "2024",
+              "valor": null,
+              "displayValue": null
+            },
+            {
+              "ano": 2025,
+              "nome": "2025",
+              "valor": 1483885.43,
+              "displayValue": null
+            },
+            {
+              "ano": 2026,
+              "nome": "Out / 2026",
+              "valor": 1521488.9,
+              "displayValue": null
+            }
+          ],
+          "MunicipioControllers_Educacao_GetIndicadoresVAATDespesaCapitalFUNDEBPercentualExigidoAnual?idEsferaAdministrativa=73&anoExercicio=2026": [
+            {
+              "ano": 2022,
+              "nome": "2022",
+              "valor": null,
+              "displayValue": null
+            },
+            {
+              "ano": 2023,
+              "nome": "2023",
+              "valor": null,
+              "displayValue": null
+            },
+            {
+              "ano": 2024,
+              "nome": "2024",
+              "valor": null,
+              "displayValue": null
+            },
+            {
+              "ano": 2025,
+              "nome": "2025",
+              "valor": 15.0,
+              "displayValue": null
+            },
+            {
+              "ano": 2026,
+              "nome": "Out / 2026",
+              "valor": 15.0,
+              "displayValue": null
+            }
+          ],
+          "MunicipioControllers_Educacao_GetIndicadoresVAATEducacaoInfantilFUNDEBExigidoAnual?idEsferaAdministrativa=73&anoExercicio=2026": [
+            {
+              "ano": 2022,
+              "nome": "2022",
+              "valor": null,
+              "displayValue": null
+            },
+            {
+              "ano": 2023,
+              "nome": "2023",
+              "valor": null,
+              "displayValue": null
+            },
+            {
+              "ano": 2024,
+              "nome": "2024",
+              "valor": null,
+              "displayValue": null
+            },
+            {
+              "ano": 2025,
+              "nome": "2025",
+              "valor": 4062546.8,
+              "displayValue": null
+            },
+            {
+              "ano": 2026,
+              "nome": "Out / 2026",
+              "valor": 3816811.42,
+              "displayValue": null
+            }
+          ],
+          "MunicipioControllers_Educacao_GetIndicadoresVAATEducacaoInfantilFUNDEBPercentualExigidoAnual?idEsferaAdministrativa=73&anoExercicio=2026": [
+            {
+              "ano": 2022,
+              "nome": "2022",
+              "valor": null,
+              "displayValue": null
+            },
+            {
+              "ano": 2023,
+              "nome": "2023",
+              "valor": null,
+              "displayValue": null
+            },
+            {
+              "ano": 2024,
+              "nome": "2024",
+              "valor": null,
+              "displayValue": null
+            },
+            {
+              "ano": 2025,
+              "nome": "2025",
+              "valor": 46.24,
+              "displayValue": null
+            },
+            {
+              "ano": 2026,
+              "nome": "Out / 2026",
+              "valor": 49.57,
+              "displayValue": null
+            }
+          ],
+          "MunicipioControllers_Educacao_GetIndicadoresVAATEducacaoInfantilFUNDEBAplicadoAnual?idEsferaAdministrativa=73&anoExercicio=2026": [
+            {
+              "ano": 2022,
+              "nome": "2022",
+              "valor": null,
+              "displayValue": null
+            },
+            {
+              "ano": 2023,
+              "nome": "2023",
+              "valor": null,
+              "displayValue": null
+            },
+            {
+              "ano": 2024,
+              "nome": "2024",
+              "valor": null,
+              "displayValue": null
+            },
+            {
+              "ano": 2025,
+              "nome": "2025",
+              "valor": 8647997.24,
+              "displayValue": null
+            },
+            {
+              "ano": 2026,
+              "nome": "Out / 2026",
+              "valor": 6865809.29,
               "displayValue": null
             }
           ],
@@ -6440,6 +6376,71 @@
               "comDebito": false
             }
           ],
+          "MunicipioControllers_Educacao_GetIndicadoresTempoIntegralFUNDEBPercentualAplicadoAnual?idEsferaAdministrativa=73&anoExercicio=2026": [
+            {
+              "ano": 2022,
+              "nome": "2022",
+              "valor": null,
+              "displayValue": null
+            },
+            {
+              "ano": 2023,
+              "nome": "2023",
+              "valor": null,
+              "displayValue": null
+            },
+            {
+              "ano": 2024,
+              "nome": "2024",
+              "valor": null,
+              "displayValue": null
+            },
+            {
+              "ano": 2025,
+              "nome": "2025",
+              "valor": null,
+              "displayValue": null
+            },
+            {
+              "ano": 2026,
+              "nome": "Out / 2026",
+              "valor": 0.0,
+              "displayValue": null
+            }
+          ],
+          "MunicipioControllers_Educacao_GetIndicadoresVAATDespesaCapitalFUNDEBPercentualAplicadoAnual?idEsferaAdministrativa=73&anoExercicio=2026": [
+            {
+              "ano": 2022,
+              "nome": "2022",
+              "valor": null,
+              "displayValue": null
+            },
+            {
+              "ano": 2023,
+              "nome": "2023",
+              "valor": null,
+              "displayValue": null
+            },
+            {
+              "ano": 2024,
+              "nome": "2024",
+              "valor": null,
+              "displayValue": null
+            },
+            {
+              "ano": 2025,
+              "nome": "2025",
+              "valor": 16.88,
+              "displayValue": null
+            },
+            {
+              "ano": 2026,
+              "nome": "Out / 2026",
+              "valor": 19.76,
+              "displayValue": null
+            }
+          ],
+          "MunicipioControllers_PrestacaoConta_GetProcessosPrefeituraECamara?idEsferaAdministrativa=73&anoExercicio=2026": [],
           "MunicipioControllers_PessoalLegislativo_GetSumario": {
             "valor": 15961404.36,
             "valorDeclarado": 15961404.36,
@@ -6450,18 +6451,6 @@
             "participacaoPerCapitaMunicipal": 121.747765,
             "rankingMunicipal": 9,
             "rankingPerCapitaMunicipal": 13
-          },
-          "MunicipioControllers_PrestacaoConta_GetProcessosPrefeituraECamara?idEsferaAdministrativa=73&anoExercicio=2026": [],
-          "MunicipioControllers_PessoalExecutivo_GetSumario": {
-            "valor": 230559854.81,
-            "valorDeclarado": 230559854.81,
-            "valorPercentual": 39.95,
-            "valorPerCapita": 2896.080375,
-            "valorRCL": 577084607.58,
-            "participacaoMunicipal": 142525139.39384615,
-            "participacaoPerCapitaMunicipal": 2678.339147,
-            "rankingMunicipal": 12,
-            "rankingPerCapitaMunicipal": 50
           },
           "MunicipioControllers_PessoalConsolidado_GetSumario": {
             "valor": 246521259.17,
@@ -6474,20 +6463,16 @@
             "rankingMunicipal": 12,
             "rankingPerCapitaMunicipal": 48
           },
-          "MunicipioControllers_Educacao_GetSumario?anoExercicio=2026&idEsferaAdministrativa=73": {
-            "aplicacao": 86723082.83,
-            "valorDeclarado": 86723082.83,
-            "aplicacaoPercentual": 24.71,
-            "aplicacaoPerCapita": 6076.874979328709,
-            "participacaoMunicipal": 45896759.390641026,
-            "participacaoPerCapitaMunicipal": 6620.985935690414,
-            "rankingMunicipal": 8,
-            "rankingPerCapitaMunicipal": 56,
-            "receitaArrecadadaFUNDEBComputada": 110223388.4,
-            "aplicacaoPercentualMagisterioComputada": 74.56,
-            "receitaArrecadadaFUNDEB": 110223388.4,
-            "aplicacaoPercentualMagisterio": 74.56,
-            "valorComplementacaoCovid": 0
+          "MunicipioControllers_PessoalExecutivo_GetSumario": {
+            "valor": 230559854.81,
+            "valorDeclarado": 230559854.81,
+            "valorPercentual": 39.95,
+            "valorPerCapita": 2896.080375,
+            "valorRCL": 577084607.58,
+            "participacaoMunicipal": 142525139.39384615,
+            "participacaoPerCapitaMunicipal": 2678.339147,
+            "rankingMunicipal": 12,
+            "rankingPerCapitaMunicipal": 50
           },
           "MunicipioControllers_ObrigacaoEnvio_GetObrigacaoEnvioPrefeituraECamara": [
             {
@@ -6585,6 +6570,21 @@
               "informacaoConcurso": []
             }
           ],
+          "MunicipioControllers_Educacao_GetSumario?anoExercicio=2026&idEsferaAdministrativa=73": {
+            "aplicacao": 86723082.83,
+            "valorDeclarado": 86723082.83,
+            "aplicacaoPercentual": 24.71,
+            "aplicacaoPerCapita": 6076.874979328709,
+            "participacaoMunicipal": 45896759.390641026,
+            "participacaoPerCapitaMunicipal": 6620.985935690414,
+            "rankingMunicipal": 8,
+            "rankingPerCapitaMunicipal": 56,
+            "receitaArrecadadaFUNDEBComputada": 110223388.4,
+            "aplicacaoPercentualMagisterioComputada": 74.56,
+            "receitaArrecadadaFUNDEB": 110223388.4,
+            "aplicacaoPercentualMagisterio": 74.56,
+            "valorComplementacaoCovid": 0
+          },
           "MunicipioControllers_ObrigacaoEnvio_GetObrigacaoEnvioPrefeituraECamara?idEsferaAdministrativa=73&anoExercicio=2026": [
             {
               "codigoEsferaAdministrativa": "073",
@@ -6725,6 +6725,25 @@
             ]
           },
           {
+            "endpoint": "MunicipioControllers_Endividamento_GetDividaConsolidadaLiquidaAnual",
+            "query": "idEsferaAdministrativa=73&anoExercicio=2026",
+            "dados": {
+              "mes": 10,
+              "ano": 2026,
+              "nome": null,
+              "idEsferaAdministrativa": 0,
+              "nomeEsferaAdministrativa": null,
+              "valor": null,
+              "valor2": null,
+              "colunas": [],
+              "valores": {
+                "declarado": -119970633.7,
+                "valor": -119970633.7,
+                "valorPercentual": -20.635688758652414
+              }
+            }
+          },
+          {
             "endpoint": "MunicipioControllers_LimiteDespesaReceita_GetLimiteDespesaReceita",
             "query": "anoExercicio=2026&idEsferaAdministrativa=73",
             "dados": {
@@ -6796,25 +6815,6 @@
             ]
           },
           {
-            "endpoint": "MunicipioControllers_Endividamento_GetDividaConsolidadaLiquidaAnual",
-            "query": "idEsferaAdministrativa=73&anoExercicio=2026",
-            "dados": {
-              "mes": 10,
-              "ano": 2026,
-              "nome": null,
-              "idEsferaAdministrativa": 0,
-              "nomeEsferaAdministrativa": null,
-              "valor": null,
-              "valor2": null,
-              "colunas": [],
-              "valores": {
-                "declarado": -119970633.7,
-                "valor": -119970633.7,
-                "valorPercentual": -20.635688758652414
-              }
-            }
-          },
-          {
             "endpoint": "MunicipioControllers_Educacao_GetIndicadoresVAATDespesaCapitalFUNDEBAplicadoAnual",
             "query": "idEsferaAdministrativa=73&anoExercicio=2026",
             "dados": [
@@ -6846,42 +6846,6 @@
                 "ano": 2026,
                 "nome": "Out / 2026",
                 "valor": 1521488.9,
-                "displayValue": null
-              }
-            ]
-          },
-          {
-            "endpoint": "MunicipioControllers_Educacao_GetIndicadoresVAATDespesaCapitalFUNDEBPercentualAplicadoAnual",
-            "query": "idEsferaAdministrativa=73&anoExercicio=2026",
-            "dados": [
-              {
-                "ano": 2022,
-                "nome": "2022",
-                "valor": null,
-                "displayValue": null
-              },
-              {
-                "ano": 2023,
-                "nome": "2023",
-                "valor": null,
-                "displayValue": null
-              },
-              {
-                "ano": 2024,
-                "nome": "2024",
-                "valor": null,
-                "displayValue": null
-              },
-              {
-                "ano": 2025,
-                "nome": "2025",
-                "valor": 16.88,
-                "displayValue": null
-              },
-              {
-                "ano": 2026,
-                "nome": "Out / 2026",
-                "valor": 19.76,
                 "displayValue": null
               }
             ]
@@ -6959,7 +6923,7 @@
             ]
           },
           {
-            "endpoint": "MunicipioControllers_Educacao_GetIndicadoresVAATEducacaoInfantilFUNDEBPercentualAplicadoAnual",
+            "endpoint": "MunicipioControllers_Educacao_GetIndicadoresVAATDespesaCapitalFUNDEBPercentualAplicadoAnual",
             "query": "idEsferaAdministrativa=73&anoExercicio=2026",
             "dados": [
               {
@@ -6983,121 +6947,13 @@
               {
                 "ano": 2025,
                 "nome": "2025",
-                "valor": 98.43,
+                "valor": 16.88,
                 "displayValue": null
               },
               {
                 "ano": 2026,
                 "nome": "Out / 2026",
-                "valor": 89.17,
-                "displayValue": null
-              }
-            ]
-          },
-          {
-            "endpoint": "MunicipioControllers_Educacao_GetIndicadoresVAATEducacaoInfantilFUNDEBPercentualExigidoAnual",
-            "query": "idEsferaAdministrativa=73&anoExercicio=2026",
-            "dados": [
-              {
-                "ano": 2022,
-                "nome": "2022",
-                "valor": null,
-                "displayValue": null
-              },
-              {
-                "ano": 2023,
-                "nome": "2023",
-                "valor": null,
-                "displayValue": null
-              },
-              {
-                "ano": 2024,
-                "nome": "2024",
-                "valor": null,
-                "displayValue": null
-              },
-              {
-                "ano": 2025,
-                "nome": "2025",
-                "valor": 46.24,
-                "displayValue": null
-              },
-              {
-                "ano": 2026,
-                "nome": "Out / 2026",
-                "valor": 49.57,
-                "displayValue": null
-              }
-            ]
-          },
-          {
-            "endpoint": "MunicipioControllers_Educacao_GetIndicadoresTempoIntegralFUNDEBPercentualAplicadoAnual",
-            "query": "idEsferaAdministrativa=73&anoExercicio=2026",
-            "dados": [
-              {
-                "ano": 2022,
-                "nome": "2022",
-                "valor": null,
-                "displayValue": null
-              },
-              {
-                "ano": 2023,
-                "nome": "2023",
-                "valor": null,
-                "displayValue": null
-              },
-              {
-                "ano": 2024,
-                "nome": "2024",
-                "valor": null,
-                "displayValue": null
-              },
-              {
-                "ano": 2025,
-                "nome": "2025",
-                "valor": null,
-                "displayValue": null
-              },
-              {
-                "ano": 2026,
-                "nome": "Out / 2026",
-                "valor": 0.0,
-                "displayValue": null
-              }
-            ]
-          },
-          {
-            "endpoint": "MunicipioControllers_Educacao_GetIndicadoresTempoIntegralFUNDEBAplicadoAnual",
-            "query": "idEsferaAdministrativa=73&anoExercicio=2026",
-            "dados": [
-              {
-                "ano": 2022,
-                "nome": "2022",
-                "valor": null,
-                "displayValue": null
-              },
-              {
-                "ano": 2023,
-                "nome": "2023",
-                "valor": null,
-                "displayValue": null
-              },
-              {
-                "ano": 2024,
-                "nome": "2024",
-                "valor": null,
-                "displayValue": null
-              },
-              {
-                "ano": 2025,
-                "nome": "2025",
-                "valor": null,
-                "displayValue": null
-              },
-              {
-                "ano": 2026,
-                "nome": "Out / 2026",
-                "valor": 0.0,
+                "valor": 19.76,
                 "displayValue": null
               }
             ]
@@ -7139,7 +6995,7 @@
             ]
           },
           {
-            "endpoint": "MunicipioControllers_Educacao_GetIndicadoresTempoIntegralFUNDEBExigidoAnual",
+            "endpoint": "MunicipioControllers_Educacao_GetIndicadoresTempoIntegralFUNDEBPercentualAplicadoAnual",
             "query": "idEsferaAdministrativa=73&anoExercicio=2026",
             "dados": [
               {
@@ -7169,33 +7025,43 @@
               {
                 "ano": 2026,
                 "nome": "Out / 2026",
-                "valor": 4408935.54,
+                "valor": 0.0,
                 "displayValue": null
               }
             ]
           },
           {
-            "endpoint": "MunicipioControllers_ReceitaDespesa_GetReceitaXDespesaResumoPorEsferaAdministrativaBarrasHorizontais",
+            "endpoint": "MunicipioControllers_Educacao_GetIndicadoresVAATEducacaoInfantilFUNDEBPercentualAplicadoAnual",
             "query": "idEsferaAdministrativa=73&anoExercicio=2026",
             "dados": [
               {
-                "nome": "Receita prevista",
-                "valor": 500050753.04,
+                "ano": 2022,
+                "nome": "2022",
+                "valor": null,
                 "displayValue": null
               },
               {
-                "nome": "Receita arrecadada",
-                "valor": 536985901.46,
+                "ano": 2023,
+                "nome": "2023",
+                "valor": null,
                 "displayValue": null
               },
               {
-                "nome": "Despesa prevista",
-                "valor": 500050753.04,
+                "ano": 2024,
+                "nome": "2024",
+                "valor": null,
                 "displayValue": null
               },
               {
-                "nome": "Despesa liquidada",
-                "valor": 470236728.81,
+                "ano": 2025,
+                "nome": "2025",
+                "valor": 98.43,
+                "displayValue": null
+              },
+              {
+                "ano": 2026,
+                "nome": "Out / 2026",
+                "valor": 89.17,
                 "displayValue": null
               }
             ]
@@ -7237,7 +7103,7 @@
             ]
           },
           {
-            "endpoint": "MunicipioControllers_Educacao_GetIndicadoresVAATDespesaCapitalFUNDEBAplicadoAnual",
+            "endpoint": "MunicipioControllers_Educacao_GetIndicadoresTempoIntegralFUNDEBAplicadoAnual",
             "query": "idEsferaAdministrativa=73&anoExercicio=2026",
             "dados": [
               {
@@ -7261,16 +7127,247 @@
               {
                 "ano": 2025,
                 "nome": "2025",
-                "valor": 1483885.43,
+                "valor": null,
                 "displayValue": null
               },
               {
                 "ano": 2026,
                 "nome": "Out / 2026",
-                "valor": 1521488.9,
+                "valor": 0.0,
                 "displayValue": null
               }
             ]
+          },
+          {
+            "endpoint": "MunicipioControllers_Educacao_GetIndicadoresTempoIntegralFUNDEBExigidoAnual",
+            "query": "idEsferaAdministrativa=73&anoExercicio=2026",
+            "dados": [
+              {
+                "ano": 2022,
+                "nome": "2022",
+                "valor": null,
+                "displayValue": null
+              },
+              {
+                "ano": 2023,
+                "nome": "2023",
+                "valor": null,
+                "displayValue": null
+              },
+              {
+                "ano": 2024,
+                "nome": "2024",
+                "valor": null,
+                "displayValue": null
+              },
+              {
+                "ano": 2025,
+                "nome": "2025",
+                "valor": null,
+                "displayValue": null
+              },
+              {
+                "ano": 2026,
+                "nome": "Out / 2026",
+                "valor": 4408935.54,
+                "displayValue": null
+              }
+            ]
+          },
+          {
+            "endpoint": "MunicipioControllers_Educacao_GetIndicadoresVAATEducacaoInfantilFUNDEBPercentualExigidoAnual",
+            "query": "idEsferaAdministrativa=73&anoExercicio=2026",
+            "dados": [
+              {
+                "ano": 2022,
+                "nome": "2022",
+                "valor": null,
+                "displayValue": null
+              },
+              {
+                "ano": 2023,
+                "nome": "2023",
+                "valor": null,
+                "displayValue": null
+              },
+              {
+                "ano": 2024,
+                "nome": "2024",
+                "valor": null,
+                "displayValue": null
+              },
+              {
+                "ano": 2025,
+                "nome": "2025",
+                "valor": 46.24,
+                "displayValue": null
+              },
+              {
+                "ano": 2026,
+                "nome": "Out / 2026",
+                "valor": 49.57,
+                "displayValue": null
+              }
+            ]
+          },
+          {
+            "endpoint": "MunicipioControllers_ObrigacaoEnvio_GetUnidadeGestoraPendenciaEnvioPCM",
+            "query": "anoExercicio=2026&codigoUnidadeGestora=073E0700001",
+            "dados": [
+              {
+                "mes": 1,
+                "dataLimite": "2026-03-13T23:59:59",
+                "dataHomologacao": "2026-03-13T10:36:02.917",
+                "naoEnviaFolha": false,
+                "emDia": true,
+                "comAtraso": false,
+                "comDebito": false
+              },
+              {
+                "mes": 2,
+                "dataLimite": "2026-03-20T23:59:59",
+                "dataHomologacao": "2026-03-20T12:48:48.507",
+                "naoEnviaFolha": false,
+                "emDia": true,
+                "comAtraso": false,
+                "comDebito": false
+              },
+              {
+                "mes": 3,
+                "dataLimite": "2026-04-28T23:59:59",
+                "dataHomologacao": "2026-04-28T15:11:27.023",
+                "naoEnviaFolha": false,
+                "emDia": true,
+                "comAtraso": false,
+                "comDebito": false
+              },
+              {
+                "mes": 4,
+                "dataLimite": "2026-05-20T23:59:59",
+                "dataHomologacao": "2026-05-20T15:52:30.62",
+                "naoEnviaFolha": false,
+                "emDia": true,
+                "comAtraso": false,
+                "comDebito": false
+              },
+              {
+                "mes": 5,
+                "dataLimite": "2026-06-22T23:59:59",
+                "dataHomologacao": "2026-06-22T12:10:00.097",
+                "naoEnviaFolha": false,
+                "emDia": true,
+                "comAtraso": false,
+                "comDebito": false
+              },
+              {
+                "mes": 6,
+                "dataLimite": "2026-07-21T23:59:59",
+                "dataHomologacao": "2026-07-20T11:40:39.847",
+                "naoEnviaFolha": false,
+                "emDia": true,
+                "comAtraso": false,
+                "comDebito": false
+              },
+              {
+                "mes": 7,
+                "dataLimite": "2026-08-20T23:59:59",
+                "dataHomologacao": "2026-08-20T15:16:39.787",
+                "naoEnviaFolha": false,
+                "emDia": true,
+                "comAtraso": false,
+                "comDebito": false
+              },
+              {
+                "mes": 8,
+                "dataLimite": "2026-09-21T23:59:59",
+                "dataHomologacao": "2026-09-21T17:53:46.27",
+                "naoEnviaFolha": false,
+                "emDia": true,
+                "comAtraso": false,
+                "comDebito": false
+              },
+              {
+                "mes": 9,
+                "dataLimite": "2026-10-21T23:59:59",
+                "dataHomologacao": "2026-10-20T17:52:50.733",
+                "naoEnviaFolha": false,
+                "emDia": true,
+                "comAtraso": false,
+                "comDebito": false
+              },
+              {
+                "mes": 10,
+                "dataLimite": "2026-11-25T23:59:59",
+                "dataHomologacao": null,
+                "naoEnviaFolha": false,
+                "emDia": false,
+                "comAtraso": false,
+                "comDebito": true
+              },
+              {
+                "mes": 11,
+                "dataLimite": "2026-12-17T23:59:59",
+                "dataHomologacao": null,
+                "naoEnviaFolha": false,
+                "emDia": false,
+                "comAtraso": false,
+                "comDebito": false
+              },
+              {
+                "mes": 12,
+                "dataLimite": "2027-02-19T23:59:59",
+                "dataHomologacao": null,
+                "naoEnviaFolha": false,
+                "emDia": false,
+                "comAtraso": false,
+                "comDebito": false
+              }
+            ]
+          },
+          {
+            "endpoint": "MunicipioControllers_ReceitaDespesa_GetReceitaXDespesaResumoPorEsferaAdministrativaBarrasHorizontais",
+            "query": "idEsferaAdministrativa=73&anoExercicio=2026",
+            "dados": [
+              {
+                "nome": "Receita prevista",
+                "valor": 500050753.04,
+                "displayValue": null
+              },
+              {
+                "nome": "Receita arrecadada",
+                "valor": 536985901.46,
+                "displayValue": null
+              },
+              {
+                "nome": "Despesa prevista",
+                "valor": 500050753.04,
+                "displayValue": null
+              },
+              {
+                "nome": "Despesa liquidada",
+                "valor": 470236728.81,
+                "displayValue": null
+              }
+            ]
+          },
+          {
+            "endpoint": "MunicipioControllers_Educacao_GetSumario",
+            "query": "anoExercicio=2026&idEsferaAdministrativa=73",
+            "dados": {
+              "aplicacao": 86723082.83,
+              "valorDeclarado": 86723082.83,
+              "aplicacaoPercentual": 24.71,
+              "aplicacaoPerCapita": 6076.874979328709,
+              "participacaoMunicipal": 45896759.390641026,
+              "participacaoPerCapitaMunicipal": 6620.985935690414,
+              "rankingMunicipal": 8,
+              "rankingPerCapitaMunicipal": 56,
+              "receitaArrecadadaFUNDEBComputada": 110223388.4,
+              "aplicacaoPercentualMagisterioComputada": 74.56,
+              "receitaArrecadadaFUNDEB": 110223388.4,
+              "aplicacaoPercentualMagisterio": 74.56,
+              "valorComplementacaoCovid": 0
+            }
           },
           {
             "endpoint": "MunicipioControllers_Educacao_GetIndicadoresVAATDespesaCapitalFUNDEBExigidoAnual",
@@ -7309,6 +7406,349 @@
             ]
           },
           {
+            "endpoint": "MunicipioControllers_PrestacaoConta_GetProcessosPrefeituraECamara",
+            "query": "idEsferaAdministrativa=73&anoExercicio=2026",
+            "dados": []
+          },
+          {
+            "endpoint": "MunicipioControllers_Saude_GetSumario",
+            "query": "anoExercicio=2026&idEsferaAdministrativa=73",
+            "dados": {
+              "aplicacao": 51320740.54,
+              "valorDeclarado": 51320740.54,
+              "aplicacaoPercentual": 14.92,
+              "aplicacaoPerCapita": 644.6438374094032,
+              "participacaoMunicipal": 33461737.707692306,
+              "participacaoPerCapitaMunicipal": 628.8145545851149,
+              "rankingMunicipal": 12,
+              "rankingPerCapitaMunicipal": 56
+            }
+          },
+          {
+            "endpoint": "MunicipioControllers_Educacao_GetIndicadoresTempoIntegralFUNDEBExigidoAnual",
+            "query": "idEsferaAdministrativa=73&anoExercicio=2026",
+            "dados": [
+              {
+                "ano": 2022,
+                "nome": "2022",
+                "valor": null,
+                "displayValue": null
+              },
+              {
+                "ano": 2023,
+                "nome": "2023",
+                "valor": null,
+                "displayValue": null
+              },
+              {
+                "ano": 2024,
+                "nome": "2024",
+                "valor": null,
+                "displayValue": null
+              },
+              {
+                "ano": 2025,
+                "nome": "2025",
+                "valor": null,
+                "displayValue": null
+              },
+              {
+                "ano": 2026,
+                "nome": "Out / 2026",
+                "valor": 4408935.54,
+                "displayValue": null
+              }
+            ]
+          },
+          {
+            "endpoint": "MunicipioControllers_Educacao_GetIndicadoresTempoIntegralFUNDEBAplicadoAnual",
+            "query": "idEsferaAdministrativa=73&anoExercicio=2026",
+            "dados": [
+              {
+                "ano": 2022,
+                "nome": "2022",
+                "valor": null,
+                "displayValue": null
+              },
+              {
+                "ano": 2023,
+                "nome": "2023",
+                "valor": null,
+                "displayValue": null
+              },
+              {
+                "ano": 2024,
+                "nome": "2024",
+                "valor": null,
+                "displayValue": null
+              },
+              {
+                "ano": 2025,
+                "nome": "2025",
+                "valor": null,
+                "displayValue": null
+              },
+              {
+                "ano": 2026,
+                "nome": "Out / 2026",
+                "valor": 0.0,
+                "displayValue": null
+              }
+            ]
+          },
+          {
+            "endpoint": "MunicipioControllers_Educacao_GetIndicadoresTempoIntegralFUNDEBPercentualExigidoAnual",
+            "query": "idEsferaAdministrativa=73&anoExercicio=2026",
+            "dados": [
+              {
+                "ano": 2022,
+                "nome": "2022",
+                "valor": null,
+                "displayValue": null
+              },
+              {
+                "ano": 2023,
+                "nome": "2023",
+                "valor": null,
+                "displayValue": null
+              },
+              {
+                "ano": 2024,
+                "nome": "2024",
+                "valor": null,
+                "displayValue": null
+              },
+              {
+                "ano": 2025,
+                "nome": "2025",
+                "valor": 4.0,
+                "displayValue": null
+              },
+              {
+                "ano": 2026,
+                "nome": "Out / 2026",
+                "valor": 4.0,
+                "displayValue": null
+              }
+            ]
+          },
+          {
+            "endpoint": "MunicipioControllers_Educacao_GetIndicadoresVAATEducacaoInfantilFUNDEBPercentualAplicadoAnual",
+            "query": "idEsferaAdministrativa=73&anoExercicio=2026",
+            "dados": [
+              {
+                "ano": 2022,
+                "nome": "2022",
+                "valor": null,
+                "displayValue": null
+              },
+              {
+                "ano": 2023,
+                "nome": "2023",
+                "valor": null,
+                "displayValue": null
+              },
+              {
+                "ano": 2024,
+                "nome": "2024",
+                "valor": null,
+                "displayValue": null
+              },
+              {
+                "ano": 2025,
+                "nome": "2025",
+                "valor": 98.43,
+                "displayValue": null
+              },
+              {
+                "ano": 2026,
+                "nome": "Out / 2026",
+                "valor": 89.17,
+                "displayValue": null
+              }
+            ]
+          },
+          {
+            "endpoint": "MunicipioControllers_Educacao_GetIndicadoresVAATDespesaCapitalFUNDEBAplicadoAnual",
+            "query": "idEsferaAdministrativa=73&anoExercicio=2026",
+            "dados": [
+              {
+                "ano": 2022,
+                "nome": "2022",
+                "valor": null,
+                "displayValue": null
+              },
+              {
+                "ano": 2023,
+                "nome": "2023",
+                "valor": null,
+                "displayValue": null
+              },
+              {
+                "ano": 2024,
+                "nome": "2024",
+                "valor": null,
+                "displayValue": null
+              },
+              {
+                "ano": 2025,
+                "nome": "2025",
+                "valor": 1483885.43,
+                "displayValue": null
+              },
+              {
+                "ano": 2026,
+                "nome": "Out / 2026",
+                "valor": 1521488.9,
+                "displayValue": null
+              }
+            ]
+          },
+          {
+            "endpoint": "MunicipioControllers_Educacao_GetIndicadoresVAATDespesaCapitalFUNDEBPercentualExigidoAnual",
+            "query": "idEsferaAdministrativa=73&anoExercicio=2026",
+            "dados": [
+              {
+                "ano": 2022,
+                "nome": "2022",
+                "valor": null,
+                "displayValue": null
+              },
+              {
+                "ano": 2023,
+                "nome": "2023",
+                "valor": null,
+                "displayValue": null
+              },
+              {
+                "ano": 2024,
+                "nome": "2024",
+                "valor": null,
+                "displayValue": null
+              },
+              {
+                "ano": 2025,
+                "nome": "2025",
+                "valor": 15.0,
+                "displayValue": null
+              },
+              {
+                "ano": 2026,
+                "nome": "Out / 2026",
+                "valor": 15.0,
+                "displayValue": null
+              }
+            ]
+          },
+          {
+            "endpoint": "MunicipioControllers_Educacao_GetIndicadoresVAATEducacaoInfantilFUNDEBExigidoAnual",
+            "query": "idEsferaAdministrativa=73&anoExercicio=2026",
+            "dados": [
+              {
+                "ano": 2022,
+                "nome": "2022",
+                "valor": null,
+                "displayValue": null
+              },
+              {
+                "ano": 2023,
+                "nome": "2023",
+                "valor": null,
+                "displayValue": null
+              },
+              {
+                "ano": 2024,
+                "nome": "2024",
+                "valor": null,
+                "displayValue": null
+              },
+              {
+                "ano": 2025,
+                "nome": "2025",
+                "valor": 4062546.8,
+                "displayValue": null
+              },
+              {
+                "ano": 2026,
+                "nome": "Out / 2026",
+                "valor": 3816811.42,
+                "displayValue": null
+              }
+            ]
+          },
+          {
+            "endpoint": "MunicipioControllers_Educacao_GetIndicadoresVAATEducacaoInfantilFUNDEBPercentualExigidoAnual",
+            "query": "idEsferaAdministrativa=73&anoExercicio=2026",
+            "dados": [
+              {
+                "ano": 2022,
+                "nome": "2022",
+                "valor": null,
+                "displayValue": null
+              },
+              {
+                "ano": 2023,
+                "nome": "2023",
+                "valor": null,
+                "displayValue": null
+              },
+              {
+                "ano": 2024,
+                "nome": "2024",
+                "valor": null,
+                "displayValue": null
+              },
+              {
+                "ano": 2025,
+                "nome": "2025",
+                "valor": 46.24,
+                "displayValue": null
+              },
+              {
+                "ano": 2026,
+                "nome": "Out / 2026",
+                "valor": 49.57,
+                "displayValue": null
+              }
+            ]
+          },
+          {
+            "endpoint": "MunicipioControllers_Educacao_GetIndicadoresVAATEducacaoInfantilFUNDEBAplicadoAnual",
+            "query": "idEsferaAdministrativa=73&anoExercicio=2026",
+            "dados": [
+              {
+                "ano": 2022,
+                "nome": "2022",
+                "valor": null,
+                "displayValue": null
+              },
+              {
+                "ano": 2023,
+                "nome": "2023",
+                "valor": null,
+                "displayValue": null
+              },
+              {
+                "ano": 2024,
+                "nome": "2024",
+                "valor": null,
+                "displayValue": null
+              },
+              {
+                "ano": 2025,
+                "nome": "2025",
+                "valor": 8647997.24,
+                "displayValue": null
+              },
+              {
+                "ano": 2026,
+                "nome": "Out / 2026",
+                "valor": 6865809.29,
+                "displayValue": null
+              }
+            ]
+          },
+          {
             "endpoint": "MunicipioControllers_ObrigacaoEnvio_GetUnidadeGestoraPendenciaEnvioPCM",
             "query": "anoExercicio=2026&codigoUnidadeGestora=073E0700001",
             "dados": [
@@ -7423,7 +7863,7 @@
             ]
           },
           {
-            "endpoint": "MunicipioControllers_Educacao_GetIndicadoresVAATDespesaCapitalFUNDEBPercentualExigidoAnual",
+            "endpoint": "MunicipioControllers_Educacao_GetIndicadoresTempoIntegralFUNDEBPercentualAplicadoAnual",
             "query": "idEsferaAdministrativa=73&anoExercicio=2026",
             "dados": [
               {
@@ -7447,13 +7887,13 @@
               {
                 "ano": 2025,
                 "nome": "2025",
-                "valor": 15.0,
+                "valor": null,
                 "displayValue": null
               },
               {
                 "ano": 2026,
                 "nome": "Out / 2026",
-                "valor": 15.0,
+                "valor": 0.0,
                 "displayValue": null
               }
             ]
@@ -7500,441 +7940,6 @@
             "dados": []
           },
           {
-            "endpoint": "MunicipioControllers_Educacao_GetIndicadoresVAATEducacaoInfantilFUNDEBAplicadoAnual",
-            "query": "idEsferaAdministrativa=73&anoExercicio=2026",
-            "dados": [
-              {
-                "ano": 2022,
-                "nome": "2022",
-                "valor": null,
-                "displayValue": null
-              },
-              {
-                "ano": 2023,
-                "nome": "2023",
-                "valor": null,
-                "displayValue": null
-              },
-              {
-                "ano": 2024,
-                "nome": "2024",
-                "valor": null,
-                "displayValue": null
-              },
-              {
-                "ano": 2025,
-                "nome": "2025",
-                "valor": 8647997.24,
-                "displayValue": null
-              },
-              {
-                "ano": 2026,
-                "nome": "Out / 2026",
-                "valor": 6865809.29,
-                "displayValue": null
-              }
-            ]
-          },
-          {
-            "endpoint": "MunicipioControllers_Educacao_GetIndicadoresVAATEducacaoInfantilFUNDEBExigidoAnual",
-            "query": "idEsferaAdministrativa=73&anoExercicio=2026",
-            "dados": [
-              {
-                "ano": 2022,
-                "nome": "2022",
-                "valor": null,
-                "displayValue": null
-              },
-              {
-                "ano": 2023,
-                "nome": "2023",
-                "valor": null,
-                "displayValue": null
-              },
-              {
-                "ano": 2024,
-                "nome": "2024",
-                "valor": null,
-                "displayValue": null
-              },
-              {
-                "ano": 2025,
-                "nome": "2025",
-                "valor": 4062546.8,
-                "displayValue": null
-              },
-              {
-                "ano": 2026,
-                "nome": "Out / 2026",
-                "valor": 3816811.42,
-                "displayValue": null
-              }
-            ]
-          },
-          {
-            "endpoint": "MunicipioControllers_Educacao_GetIndicadoresTempoIntegralFUNDEBExigidoAnual",
-            "query": "idEsferaAdministrativa=73&anoExercicio=2026",
-            "dados": [
-              {
-                "ano": 2022,
-                "nome": "2022",
-                "valor": null,
-                "displayValue": null
-              },
-              {
-                "ano": 2023,
-                "nome": "2023",
-                "valor": null,
-                "displayValue": null
-              },
-              {
-                "ano": 2024,
-                "nome": "2024",
-                "valor": null,
-                "displayValue": null
-              },
-              {
-                "ano": 2025,
-                "nome": "2025",
-                "valor": null,
-                "displayValue": null
-              },
-              {
-                "ano": 2026,
-                "nome": "Out / 2026",
-                "valor": 4408935.54,
-                "displayValue": null
-              }
-            ]
-          },
-          {
-            "endpoint": "MunicipioControllers_Educacao_GetSumario",
-            "query": "anoExercicio=2026&idEsferaAdministrativa=73",
-            "dados": {
-              "aplicacao": 86723082.83,
-              "valorDeclarado": 86723082.83,
-              "aplicacaoPercentual": 24.71,
-              "aplicacaoPerCapita": 6076.874979328709,
-              "participacaoMunicipal": 45896759.390641026,
-              "participacaoPerCapitaMunicipal": 6620.985935690414,
-              "rankingMunicipal": 8,
-              "rankingPerCapitaMunicipal": 56,
-              "receitaArrecadadaFUNDEBComputada": 110223388.4,
-              "aplicacaoPercentualMagisterioComputada": 74.56,
-              "receitaArrecadadaFUNDEB": 110223388.4,
-              "aplicacaoPercentualMagisterio": 74.56,
-              "valorComplementacaoCovid": 0
-            }
-          },
-          {
-            "endpoint": "MunicipioControllers_Educacao_GetIndicadoresTempoIntegralFUNDEBPercentualExigidoAnual",
-            "query": "idEsferaAdministrativa=73&anoExercicio=2026",
-            "dados": [
-              {
-                "ano": 2022,
-                "nome": "2022",
-                "valor": null,
-                "displayValue": null
-              },
-              {
-                "ano": 2023,
-                "nome": "2023",
-                "valor": null,
-                "displayValue": null
-              },
-              {
-                "ano": 2024,
-                "nome": "2024",
-                "valor": null,
-                "displayValue": null
-              },
-              {
-                "ano": 2025,
-                "nome": "2025",
-                "valor": 4.0,
-                "displayValue": null
-              },
-              {
-                "ano": 2026,
-                "nome": "Out / 2026",
-                "valor": 4.0,
-                "displayValue": null
-              }
-            ]
-          },
-          {
-            "endpoint": "MunicipioControllers_Saude_GetSumario",
-            "query": "anoExercicio=2026&idEsferaAdministrativa=73",
-            "dados": {
-              "aplicacao": 51320740.54,
-              "valorDeclarado": 51320740.54,
-              "aplicacaoPercentual": 14.92,
-              "aplicacaoPerCapita": 644.6438374094032,
-              "participacaoMunicipal": 33461737.707692306,
-              "participacaoPerCapitaMunicipal": 628.8145545851149,
-              "rankingMunicipal": 12,
-              "rankingPerCapitaMunicipal": 56
-            }
-          },
-          {
-            "endpoint": "MunicipioControllers_Educacao_GetIndicadoresVAATEducacaoInfantilFUNDEBPercentualExigidoAnual",
-            "query": "idEsferaAdministrativa=73&anoExercicio=2026",
-            "dados": [
-              {
-                "ano": 2022,
-                "nome": "2022",
-                "valor": null,
-                "displayValue": null
-              },
-              {
-                "ano": 2023,
-                "nome": "2023",
-                "valor": null,
-                "displayValue": null
-              },
-              {
-                "ano": 2024,
-                "nome": "2024",
-                "valor": null,
-                "displayValue": null
-              },
-              {
-                "ano": 2025,
-                "nome": "2025",
-                "valor": 46.24,
-                "displayValue": null
-              },
-              {
-                "ano": 2026,
-                "nome": "Out / 2026",
-                "valor": 49.57,
-                "displayValue": null
-              }
-            ]
-          },
-          {
-            "endpoint": "MunicipioControllers_Educacao_GetIndicadoresVAATEducacaoInfantilFUNDEBPercentualAplicadoAnual",
-            "query": "idEsferaAdministrativa=73&anoExercicio=2026",
-            "dados": [
-              {
-                "ano": 2022,
-                "nome": "2022",
-                "valor": null,
-                "displayValue": null
-              },
-              {
-                "ano": 2023,
-                "nome": "2023",
-                "valor": null,
-                "displayValue": null
-              },
-              {
-                "ano": 2024,
-                "nome": "2024",
-                "valor": null,
-                "displayValue": null
-              },
-              {
-                "ano": 2025,
-                "nome": "2025",
-                "valor": 98.43,
-                "displayValue": null
-              },
-              {
-                "ano": 2026,
-                "nome": "Out / 2026",
-                "valor": 89.17,
-                "displayValue": null
-              }
-            ]
-          },
-          {
-            "endpoint": "MunicipioControllers_Educacao_GetIndicadoresTempoIntegralFUNDEBAplicadoAnual",
-            "query": "idEsferaAdministrativa=73&anoExercicio=2026",
-            "dados": [
-              {
-                "ano": 2022,
-                "nome": "2022",
-                "valor": null,
-                "displayValue": null
-              },
-              {
-                "ano": 2023,
-                "nome": "2023",
-                "valor": null,
-                "displayValue": null
-              },
-              {
-                "ano": 2024,
-                "nome": "2024",
-                "valor": null,
-                "displayValue": null
-              },
-              {
-                "ano": 2025,
-                "nome": "2025",
-                "valor": null,
-                "displayValue": null
-              },
-              {
-                "ano": 2026,
-                "nome": "Out / 2026",
-                "valor": 0.0,
-                "displayValue": null
-              }
-            ]
-          },
-          {
-            "endpoint": "MunicipioControllers_Educacao_GetIndicadoresTempoIntegralFUNDEBPercentualAplicadoAnual",
-            "query": "idEsferaAdministrativa=73&anoExercicio=2026",
-            "dados": [
-              {
-                "ano": 2022,
-                "nome": "2022",
-                "valor": null,
-                "displayValue": null
-              },
-              {
-                "ano": 2023,
-                "nome": "2023",
-                "valor": null,
-                "displayValue": null
-              },
-              {
-                "ano": 2024,
-                "nome": "2024",
-                "valor": null,
-                "displayValue": null
-              },
-              {
-                "ano": 2025,
-                "nome": "2025",
-                "valor": null,
-                "displayValue": null
-              },
-              {
-                "ano": 2026,
-                "nome": "Out / 2026",
-                "valor": 0.0,
-                "displayValue": null
-              }
-            ]
-          },
-          {
-            "endpoint": "MunicipioControllers_ObrigacaoEnvio_GetUnidadeGestoraPendenciaEnvioPCM",
-            "query": "anoExercicio=2026&codigoUnidadeGestora=073E0700001",
-            "dados": [
-              {
-                "mes": 1,
-                "dataLimite": "2026-03-13T23:59:59",
-                "dataHomologacao": "2026-03-13T10:36:02.917",
-                "naoEnviaFolha": false,
-                "emDia": true,
-                "comAtraso": false,
-                "comDebito": false
-              },
-              {
-                "mes": 2,
-                "dataLimite": "2026-03-20T23:59:59",
-                "dataHomologacao": "2026-03-20T12:48:48.507",
-                "naoEnviaFolha": false,
-                "emDia": true,
-                "comAtraso": false,
-                "comDebito": false
-              },
-              {
-                "mes": 3,
-                "dataLimite": "2026-04-28T23:59:59",
-                "dataHomologacao": "2026-04-28T15:11:27.023",
-                "naoEnviaFolha": false,
-                "emDia": true,
-                "comAtraso": false,
-                "comDebito": false
-              },
-              {
-                "mes": 4,
-                "dataLimite": "2026-05-20T23:59:59",
-                "dataHomologacao": "2026-05-20T15:52:30.62",
-                "naoEnviaFolha": false,
-                "emDia": true,
-                "comAtraso": false,
-                "comDebito": false
-              },
-              {
-                "mes": 5,
-                "dataLimite": "2026-06-22T23:59:59",
-                "dataHomologacao": "2026-06-22T12:10:00.097",
-                "naoEnviaFolha": false,
-                "emDia": true,
-                "comAtraso": false,
-                "comDebito": false
-              },
-              {
-                "mes": 6,
-                "dataLimite": "2026-07-21T23:59:59",
-                "dataHomologacao": "2026-07-20T11:40:39.847",
-                "naoEnviaFolha": false,
-                "emDia": true,
-                "comAtraso": false,
-                "comDebito": false
-              },
-              {
-                "mes": 7,
-                "dataLimite": "2026-08-20T23:59:59",
-                "dataHomologacao": "2026-08-20T15:16:39.787",
-                "naoEnviaFolha": false,
-                "emDia": true,
-                "comAtraso": false,
-                "comDebito": false
-              },
-              {
-                "mes": 8,
-                "dataLimite": "2026-09-21T23:59:59",
-                "dataHomologacao": "2026-09-21T17:53:46.27",
-                "naoEnviaFolha": false,
-                "emDia": true,
-                "comAtraso": false,
-                "comDebito": false
-              },
-              {
-                "mes": 9,
-                "dataLimite": "2026-10-21T23:59:59",
-                "dataHomologacao": "2026-10-20T17:52:50.733",
-                "naoEnviaFolha": false,
-                "emDia": true,
-                "comAtraso": false,
-                "comDebito": false
-              },
-              {
-                "mes": 10,
-                "dataLimite": "2026-11-25T23:59:59",
-                "dataHomologacao": null,
-                "naoEnviaFolha": false,
-                "emDia": false,
-                "comAtraso": false,
-                "comDebito": true
-              },
-              {
-                "mes": 11,
-                "dataLimite": "2026-12-17T23:59:59",
-                "dataHomologacao": null,
-                "naoEnviaFolha": false,
-                "emDia": false,
-                "comAtraso": false,
-                "comDebito": false
-              },
-              {
-                "mes": 12,
-                "dataLimite": "2027-02-19T23:59:59",
-                "dataHomologacao": null,
-                "naoEnviaFolha": false,
-                "emDia": false,
-                "comAtraso": false,
-                "comDebito": false
-              }
-            ]
-          },
-          {
             "endpoint": "MunicipioControllers_PessoalLegislativo_GetSumario",
             "query": "idEsferaAdministrativa=73&anoExercicio=2026",
             "dados": {
@@ -7947,26 +7952,6 @@
               "participacaoPerCapitaMunicipal": 121.747765,
               "rankingMunicipal": 9,
               "rankingPerCapitaMunicipal": 13
-            }
-          },
-          {
-            "endpoint": "MunicipioControllers_PrestacaoConta_GetProcessosPrefeituraECamara",
-            "query": "idEsferaAdministrativa=73&anoExercicio=2026",
-            "dados": []
-          },
-          {
-            "endpoint": "MunicipioControllers_PessoalExecutivo_GetSumario",
-            "query": "idEsferaAdministrativa=73&anoExercicio=2026",
-            "dados": {
-              "valor": 230559854.81,
-              "valorDeclarado": 230559854.81,
-              "valorPercentual": 39.95,
-              "valorPerCapita": 2896.080375,
-              "valorRCL": 577084607.58,
-              "participacaoMunicipal": 142525139.39384615,
-              "participacaoPerCapitaMunicipal": 2678.339147,
-              "rankingMunicipal": 12,
-              "rankingPerCapitaMunicipal": 50
             }
           },
           {
@@ -7985,28 +7970,19 @@
             }
           },
           {
-            "endpoint": "MunicipioControllers_Educacao_GetSumario",
-            "query": "anoExercicio=2026&idEsferaAdministrativa=73",
-            "dados": {
-              "aplicacao": 86723082.83,
-              "valorDeclarado": 86723082.83,
-              "aplicacaoPercentual": 24.71,
-              "aplicacaoPerCapita": 6076.874979328709,
-              "participacaoMunicipal": 45896759.390641026,
-              "participacaoPerCapitaMunicipal": 6620.985935690414,
-              "rankingMunicipal": 8,
-              "rankingPerCapitaMunicipal": 56,
-              "receitaArrecadadaFUNDEBComputada": 110223388.4,
-              "aplicacaoPercentualMagisterioComputada": 74.56,
-              "receitaArrecadadaFUNDEB": 110223388.4,
-              "aplicacaoPercentualMagisterio": 74.56,
-              "valorComplementacaoCovid": 0
-            }
-          },
-          {
-            "endpoint": "MunicipioControllers_PrestacaoConta_GetProcessosPrefeituraECamara",
+            "endpoint": "MunicipioControllers_PessoalExecutivo_GetSumario",
             "query": "idEsferaAdministrativa=73&anoExercicio=2026",
-            "dados": []
+            "dados": {
+              "valor": 230559854.81,
+              "valorDeclarado": 230559854.81,
+              "valorPercentual": 39.95,
+              "valorPerCapita": 2896.080375,
+              "valorRCL": 577084607.58,
+              "participacaoMunicipal": 142525139.39384615,
+              "participacaoPerCapitaMunicipal": 2678.339147,
+              "rankingMunicipal": 12,
+              "rankingPerCapitaMunicipal": 50
+            }
           },
           {
             "endpoint": "MunicipioControllers_ObrigacaoEnvio_GetObrigacaoEnvioPrefeituraECamara",
@@ -8133,6 +8109,11 @@
             }
           },
           {
+            "endpoint": "MunicipioControllers_PrestacaoConta_GetProcessosPrefeituraECamara",
+            "query": "idEsferaAdministrativa=73&anoExercicio=2026",
+            "dados": []
+          },
+          {
             "endpoint": "MunicipioControllers_Educacao_GetSumario",
             "query": "anoExercicio=2026&idEsferaAdministrativa=73",
             "dados": {
@@ -8369,6 +8350,163 @@
                 "informacaoConcurso": []
               }
             ]
+          },
+          {
+            "endpoint": "MunicipioControllers_Educacao_GetSumario",
+            "query": "anoExercicio=2026&idEsferaAdministrativa=73",
+            "dados": {
+              "aplicacao": 86723082.83,
+              "valorDeclarado": 86723082.83,
+              "aplicacaoPercentual": 24.71,
+              "aplicacaoPerCapita": 6076.874979328709,
+              "participacaoMunicipal": 45896759.390641026,
+              "participacaoPerCapitaMunicipal": 6620.985935690414,
+              "rankingMunicipal": 8,
+              "rankingPerCapitaMunicipal": 56,
+              "receitaArrecadadaFUNDEBComputada": 110223388.4,
+              "aplicacaoPercentualMagisterioComputada": 74.56,
+              "receitaArrecadadaFUNDEB": 110223388.4,
+              "aplicacaoPercentualMagisterio": 74.56,
+              "valorComplementacaoCovid": 0
+            }
+          },
+          {
+            "endpoint": "MunicipioControllers_Educacao_GetSumario",
+            "query": "anoExercicio=2026&idEsferaAdministrativa=73",
+            "dados": {
+              "aplicacao": 86723082.83,
+              "valorDeclarado": 86723082.83,
+              "aplicacaoPercentual": 24.71,
+              "aplicacaoPerCapita": 6076.874979328709,
+              "participacaoMunicipal": 45896759.390641026,
+              "participacaoPerCapitaMunicipal": 6620.985935690414,
+              "rankingMunicipal": 8,
+              "rankingPerCapitaMunicipal": 56,
+              "receitaArrecadadaFUNDEBComputada": 110223388.4,
+              "aplicacaoPercentualMagisterioComputada": 74.56,
+              "receitaArrecadadaFUNDEB": 110223388.4,
+              "aplicacaoPercentualMagisterio": 74.56,
+              "valorComplementacaoCovid": 0
+            }
+          },
+          {
+            "endpoint": "MunicipioControllers_ObrigacaoEnvio_GetObrigacaoEnvioPrefeituraECamara",
+            "query": "idEsferaAdministrativa=73&anoExercicio=2026",
+            "dados": [
+              {
+                "codigoEsferaAdministrativa": "073",
+                "codigo": "073L0200001",
+                "nome": "Câmara Municipal de Viana",
+                "nomeUnidadeGestoraResponsavel": "",
+                "emDiaAtos": true,
+                "comAtrasoAtos": false,
+                "comDebitoAtos": false,
+                "emDiaPCA": true,
+                "comAtrasoPCA": false,
+                "comDebitoPCA": false,
+                "emDiaPCF": true,
+                "comAtrasoPCF": false,
+                "comDebitoPCF": false,
+                "naoEnviaFolha": false,
+                "comDelegacaoEnvioPCF": false,
+                "emDiaPCM": true,
+                "comAtrasoPCM": false,
+                "comDebitoPCM": false,
+                "emDiaRCO": true,
+                "comAtrasoRCO": false,
+                "comDebitoRCO": false,
+                "emDiaRCB": false,
+                "comAtrasoRCB": false,
+                "comDebitoRCB": true,
+                "enviaPCA": true,
+                "enviaPCM": true,
+                "enviaAtos": true,
+                "enviaPCF": true,
+                "enviaRCO": true,
+                "enviaRCB": false,
+                "pcaGovernoEnviado": null,
+                "pcaGestaoEnviado": true,
+                "pcmEnviado": true,
+                "lrfEnviado": true,
+                "atosEnviado": true,
+                "pcfEnviado": true,
+                "rcoEnviado": true,
+                "rcbEnviado": true,
+                "mesAtrasoPCM": 0,
+                "dataLimiteEnvioPCM": "0001-01-01T00:00:00",
+                "mesAtrasoPCF": 0,
+                "dataLimiteEnvioPCF": "0001-01-01T00:00:00",
+                "dataHomologacao": null,
+                "unidadeGestoraPendenciaLRF": null,
+                "informacaoConcurso": []
+              },
+              {
+                "codigoEsferaAdministrativa": "073",
+                "codigo": "073E0700001",
+                "nome": "Prefeitura Municipal de Viana",
+                "nomeUnidadeGestoraResponsavel": "",
+                "emDiaAtos": true,
+                "comAtrasoAtos": false,
+                "comDebitoAtos": false,
+                "emDiaPCA": true,
+                "comAtrasoPCA": false,
+                "comDebitoPCA": false,
+                "emDiaPCF": true,
+                "comAtrasoPCF": false,
+                "comDebitoPCF": false,
+                "naoEnviaFolha": false,
+                "comDelegacaoEnvioPCF": false,
+                "emDiaPCM": false,
+                "comAtrasoPCM": false,
+                "comDebitoPCM": true,
+                "emDiaRCO": true,
+                "comAtrasoRCO": false,
+                "comDebitoRCO": false,
+                "emDiaRCB": false,
+                "comAtrasoRCB": false,
+                "comDebitoRCB": true,
+                "enviaPCA": true,
+                "enviaPCM": true,
+                "enviaAtos": true,
+                "enviaPCF": true,
+                "enviaRCO": true,
+                "enviaRCB": false,
+                "pcaGovernoEnviado": true,
+                "pcaGestaoEnviado": true,
+                "pcmEnviado": true,
+                "lrfEnviado": true,
+                "atosEnviado": true,
+                "pcfEnviado": true,
+                "rcoEnviado": true,
+                "rcbEnviado": true,
+                "mesAtrasoPCM": 0,
+                "dataLimiteEnvioPCM": "0001-01-01T00:00:00",
+                "mesAtrasoPCF": 0,
+                "dataLimiteEnvioPCF": "0001-01-01T00:00:00",
+                "dataHomologacao": null,
+                "unidadeGestoraPendenciaLRF": null,
+                "informacaoConcurso": []
+              }
+            ]
+          },
+          {
+            "endpoint": "MunicipioControllers_Educacao_GetSumario",
+            "query": "anoExercicio=2026&idEsferaAdministrativa=73",
+            "dados": {
+              "aplicacao": 86723082.83,
+              "valorDeclarado": 86723082.83,
+              "aplicacaoPercentual": 24.71,
+              "aplicacaoPerCapita": 6076.874979328709,
+              "participacaoMunicipal": 45896759.390641026,
+              "participacaoPerCapitaMunicipal": 6620.985935690414,
+              "rankingMunicipal": 8,
+              "rankingPerCapitaMunicipal": 56,
+              "receitaArrecadadaFUNDEBComputada": 110223388.4,
+              "aplicacaoPercentualMagisterioComputada": 74.56,
+              "receitaArrecadadaFUNDEB": 110223388.4,
+              "aplicacaoPercentualMagisterio": 74.56,
+              "valorComplementacaoCovid": 0
+            }
           },
           {
             "endpoint": "MunicipioControllers_ObrigacaoEnvio_GetObrigacaoEnvioEmDia",
@@ -8377,144 +8515,6 @@
               "2026": true,
               "2025": true,
               "2024": true
-            }
-          },
-          {
-            "endpoint": "MunicipioControllers_Educacao_GetSumario",
-            "query": "anoExercicio=2026&idEsferaAdministrativa=73",
-            "dados": {
-              "aplicacao": 86723082.83,
-              "valorDeclarado": 86723082.83,
-              "aplicacaoPercentual": 24.71,
-              "aplicacaoPerCapita": 6076.874979328709,
-              "participacaoMunicipal": 45896759.390641026,
-              "participacaoPerCapitaMunicipal": 6620.985935690414,
-              "rankingMunicipal": 8,
-              "rankingPerCapitaMunicipal": 56,
-              "receitaArrecadadaFUNDEBComputada": 110223388.4,
-              "aplicacaoPercentualMagisterioComputada": 74.56,
-              "receitaArrecadadaFUNDEB": 110223388.4,
-              "aplicacaoPercentualMagisterio": 74.56,
-              "valorComplementacaoCovid": 0
-            }
-          },
-          {
-            "endpoint": "MunicipioControllers_ObrigacaoEnvio_GetObrigacaoEnvioPrefeituraECamara",
-            "query": "idEsferaAdministrativa=73&anoExercicio=2026",
-            "dados": [
-              {
-                "codigoEsferaAdministrativa": "073",
-                "codigo": "073L0200001",
-                "nome": "Câmara Municipal de Viana",
-                "nomeUnidadeGestoraResponsavel": "",
-                "emDiaAtos": true,
-                "comAtrasoAtos": false,
-                "comDebitoAtos": false,
-                "emDiaPCA": true,
-                "comAtrasoPCA": false,
-                "comDebitoPCA": false,
-                "emDiaPCF": true,
-                "comAtrasoPCF": false,
-                "comDebitoPCF": false,
-                "naoEnviaFolha": false,
-                "comDelegacaoEnvioPCF": false,
-                "emDiaPCM": true,
-                "comAtrasoPCM": false,
-                "comDebitoPCM": false,
-                "emDiaRCO": true,
-                "comAtrasoRCO": false,
-                "comDebitoRCO": false,
-                "emDiaRCB": false,
-                "comAtrasoRCB": false,
-                "comDebitoRCB": true,
-                "enviaPCA": true,
-                "enviaPCM": true,
-                "enviaAtos": true,
-                "enviaPCF": true,
-                "enviaRCO": true,
-                "enviaRCB": false,
-                "pcaGovernoEnviado": null,
-                "pcaGestaoEnviado": true,
-                "pcmEnviado": true,
-                "lrfEnviado": true,
-                "atosEnviado": true,
-                "pcfEnviado": true,
-                "rcoEnviado": true,
-                "rcbEnviado": true,
-                "mesAtrasoPCM": 0,
-                "dataLimiteEnvioPCM": "0001-01-01T00:00:00",
-                "mesAtrasoPCF": 0,
-                "dataLimiteEnvioPCF": "0001-01-01T00:00:00",
-                "dataHomologacao": null,
-                "unidadeGestoraPendenciaLRF": null,
-                "informacaoConcurso": []
-              },
-              {
-                "codigoEsferaAdministrativa": "073",
-                "codigo": "073E0700001",
-                "nome": "Prefeitura Municipal de Viana",
-                "nomeUnidadeGestoraResponsavel": "",
-                "emDiaAtos": true,
-                "comAtrasoAtos": false,
-                "comDebitoAtos": false,
-                "emDiaPCA": true,
-                "comAtrasoPCA": false,
-                "comDebitoPCA": false,
-                "emDiaPCF": true,
-                "comAtrasoPCF": false,
-                "comDebitoPCF": false,
-                "naoEnviaFolha": false,
-                "comDelegacaoEnvioPCF": false,
-                "emDiaPCM": false,
-                "comAtrasoPCM": false,
-                "comDebitoPCM": true,
-                "emDiaRCO": true,
-                "comAtrasoRCO": false,
-                "comDebitoRCO": false,
-                "emDiaRCB": false,
-                "comAtrasoRCB": false,
-                "comDebitoRCB": true,
-                "enviaPCA": true,
-                "enviaPCM": true,
-                "enviaAtos": true,
-                "enviaPCF": true,
-                "enviaRCO": true,
-                "enviaRCB": false,
-                "pcaGovernoEnviado": true,
-                "pcaGestaoEnviado": true,
-                "pcmEnviado": true,
-                "lrfEnviado": true,
-                "atosEnviado": true,
-                "pcfEnviado": true,
-                "rcoEnviado": true,
-                "rcbEnviado": true,
-                "mesAtrasoPCM": 0,
-                "dataLimiteEnvioPCM": "0001-01-01T00:00:00",
-                "mesAtrasoPCF": 0,
-                "dataLimiteEnvioPCF": "0001-01-01T00:00:00",
-                "dataHomologacao": null,
-                "unidadeGestoraPendenciaLRF": null,
-                "informacaoConcurso": []
-              }
-            ]
-          },
-          {
-            "endpoint": "MunicipioControllers_Educacao_GetSumario",
-            "query": "anoExercicio=2026&idEsferaAdministrativa=73",
-            "dados": {
-              "aplicacao": 86723082.83,
-              "valorDeclarado": 86723082.83,
-              "aplicacaoPercentual": 24.71,
-              "aplicacaoPerCapita": 6076.874979328709,
-              "participacaoMunicipal": 45896759.390641026,
-              "participacaoPerCapitaMunicipal": 6620.985935690414,
-              "rankingMunicipal": 8,
-              "rankingPerCapitaMunicipal": 56,
-              "receitaArrecadadaFUNDEBComputada": 110223388.4,
-              "aplicacaoPercentualMagisterioComputada": 74.56,
-              "receitaArrecadadaFUNDEB": 110223388.4,
-              "aplicacaoPercentualMagisterio": 74.56,
-              "valorComplementacaoCovid": 0
             }
           },
           {
@@ -9044,31 +9044,13 @@
             "idEsferaAdministrativa": 73,
             "nomeEsferaAdministrativa": "Viana",
             "ano": 2026,
-            "valor": 42248989.0
-          },
-          "MunicipioControllers_Receita_GetReceitaArrecadadaPorClassificacaoNatureza_etiqueta?anoExercicio=2026&etiqueta=3&idEsferaAdministrativa=73": {
-            "idEsferaAdministrativa": 73,
-            "nomeEsferaAdministrativa": "Viana",
-            "ano": 2026,
-            "valor": 59190164.65
-          },
-          "MunicipioControllers_Receita_GetReceitaArrecadadaPorClassificacaoNatureza_etiqueta?anoExercicio=2026&etiqueta=5&idEsferaAdministrativa=73": {
-            "idEsferaAdministrativa": 73,
-            "nomeEsferaAdministrativa": "Viana",
-            "ano": 2026,
             "valor": 8952703.97
           },
-          "MunicipioControllers_Receita_GetReceitaArrecadadaPorClassificacaoNatureza_etiqueta?anoExercicio=2026&etiqueta=6&idEsferaAdministrativa=73": {
+          "MunicipioControllers_Receita_GetReceitaArrecadadaPorClassificacaoNatureza_etiqueta?anoExercicio=2026&etiqueta=7&idEsferaAdministrativa=73": {
             "idEsferaAdministrativa": 73,
             "nomeEsferaAdministrativa": "Viana",
             "ano": 2026,
-            "valor": 9445166.4
-          },
-          "MunicipioControllers_Receita_GetReceitaArrecadadaPorClassificacaoNatureza_etiqueta?anoExercicio=2026&etiqueta=11&idEsferaAdministrativa=73": {
-            "idEsferaAdministrativa": 73,
-            "nomeEsferaAdministrativa": "Viana",
-            "ano": 2026,
-            "valor": 4756779.61
+            "valor": 42248989.0
           },
           "MunicipioControllers_Receita_GetReceitaArrecadadaPorClassificacaoNatureza_etiqueta?anoExercicio=2026&etiqueta=4&idEsferaAdministrativa=73": {
             "idEsferaAdministrativa": 73,
@@ -9076,11 +9058,11 @@
             "ano": 2026,
             "valor": 156626054.85
           },
-          "MunicipioControllers_Receita_GetReceitaArrecadadaPorClassificacaoNatureza_etiqueta?anoExercicio=2026&etiqueta=2&idEsferaAdministrativa=73": {
+          "MunicipioControllers_Receita_GetReceitaArrecadadaPorClassificacaoNatureza_etiqueta?anoExercicio=2026&etiqueta=12&idEsferaAdministrativa=73": {
             "idEsferaAdministrativa": 73,
             "nomeEsferaAdministrativa": "Viana",
             "ano": 2026,
-            "valor": 10532864.83
+            "valor": 4886641.62
           },
           "MunicipioControllers_Receita_GetReceitaArrecadadaPorClassificacaoNatureza_etiqueta?anoExercicio=2026&etiqueta=8&idEsferaAdministrativa=73": {
             "idEsferaAdministrativa": 73,
@@ -9088,17 +9070,35 @@
             "ano": 2026,
             "valor": 6731791.98
           },
-          "MunicipioControllers_Receita_GetReceitaArrecadadaPorClassificacaoNatureza_etiqueta?anoExercicio=2026&etiqueta=12&idEsferaAdministrativa=73": {
+          "MunicipioControllers_Receita_GetReceitaArrecadadaPorClassificacaoNatureza_etiqueta?anoExercicio=2026&etiqueta=2&idEsferaAdministrativa=73": {
             "idEsferaAdministrativa": 73,
             "nomeEsferaAdministrativa": "Viana",
             "ano": 2026,
-            "valor": 4886641.62
+            "valor": 10532864.83
           },
           "MunicipioControllers_Receita_GetReceitaArrecadadaPorClassificacaoNatureza_etiqueta?anoExercicio=2026&etiqueta=1&idEsferaAdministrativa=73": {
             "idEsferaAdministrativa": 73,
             "nomeEsferaAdministrativa": "Viana",
             "ano": 2026,
             "valor": 4876268.92
+          },
+          "MunicipioControllers_Receita_GetReceitaArrecadadaPorClassificacaoNatureza_etiqueta?anoExercicio=2026&etiqueta=11&idEsferaAdministrativa=73": {
+            "idEsferaAdministrativa": 73,
+            "nomeEsferaAdministrativa": "Viana",
+            "ano": 2026,
+            "valor": 4756779.61
+          },
+          "MunicipioControllers_Receita_GetReceitaArrecadadaPorClassificacaoNatureza_etiqueta?anoExercicio=2026&etiqueta=6&idEsferaAdministrativa=73": {
+            "idEsferaAdministrativa": 73,
+            "nomeEsferaAdministrativa": "Viana",
+            "ano": 2026,
+            "valor": 9445166.4
+          },
+          "MunicipioControllers_Receita_GetReceitaArrecadadaPorClassificacaoNatureza_etiqueta?anoExercicio=2026&etiqueta=3&idEsferaAdministrativa=73": {
+            "idEsferaAdministrativa": 73,
+            "nomeEsferaAdministrativa": "Viana",
+            "ano": 2026,
+            "valor": 59190164.65
           },
           "MunicipioControllers_Receita_GetTreemapReceitaArrecadadaPorClassificacaoNatureza": [
             {
@@ -12195,26 +12195,6 @@
           },
           {
             "endpoint": "MunicipioControllers_Receita_GetReceitaArrecadadaPorClassificacaoNatureza_etiqueta",
-            "query": "anoExercicio=2026&etiqueta=7&idEsferaAdministrativa=73",
-            "dados": {
-              "idEsferaAdministrativa": 73,
-              "nomeEsferaAdministrativa": "Viana",
-              "ano": 2026,
-              "valor": 42248989.0
-            }
-          },
-          {
-            "endpoint": "MunicipioControllers_Receita_GetReceitaArrecadadaPorClassificacaoNatureza_etiqueta",
-            "query": "anoExercicio=2026&etiqueta=3&idEsferaAdministrativa=73",
-            "dados": {
-              "idEsferaAdministrativa": 73,
-              "nomeEsferaAdministrativa": "Viana",
-              "ano": 2026,
-              "valor": 59190164.65
-            }
-          },
-          {
-            "endpoint": "MunicipioControllers_Receita_GetReceitaArrecadadaPorClassificacaoNatureza_etiqueta",
             "query": "anoExercicio=2026&etiqueta=5&idEsferaAdministrativa=73",
             "dados": {
               "idEsferaAdministrativa": 73,
@@ -12225,22 +12205,12 @@
           },
           {
             "endpoint": "MunicipioControllers_Receita_GetReceitaArrecadadaPorClassificacaoNatureza_etiqueta",
-            "query": "anoExercicio=2026&etiqueta=6&idEsferaAdministrativa=73",
+            "query": "anoExercicio=2026&etiqueta=7&idEsferaAdministrativa=73",
             "dados": {
               "idEsferaAdministrativa": 73,
               "nomeEsferaAdministrativa": "Viana",
               "ano": 2026,
-              "valor": 9445166.4
-            }
-          },
-          {
-            "endpoint": "MunicipioControllers_Receita_GetReceitaArrecadadaPorClassificacaoNatureza_etiqueta",
-            "query": "anoExercicio=2026&etiqueta=11&idEsferaAdministrativa=73",
-            "dados": {
-              "idEsferaAdministrativa": 73,
-              "nomeEsferaAdministrativa": "Viana",
-              "ano": 2026,
-              "valor": 4756779.61
+              "valor": 42248989.0
             }
           },
           {
@@ -12255,12 +12225,12 @@
           },
           {
             "endpoint": "MunicipioControllers_Receita_GetReceitaArrecadadaPorClassificacaoNatureza_etiqueta",
-            "query": "anoExercicio=2026&etiqueta=2&idEsferaAdministrativa=73",
+            "query": "anoExercicio=2026&etiqueta=12&idEsferaAdministrativa=73",
             "dados": {
               "idEsferaAdministrativa": 73,
               "nomeEsferaAdministrativa": "Viana",
               "ano": 2026,
-              "valor": 10532864.83
+              "valor": 4886641.62
             }
           },
           {
@@ -12275,12 +12245,12 @@
           },
           {
             "endpoint": "MunicipioControllers_Receita_GetReceitaArrecadadaPorClassificacaoNatureza_etiqueta",
-            "query": "anoExercicio=2026&etiqueta=12&idEsferaAdministrativa=73",
+            "query": "anoExercicio=2026&etiqueta=2&idEsferaAdministrativa=73",
             "dados": {
               "idEsferaAdministrativa": 73,
               "nomeEsferaAdministrativa": "Viana",
               "ano": 2026,
-              "valor": 4886641.62
+              "valor": 10532864.83
             }
           },
           {
@@ -12291,6 +12261,36 @@
               "nomeEsferaAdministrativa": "Viana",
               "ano": 2026,
               "valor": 4876268.92
+            }
+          },
+          {
+            "endpoint": "MunicipioControllers_Receita_GetReceitaArrecadadaPorClassificacaoNatureza_etiqueta",
+            "query": "anoExercicio=2026&etiqueta=11&idEsferaAdministrativa=73",
+            "dados": {
+              "idEsferaAdministrativa": 73,
+              "nomeEsferaAdministrativa": "Viana",
+              "ano": 2026,
+              "valor": 4756779.61
+            }
+          },
+          {
+            "endpoint": "MunicipioControllers_Receita_GetReceitaArrecadadaPorClassificacaoNatureza_etiqueta",
+            "query": "anoExercicio=2026&etiqueta=6&idEsferaAdministrativa=73",
+            "dados": {
+              "idEsferaAdministrativa": 73,
+              "nomeEsferaAdministrativa": "Viana",
+              "ano": 2026,
+              "valor": 9445166.4
+            }
+          },
+          {
+            "endpoint": "MunicipioControllers_Receita_GetReceitaArrecadadaPorClassificacaoNatureza_etiqueta",
+            "query": "anoExercicio=2026&etiqueta=3&idEsferaAdministrativa=73",
+            "dados": {
+              "idEsferaAdministrativa": 73,
+              "nomeEsferaAdministrativa": "Viana",
+              "ano": 2026,
+              "valor": 59190164.65
             }
           },
           {
@@ -15222,6 +15222,32 @@
               }
             }
           ],
+          "MunicipioControllers_Despesa_GetMaioresDespesasLiquidadasPorFuncao": [
+            {
+              "name": "Educação",
+              "value": 143447724.51
+            },
+            {
+              "name": "Urbanismo",
+              "value": 79255773.82
+            },
+            {
+              "name": "Administração",
+              "value": 75925356.66
+            },
+            {
+              "name": "Saúde",
+              "value": 74814495.13
+            },
+            {
+              "name": "Previdência Social",
+              "value": 39374828.83
+            },
+            {
+              "name": "Outras Despesas",
+              "value": 57418549.86
+            }
+          ],
           "MunicipioControllers_Despesa_GetEvolucaoMensalDespesasCorrente": [
             {
               "ano": 2026,
@@ -15282,32 +15308,6 @@
               "nome": "Out",
               "valor": 32590014.08,
               "displayValue": null
-            }
-          ],
-          "MunicipioControllers_Despesa_GetMaioresDespesasLiquidadasPorFuncao": [
-            {
-              "name": "Educação",
-              "value": 143447724.51
-            },
-            {
-              "name": "Urbanismo",
-              "value": 79255773.82
-            },
-            {
-              "name": "Administração",
-              "value": 75925356.66
-            },
-            {
-              "name": "Saúde",
-              "value": 74814495.13
-            },
-            {
-              "name": "Previdência Social",
-              "value": 39374828.83
-            },
-            {
-              "name": "Outras Despesas",
-              "value": 57418549.86
             }
           ],
           "MunicipioControllers_Despesa_GetEvolucaoMensalDespesasCapital": [
@@ -15482,6 +15482,16 @@
               }
             ]
           },
+          "MunicipioControllers_Despesa_GetDespesaLiquidadaPorClassificacaoNatureza_etiqueta": {
+            "ano": 2026,
+            "nome": null,
+            "idEsferaAdministrativa": 73,
+            "nomeEsferaAdministrativa": null,
+            "valor": 20247590.41,
+            "valor2": null,
+            "colunas": [],
+            "valores": {}
+          },
           "MunicipioControllers_ObrigacaoEnvio_GetUnidadeGestoraPendenciaEnvioPCM": [
             {
               "mes": 1,
@@ -15592,12 +15602,12 @@
               "comDebito": false
             }
           ],
-          "MunicipioControllers_Despesa_GetDespesaLiquidadaPorClassificacaoNatureza_etiqueta": {
+          "MunicipioControllers_Despesa_GetDespesaLiquidadaPorClassificacaoNatureza_etiqueta?anoExercicio=2026&etiqueta=1&idEsferaAdministrativa=73": {
             "ano": 2026,
             "nome": null,
             "idEsferaAdministrativa": 73,
             "nomeEsferaAdministrativa": null,
-            "valor": 20247590.41,
+            "valor": 77130.5,
             "valor2": null,
             "colunas": [],
             "valores": {}
@@ -15618,16 +15628,6 @@
             "idEsferaAdministrativa": 73,
             "nomeEsferaAdministrativa": null,
             "valor": 65955372.07,
-            "valor2": null,
-            "colunas": [],
-            "valores": {}
-          },
-          "MunicipioControllers_Despesa_GetDespesaLiquidadaPorClassificacaoNatureza_etiqueta?anoExercicio=2026&etiqueta=1&idEsferaAdministrativa=73": {
-            "ano": 2026,
-            "nome": null,
-            "idEsferaAdministrativa": 73,
-            "nomeEsferaAdministrativa": null,
-            "valor": 77130.5,
             "valor2": null,
             "colunas": [],
             "valores": {}
@@ -18361,6 +18361,36 @@
             ]
           },
           {
+            "endpoint": "MunicipioControllers_Despesa_GetMaioresDespesasLiquidadasPorFuncao",
+            "query": "idEsferaAdministrativa=73&anoExercicio=2026",
+            "dados": [
+              {
+                "name": "Educação",
+                "value": 143447724.51
+              },
+              {
+                "name": "Urbanismo",
+                "value": 79255773.82
+              },
+              {
+                "name": "Administração",
+                "value": 75925356.66
+              },
+              {
+                "name": "Saúde",
+                "value": 74814495.13
+              },
+              {
+                "name": "Previdência Social",
+                "value": 39374828.83
+              },
+              {
+                "name": "Outras Despesas",
+                "value": 57418549.86
+              }
+            ]
+          },
+          {
             "endpoint": "MunicipioControllers_Despesa_GetEvolucaoMensalDespesasCorrente",
             "query": "idEsferaAdministrativa=73&anoExercicio=2026",
             "dados": [
@@ -18423,36 +18453,6 @@
                 "nome": "Out",
                 "valor": 32590014.08,
                 "displayValue": null
-              }
-            ]
-          },
-          {
-            "endpoint": "MunicipioControllers_Despesa_GetMaioresDespesasLiquidadasPorFuncao",
-            "query": "idEsferaAdministrativa=73&anoExercicio=2026",
-            "dados": [
-              {
-                "name": "Educação",
-                "value": 143447724.51
-              },
-              {
-                "name": "Urbanismo",
-                "value": 79255773.82
-              },
-              {
-                "name": "Administração",
-                "value": 75925356.66
-              },
-              {
-                "name": "Saúde",
-                "value": 74814495.13
-              },
-              {
-                "name": "Previdência Social",
-                "value": 39374828.83
-              },
-              {
-                "name": "Outras Despesas",
-                "value": 57418549.86
               }
             ]
           },
@@ -18637,6 +18637,20 @@
             }
           },
           {
+            "endpoint": "MunicipioControllers_Despesa_GetDespesaLiquidadaPorClassificacaoNatureza_etiqueta",
+            "query": "anoExercicio=2026&etiqueta=3&idEsferaAdministrativa=73",
+            "dados": {
+              "ano": 2026,
+              "nome": null,
+              "idEsferaAdministrativa": 73,
+              "nomeEsferaAdministrativa": null,
+              "valor": 20247590.41,
+              "valor2": null,
+              "colunas": [],
+              "valores": {}
+            }
+          },
+          {
             "endpoint": "MunicipioControllers_ObrigacaoEnvio_GetUnidadeGestoraPendenciaEnvioPCM",
             "query": "anoExercicio=2026&codigoUnidadeGestora=073E0700001",
             "dados": [
@@ -18752,13 +18766,13 @@
           },
           {
             "endpoint": "MunicipioControllers_Despesa_GetDespesaLiquidadaPorClassificacaoNatureza_etiqueta",
-            "query": "anoExercicio=2026&etiqueta=3&idEsferaAdministrativa=73",
+            "query": "anoExercicio=2026&etiqueta=1&idEsferaAdministrativa=73",
             "dados": {
               "ano": 2026,
               "nome": null,
               "idEsferaAdministrativa": 73,
               "nomeEsferaAdministrativa": null,
-              "valor": 20247590.41,
+              "valor": 77130.5,
               "valor2": null,
               "colunas": [],
               "valores": {}
@@ -18787,20 +18801,6 @@
               "idEsferaAdministrativa": 73,
               "nomeEsferaAdministrativa": null,
               "valor": 65955372.07,
-              "valor2": null,
-              "colunas": [],
-              "valores": {}
-            }
-          },
-          {
-            "endpoint": "MunicipioControllers_Despesa_GetDespesaLiquidadaPorClassificacaoNatureza_etiqueta",
-            "query": "anoExercicio=2026&etiqueta=1&idEsferaAdministrativa=73",
-            "dados": {
-              "ano": 2026,
-              "nome": null,
-              "idEsferaAdministrativa": 73,
-              "nomeEsferaAdministrativa": null,
-              "valor": 77130.5,
               "valor2": null,
               "colunas": [],
               "valores": {}
@@ -21404,6 +21404,115 @@
           }
         ],
         "series_api": {
+          "MunicipioControllers_Endividamento_GetDividaConsolidadaLiquidaAnual": {
+            "mes": 10,
+            "ano": 2026,
+            "nome": null,
+            "idEsferaAdministrativa": 0,
+            "nomeEsferaAdministrativa": null,
+            "valor": null,
+            "valor2": null,
+            "colunas": [],
+            "valores": {
+              "declarado": -119970633.7,
+              "valor": -119970633.7,
+              "valorPercentual": -20.635688758652414
+            }
+          },
+          "MunicipioControllers_Endividamento_GetEvolucaoDividaConsolidadaLiquida": [
+            {
+              "ano": 2022,
+              "nome": "2022",
+              "valor": -29184909.16,
+              "displayValue": null
+            },
+            {
+              "ano": 2023,
+              "nome": "2023",
+              "valor": -40525572.46,
+              "displayValue": null
+            },
+            {
+              "ano": 2024,
+              "nome": "2024",
+              "valor": -28527570.51,
+              "displayValue": null
+            },
+            {
+              "ano": 2025,
+              "nome": "2025",
+              "valor": -62781089.18,
+              "displayValue": null
+            },
+            {
+              "ano": 2026,
+              "nome": "Out / 2026",
+              "valor": -119970633.7,
+              "displayValue": null
+            }
+          ],
+          "MunicipioControllers_Endividamento_GetEvolucaoAnualDividaConsolidadaLiquida": [
+            {
+              "ano": 2026,
+              "nome": "Jan",
+              "valor": -90512611.46,
+              "displayValue": null
+            },
+            {
+              "ano": 2026,
+              "nome": "Fev",
+              "valor": -87242711.06,
+              "displayValue": null
+            },
+            {
+              "ano": 2026,
+              "nome": "Mar",
+              "valor": -85318091.86,
+              "displayValue": null
+            },
+            {
+              "ano": 2026,
+              "nome": "Abr",
+              "valor": -103987087.61,
+              "displayValue": null
+            },
+            {
+              "ano": 2026,
+              "nome": "Mai",
+              "valor": -107233968.67,
+              "displayValue": null
+            },
+            {
+              "ano": 2026,
+              "nome": "Jun",
+              "valor": -110714691.26,
+              "displayValue": null
+            },
+            {
+              "ano": 2026,
+              "nome": "Jul",
+              "valor": -107748643.09,
+              "displayValue": null
+            },
+            {
+              "ano": 2026,
+              "nome": "Ago",
+              "valor": -112831122.76,
+              "displayValue": null
+            },
+            {
+              "ano": 2026,
+              "nome": "Set",
+              "valor": -117389993.29,
+              "displayValue": null
+            },
+            {
+              "ano": 2026,
+              "nome": "Out",
+              "valor": -119970633.7,
+              "displayValue": null
+            }
+          ],
           "MunicipioControllers_ObrigacaoEnvio_GetUnidadeGestoraPendenciaEnvioPCM": [
             {
               "mes": 1,
@@ -21514,115 +21623,6 @@
               "comDebito": false
             }
           ],
-          "MunicipioControllers_Endividamento_GetDividaConsolidadaLiquidaAnual": {
-            "mes": 10,
-            "ano": 2026,
-            "nome": null,
-            "idEsferaAdministrativa": 0,
-            "nomeEsferaAdministrativa": null,
-            "valor": null,
-            "valor2": null,
-            "colunas": [],
-            "valores": {
-              "declarado": -119970633.7,
-              "valor": -119970633.7,
-              "valorPercentual": -20.635688758652414
-            }
-          },
-          "MunicipioControllers_Endividamento_GetEvolucaoAnualDividaConsolidadaLiquida": [
-            {
-              "ano": 2026,
-              "nome": "Jan",
-              "valor": -90512611.46,
-              "displayValue": null
-            },
-            {
-              "ano": 2026,
-              "nome": "Fev",
-              "valor": -87242711.06,
-              "displayValue": null
-            },
-            {
-              "ano": 2026,
-              "nome": "Mar",
-              "valor": -85318091.86,
-              "displayValue": null
-            },
-            {
-              "ano": 2026,
-              "nome": "Abr",
-              "valor": -103987087.61,
-              "displayValue": null
-            },
-            {
-              "ano": 2026,
-              "nome": "Mai",
-              "valor": -107233968.67,
-              "displayValue": null
-            },
-            {
-              "ano": 2026,
-              "nome": "Jun",
-              "valor": -110714691.26,
-              "displayValue": null
-            },
-            {
-              "ano": 2026,
-              "nome": "Jul",
-              "valor": -107748643.09,
-              "displayValue": null
-            },
-            {
-              "ano": 2026,
-              "nome": "Ago",
-              "valor": -112831122.76,
-              "displayValue": null
-            },
-            {
-              "ano": 2026,
-              "nome": "Set",
-              "valor": -117389993.29,
-              "displayValue": null
-            },
-            {
-              "ano": 2026,
-              "nome": "Out",
-              "valor": -119970633.7,
-              "displayValue": null
-            }
-          ],
-          "MunicipioControllers_Endividamento_GetEvolucaoDividaConsolidadaLiquida": [
-            {
-              "ano": 2022,
-              "nome": "2022",
-              "valor": -29184909.16,
-              "displayValue": null
-            },
-            {
-              "ano": 2023,
-              "nome": "2023",
-              "valor": -40525572.46,
-              "displayValue": null
-            },
-            {
-              "ano": 2024,
-              "nome": "2024",
-              "valor": -28527570.51,
-              "displayValue": null
-            },
-            {
-              "ano": 2025,
-              "nome": "2025",
-              "valor": -62781089.18,
-              "displayValue": null
-            },
-            {
-              "ano": 2026,
-              "nome": "Out / 2026",
-              "valor": -119970633.7,
-              "displayValue": null
-            }
-          ],
           "MunicipioControllers_Endividamento_GetEvolucaoPercentualDividaConsolidadaLiquida": [
             {
               "ano": 2022,
@@ -21672,6 +21672,127 @@
           }
         },
         "chamadas_api_multiplas": [
+          {
+            "endpoint": "MunicipioControllers_Endividamento_GetDividaConsolidadaLiquidaAnual",
+            "query": "idEsferaAdministrativa=73&anoExercicio=2026",
+            "dados": {
+              "mes": 10,
+              "ano": 2026,
+              "nome": null,
+              "idEsferaAdministrativa": 0,
+              "nomeEsferaAdministrativa": null,
+              "valor": null,
+              "valor2": null,
+              "colunas": [],
+              "valores": {
+                "declarado": -119970633.7,
+                "valor": -119970633.7,
+                "valorPercentual": -20.635688758652414
+              }
+            }
+          },
+          {
+            "endpoint": "MunicipioControllers_Endividamento_GetEvolucaoDividaConsolidadaLiquida",
+            "query": "idEsferaAdministrativa=73&anoExercicio=2026",
+            "dados": [
+              {
+                "ano": 2022,
+                "nome": "2022",
+                "valor": -29184909.16,
+                "displayValue": null
+              },
+              {
+                "ano": 2023,
+                "nome": "2023",
+                "valor": -40525572.46,
+                "displayValue": null
+              },
+              {
+                "ano": 2024,
+                "nome": "2024",
+                "valor": -28527570.51,
+                "displayValue": null
+              },
+              {
+                "ano": 2025,
+                "nome": "2025",
+                "valor": -62781089.18,
+                "displayValue": null
+              },
+              {
+                "ano": 2026,
+                "nome": "Out / 2026",
+                "valor": -119970633.7,
+                "displayValue": null
+              }
+            ]
+          },
+          {
+            "endpoint": "MunicipioControllers_Endividamento_GetEvolucaoAnualDividaConsolidadaLiquida",
+            "query": "idEsferaAdministrativa=73&anoExercicio=2026",
+            "dados": [
+              {
+                "ano": 2026,
+                "nome": "Jan",
+                "valor": -90512611.46,
+                "displayValue": null
+              },
+              {
+                "ano": 2026,
+                "nome": "Fev",
+                "valor": -87242711.06,
+                "displayValue": null
+              },
+              {
+                "ano": 2026,
+                "nome": "Mar",
+                "valor": -85318091.86,
+                "displayValue": null
+              },
+              {
+                "ano": 2026,
+                "nome": "Abr",
+                "valor": -103987087.61,
+                "displayValue": null
+              },
+              {
+                "ano": 2026,
+                "nome": "Mai",
+                "valor": -107233968.67,
+                "displayValue": null
+              },
+              {
+                "ano": 2026,
+                "nome": "Jun",
+                "valor": -110714691.26,
+                "displayValue": null
+              },
+              {
+                "ano": 2026,
+                "nome": "Jul",
+                "valor": -107748643.09,
+                "displayValue": null
+              },
+              {
+                "ano": 2026,
+                "nome": "Ago",
+                "valor": -112831122.76,
+                "displayValue": null
+              },
+              {
+                "ano": 2026,
+                "nome": "Set",
+                "valor": -117389993.29,
+                "displayValue": null
+              },
+              {
+                "ano": 2026,
+                "nome": "Out",
+                "valor": -119970633.7,
+                "displayValue": null
+              }
+            ]
+          },
           {
             "endpoint": "MunicipioControllers_ObrigacaoEnvio_GetUnidadeGestoraPendenciaEnvioPCM",
             "query": "anoExercicio=2026&codigoUnidadeGestora=073E0700001",
@@ -21783,127 +21904,6 @@
                 "emDia": false,
                 "comAtraso": false,
                 "comDebito": false
-              }
-            ]
-          },
-          {
-            "endpoint": "MunicipioControllers_Endividamento_GetDividaConsolidadaLiquidaAnual",
-            "query": "idEsferaAdministrativa=73&anoExercicio=2026",
-            "dados": {
-              "mes": 10,
-              "ano": 2026,
-              "nome": null,
-              "idEsferaAdministrativa": 0,
-              "nomeEsferaAdministrativa": null,
-              "valor": null,
-              "valor2": null,
-              "colunas": [],
-              "valores": {
-                "declarado": -119970633.7,
-                "valor": -119970633.7,
-                "valorPercentual": -20.635688758652414
-              }
-            }
-          },
-          {
-            "endpoint": "MunicipioControllers_Endividamento_GetEvolucaoAnualDividaConsolidadaLiquida",
-            "query": "idEsferaAdministrativa=73&anoExercicio=2026",
-            "dados": [
-              {
-                "ano": 2026,
-                "nome": "Jan",
-                "valor": -90512611.46,
-                "displayValue": null
-              },
-              {
-                "ano": 2026,
-                "nome": "Fev",
-                "valor": -87242711.06,
-                "displayValue": null
-              },
-              {
-                "ano": 2026,
-                "nome": "Mar",
-                "valor": -85318091.86,
-                "displayValue": null
-              },
-              {
-                "ano": 2026,
-                "nome": "Abr",
-                "valor": -103987087.61,
-                "displayValue": null
-              },
-              {
-                "ano": 2026,
-                "nome": "Mai",
-                "valor": -107233968.67,
-                "displayValue": null
-              },
-              {
-                "ano": 2026,
-                "nome": "Jun",
-                "valor": -110714691.26,
-                "displayValue": null
-              },
-              {
-                "ano": 2026,
-                "nome": "Jul",
-                "valor": -107748643.09,
-                "displayValue": null
-              },
-              {
-                "ano": 2026,
-                "nome": "Ago",
-                "valor": -112831122.76,
-                "displayValue": null
-              },
-              {
-                "ano": 2026,
-                "nome": "Set",
-                "valor": -117389993.29,
-                "displayValue": null
-              },
-              {
-                "ano": 2026,
-                "nome": "Out",
-                "valor": -119970633.7,
-                "displayValue": null
-              }
-            ]
-          },
-          {
-            "endpoint": "MunicipioControllers_Endividamento_GetEvolucaoDividaConsolidadaLiquida",
-            "query": "idEsferaAdministrativa=73&anoExercicio=2026",
-            "dados": [
-              {
-                "ano": 2022,
-                "nome": "2022",
-                "valor": -29184909.16,
-                "displayValue": null
-              },
-              {
-                "ano": 2023,
-                "nome": "2023",
-                "valor": -40525572.46,
-                "displayValue": null
-              },
-              {
-                "ano": 2024,
-                "nome": "2024",
-                "valor": -28527570.51,
-                "displayValue": null
-              },
-              {
-                "ano": 2025,
-                "nome": "2025",
-                "valor": -62781089.18,
-                "displayValue": null
-              },
-              {
-                "ano": 2026,
-                "nome": "Out / 2026",
-                "valor": -119970633.7,
-                "displayValue": null
               }
             ]
           },
@@ -22274,20 +22274,6 @@
               "comDebito": false
             }
           ],
-          "MunicipioControllers_Receita_GetComposicaoReceitaDestinadaFundeb": [
-            {
-              "name": "Viana",
-              "value": 55103388.72
-            },
-            {
-              "name": "Municípios",
-              "value": 1840908052.09
-            },
-            {
-              "name": "Estado",
-              "value": 3892211697.22
-            }
-          ],
           "MunicipioControllers_Educacao_GetSumario": {
             "aplicacao": 86723082.83,
             "valorDeclarado": 86723082.83,
@@ -22303,6 +22289,43 @@
             "aplicacaoPercentualMagisterio": 74.56,
             "valorComplementacaoCovid": 0
           },
+          "MunicipioControllers_Receita_GetReceitaArrecadadaFundeb": {
+            "nomeEsferaAdministrativa": "Viana",
+            "recebido": 100885653.44,
+            "enviado": 55103388.72
+          },
+          "MunicipioControllers_Educacao_GetGraficosEvolucaoAnualAplicacaoMagisterio": [
+            {
+              "ano": 2022,
+              "nome": "2022",
+              "valor": 77.31,
+              "displayValue": null
+            },
+            {
+              "ano": 2023,
+              "nome": "2023",
+              "valor": 89.05,
+              "displayValue": null
+            },
+            {
+              "ano": 2024,
+              "nome": "2024",
+              "valor": 79.08,
+              "displayValue": null
+            },
+            {
+              "ano": 2025,
+              "nome": "2025",
+              "valor": 77.35,
+              "displayValue": null
+            },
+            {
+              "ano": 2026,
+              "nome": "Out / 2026",
+              "valor": 74.56,
+              "displayValue": null
+            }
+          ],
           "MunicipioControllers_Receita_GetComposicaoReceitaArrecadadaFundeb": [
             {
               "name": "Viana",
@@ -22349,35 +22372,35 @@
               "displayValue": null
             }
           ],
-          "MunicipioControllers_Educacao_GetGraficosEvolucaoAnualAplicacaoMagisterio": [
+          "MunicipioControllers_Educacao_GetIndicadoresVAATDespesaCapitalFUNDEBPercentualExigidoAnual": [
             {
               "ano": 2022,
               "nome": "2022",
-              "valor": 77.31,
+              "valor": null,
               "displayValue": null
             },
             {
               "ano": 2023,
               "nome": "2023",
-              "valor": 89.05,
+              "valor": null,
               "displayValue": null
             },
             {
               "ano": 2024,
               "nome": "2024",
-              "valor": 79.08,
+              "valor": null,
               "displayValue": null
             },
             {
               "ano": 2025,
               "nome": "2025",
-              "valor": 77.35,
+              "valor": 15.0,
               "displayValue": null
             },
             {
               "ano": 2026,
               "nome": "Out / 2026",
-              "valor": 74.56,
+              "valor": 15.0,
               "displayValue": null
             }
           ],
@@ -22445,7 +22468,7 @@
               "displayValue": null
             }
           ],
-          "MunicipioControllers_Educacao_GetIndicadoresTempoIntegralFUNDEBExigidoAnual": [
+          "MunicipioControllers_Educacao_GetIndicadoresVAATEducacaoInfantilFUNDEBPercentualExigidoAnual": [
             {
               "ano": 2022,
               "nome": "2022",
@@ -22467,13 +22490,13 @@
             {
               "ano": 2025,
               "nome": "2025",
-              "valor": null,
+              "valor": 46.24,
               "displayValue": null
             },
             {
               "ano": 2026,
               "nome": "Out / 2026",
-              "valor": 4408935.54,
+              "valor": 49.57,
               "displayValue": null
             }
           ],
@@ -22509,7 +22532,7 @@
               "displayValue": null
             }
           ],
-          "MunicipioControllers_Educacao_GetIndicadoresVAATDespesaCapitalFUNDEBPercentualAplicadoAnual": [
+          "MunicipioControllers_Educacao_GetIndicadoresVAATEducacaoInfantilFUNDEBExigidoAnual": [
             {
               "ano": 2022,
               "nome": "2022",
@@ -22531,45 +22554,13 @@
             {
               "ano": 2025,
               "nome": "2025",
-              "valor": 16.88,
+              "valor": 4062546.8,
               "displayValue": null
             },
             {
               "ano": 2026,
               "nome": "Out / 2026",
-              "valor": 19.76,
-              "displayValue": null
-            }
-          ],
-          "MunicipioControllers_Educacao_GetIndicadoresVAATEducacaoInfantilFUNDEBPercentualExigidoAnual": [
-            {
-              "ano": 2022,
-              "nome": "2022",
-              "valor": null,
-              "displayValue": null
-            },
-            {
-              "ano": 2023,
-              "nome": "2023",
-              "valor": null,
-              "displayValue": null
-            },
-            {
-              "ano": 2024,
-              "nome": "2024",
-              "valor": null,
-              "displayValue": null
-            },
-            {
-              "ano": 2025,
-              "nome": "2025",
-              "valor": 46.24,
-              "displayValue": null
-            },
-            {
-              "ano": 2026,
-              "nome": "Out / 2026",
-              "valor": 49.57,
+              "valor": 3816811.42,
               "displayValue": null
             }
           ],
@@ -22605,43 +22596,6 @@
               "displayValue": null
             }
           ],
-          "MunicipioControllers_Educacao_GetIndicadoresVAATDespesaCapitalFUNDEBPercentualExigidoAnual": [
-            {
-              "ano": 2022,
-              "nome": "2022",
-              "valor": null,
-              "displayValue": null
-            },
-            {
-              "ano": 2023,
-              "nome": "2023",
-              "valor": null,
-              "displayValue": null
-            },
-            {
-              "ano": 2024,
-              "nome": "2024",
-              "valor": null,
-              "displayValue": null
-            },
-            {
-              "ano": 2025,
-              "nome": "2025",
-              "valor": 15.0,
-              "displayValue": null
-            },
-            {
-              "ano": 2026,
-              "nome": "Out / 2026",
-              "valor": 15.0,
-              "displayValue": null
-            }
-          ],
-          "MunicipioControllers_Receita_GetReceitaArrecadadaFundeb": {
-            "nomeEsferaAdministrativa": "Viana",
-            "recebido": 100885653.44,
-            "enviado": 55103388.72
-          },
           "MunicipioControllers_Educacao_GetIndicadoresTempoIntegralFUNDEBAplicadoAnual": [
             {
               "ano": 2022,
@@ -22671,6 +22625,38 @@
               "ano": 2026,
               "nome": "Out / 2026",
               "valor": 0.0,
+              "displayValue": null
+            }
+          ],
+          "MunicipioControllers_Educacao_GetIndicadoresTempoIntegralFUNDEBExigidoAnual": [
+            {
+              "ano": 2022,
+              "nome": "2022",
+              "valor": null,
+              "displayValue": null
+            },
+            {
+              "ano": 2023,
+              "nome": "2023",
+              "valor": null,
+              "displayValue": null
+            },
+            {
+              "ano": 2024,
+              "nome": "2024",
+              "valor": null,
+              "displayValue": null
+            },
+            {
+              "ano": 2025,
+              "nome": "2025",
+              "valor": null,
+              "displayValue": null
+            },
+            {
+              "ano": 2026,
+              "nome": "Out / 2026",
+              "valor": 4408935.54,
               "displayValue": null
             }
           ],
@@ -22706,101 +22692,6 @@
               "displayValue": null
             }
           ],
-          "MunicipioControllers_Educacao_GetIndicadoresVAATEducacaoInfantilFUNDEBExigidoAnual": [
-            {
-              "ano": 2022,
-              "nome": "2022",
-              "valor": null,
-              "displayValue": null
-            },
-            {
-              "ano": 2023,
-              "nome": "2023",
-              "valor": null,
-              "displayValue": null
-            },
-            {
-              "ano": 2024,
-              "nome": "2024",
-              "valor": null,
-              "displayValue": null
-            },
-            {
-              "ano": 2025,
-              "nome": "2025",
-              "valor": 4062546.8,
-              "displayValue": null
-            },
-            {
-              "ano": 2026,
-              "nome": "Out / 2026",
-              "valor": 3816811.42,
-              "displayValue": null
-            }
-          ],
-          "MunicipioControllers_Receita_GetGraficosEvolucaoAnualFundeb": {
-            "labels": [
-              "Destinado",
-              "Recebido"
-            ],
-            "series": [
-              {
-                "name": "2022",
-                "values": [
-                  38132169.7,
-                  88037279.87
-                ],
-                "displayValues": null
-              },
-              {
-                "name": "2023",
-                "values": [
-                  41037115.99,
-                  87559342.16
-                ],
-                "displayValues": null
-              },
-              {
-                "name": "2024",
-                "values": [
-                  45398824.94,
-                  103623872.51
-                ],
-                "displayValues": null
-              },
-              {
-                "name": "2025",
-                "values": [
-                  55961423.65,
-                  112504324.5
-                ],
-                "displayValues": null
-              },
-              {
-                "name": "Out / 2026",
-                "values": [
-                  55103388.72,
-                  100885653.44
-                ],
-                "displayValues": null
-              }
-            ]
-          },
-          "MunicipioControllers_Educacao_GetSumario?anoExercicio=2026&idEsferaAdministrativa=73": {
-            "aplicacao": 86723082.83,
-            "valorDeclarado": 86723082.83,
-            "aplicacaoPercentual": 24.71,
-            "aplicacaoPerCapita": 6076.874979328709,
-            "participacaoMunicipal": 45896759.390641026,
-            "participacaoPerCapitaMunicipal": 6620.985935690414,
-            "rankingMunicipal": 8,
-            "rankingPerCapitaMunicipal": 56,
-            "receitaArrecadadaFUNDEBComputada": 110223388.4,
-            "aplicacaoPercentualMagisterioComputada": 74.56,
-            "receitaArrecadadaFUNDEB": 110223388.4,
-            "aplicacaoPercentualMagisterio": 74.56,
-            "valorComplementacaoCovid": 0
-          },
           "MunicipioControllers_Receita_GetTotalRecebidoXEnvidadoFundebMunicipiosMensal": [
             {
               "ano": 2026,
@@ -29638,7 +29529,116 @@
                 }
               ]
             }
-          ]
+          ],
+          "MunicipioControllers_Receita_GetComposicaoReceitaDestinadaFundeb": [
+            {
+              "name": "Viana",
+              "value": 55103388.72
+            },
+            {
+              "name": "Municípios",
+              "value": 1840908052.09
+            },
+            {
+              "name": "Estado",
+              "value": 3892211697.22
+            }
+          ],
+          "MunicipioControllers_Receita_GetGraficosEvolucaoAnualFundeb": {
+            "labels": [
+              "Destinado",
+              "Recebido"
+            ],
+            "series": [
+              {
+                "name": "2022",
+                "values": [
+                  38132169.7,
+                  88037279.87
+                ],
+                "displayValues": null
+              },
+              {
+                "name": "2023",
+                "values": [
+                  41037115.99,
+                  87559342.16
+                ],
+                "displayValues": null
+              },
+              {
+                "name": "2024",
+                "values": [
+                  45398824.94,
+                  103623872.51
+                ],
+                "displayValues": null
+              },
+              {
+                "name": "2025",
+                "values": [
+                  55961423.65,
+                  112504324.5
+                ],
+                "displayValues": null
+              },
+              {
+                "name": "Out / 2026",
+                "values": [
+                  55103388.72,
+                  100885653.44
+                ],
+                "displayValues": null
+              }
+            ]
+          },
+          "MunicipioControllers_Educacao_GetIndicadoresVAATDespesaCapitalFUNDEBPercentualAplicadoAnual": [
+            {
+              "ano": 2022,
+              "nome": "2022",
+              "valor": null,
+              "displayValue": null
+            },
+            {
+              "ano": 2023,
+              "nome": "2023",
+              "valor": null,
+              "displayValue": null
+            },
+            {
+              "ano": 2024,
+              "nome": "2024",
+              "valor": null,
+              "displayValue": null
+            },
+            {
+              "ano": 2025,
+              "nome": "2025",
+              "valor": 16.88,
+              "displayValue": null
+            },
+            {
+              "ano": 2026,
+              "nome": "Out / 2026",
+              "valor": 19.76,
+              "displayValue": null
+            }
+          ],
+          "MunicipioControllers_Educacao_GetSumario?anoExercicio=2026&idEsferaAdministrativa=73": {
+            "aplicacao": 86723082.83,
+            "valorDeclarado": 86723082.83,
+            "aplicacaoPercentual": 24.71,
+            "aplicacaoPerCapita": 6076.874979328709,
+            "participacaoMunicipal": 45896759.390641026,
+            "participacaoPerCapitaMunicipal": 6620.985935690414,
+            "rankingMunicipal": 8,
+            "rankingPerCapitaMunicipal": 56,
+            "receitaArrecadadaFUNDEBComputada": 110223388.4,
+            "aplicacaoPercentualMagisterioComputada": 74.56,
+            "receitaArrecadadaFUNDEB": 110223388.4,
+            "aplicacaoPercentualMagisterio": 74.56,
+            "valorComplementacaoCovid": 0
+          }
         },
         "chamadas_api_multiplas": [
           {
@@ -29756,24 +29756,6 @@
             ]
           },
           {
-            "endpoint": "MunicipioControllers_Receita_GetComposicaoReceitaDestinadaFundeb",
-            "query": "idEsferaAdministrativa=73&anoExercicio=2026",
-            "dados": [
-              {
-                "name": "Viana",
-                "value": 55103388.72
-              },
-              {
-                "name": "Municípios",
-                "value": 1840908052.09
-              },
-              {
-                "name": "Estado",
-                "value": 3892211697.22
-              }
-            ]
-          },
-          {
             "endpoint": "MunicipioControllers_Educacao_GetSumario",
             "query": "anoExercicio=2026&idEsferaAdministrativa=73",
             "dados": {
@@ -29791,6 +29773,51 @@
               "aplicacaoPercentualMagisterio": 74.56,
               "valorComplementacaoCovid": 0
             }
+          },
+          {
+            "endpoint": "MunicipioControllers_Receita_GetReceitaArrecadadaFundeb",
+            "query": "idEsferaAdministrativa=73&anoExercicio=2026",
+            "dados": {
+              "nomeEsferaAdministrativa": "Viana",
+              "recebido": 100885653.44,
+              "enviado": 55103388.72
+            }
+          },
+          {
+            "endpoint": "MunicipioControllers_Educacao_GetGraficosEvolucaoAnualAplicacaoMagisterio",
+            "query": "idEsferaAdministrativa=73&anoExercicio=2026",
+            "dados": [
+              {
+                "ano": 2022,
+                "nome": "2022",
+                "valor": 77.31,
+                "displayValue": null
+              },
+              {
+                "ano": 2023,
+                "nome": "2023",
+                "valor": 89.05,
+                "displayValue": null
+              },
+              {
+                "ano": 2024,
+                "nome": "2024",
+                "valor": 79.08,
+                "displayValue": null
+              },
+              {
+                "ano": 2025,
+                "nome": "2025",
+                "valor": 77.35,
+                "displayValue": null
+              },
+              {
+                "ano": 2026,
+                "nome": "Out / 2026",
+                "valor": 74.56,
+                "displayValue": null
+              }
+            ]
           },
           {
             "endpoint": "MunicipioControllers_Receita_GetComposicaoReceitaArrecadadaFundeb",
@@ -29847,37 +29874,37 @@
             ]
           },
           {
-            "endpoint": "MunicipioControllers_Educacao_GetGraficosEvolucaoAnualAplicacaoMagisterio",
+            "endpoint": "MunicipioControllers_Educacao_GetIndicadoresVAATDespesaCapitalFUNDEBPercentualExigidoAnual",
             "query": "idEsferaAdministrativa=73&anoExercicio=2026",
             "dados": [
               {
                 "ano": 2022,
                 "nome": "2022",
-                "valor": 77.31,
+                "valor": null,
                 "displayValue": null
               },
               {
                 "ano": 2023,
                 "nome": "2023",
-                "valor": 89.05,
+                "valor": null,
                 "displayValue": null
               },
               {
                 "ano": 2024,
                 "nome": "2024",
-                "valor": 79.08,
+                "valor": null,
                 "displayValue": null
               },
               {
                 "ano": 2025,
                 "nome": "2025",
-                "valor": 77.35,
+                "valor": 15.0,
                 "displayValue": null
               },
               {
                 "ano": 2026,
                 "nome": "Out / 2026",
-                "valor": 74.56,
+                "valor": 15.0,
                 "displayValue": null
               }
             ]
@@ -29955,7 +29982,7 @@
             ]
           },
           {
-            "endpoint": "MunicipioControllers_Educacao_GetIndicadoresTempoIntegralFUNDEBExigidoAnual",
+            "endpoint": "MunicipioControllers_Educacao_GetIndicadoresVAATEducacaoInfantilFUNDEBPercentualExigidoAnual",
             "query": "idEsferaAdministrativa=73&anoExercicio=2026",
             "dados": [
               {
@@ -29979,13 +30006,13 @@
               {
                 "ano": 2025,
                 "nome": "2025",
-                "valor": null,
+                "valor": 46.24,
                 "displayValue": null
               },
               {
                 "ano": 2026,
                 "nome": "Out / 2026",
-                "valor": 4408935.54,
+                "valor": 49.57,
                 "displayValue": null
               }
             ]
@@ -30027,7 +30054,7 @@
             ]
           },
           {
-            "endpoint": "MunicipioControllers_Educacao_GetIndicadoresVAATDespesaCapitalFUNDEBPercentualAplicadoAnual",
+            "endpoint": "MunicipioControllers_Educacao_GetIndicadoresVAATEducacaoInfantilFUNDEBExigidoAnual",
             "query": "idEsferaAdministrativa=73&anoExercicio=2026",
             "dados": [
               {
@@ -30051,49 +30078,13 @@
               {
                 "ano": 2025,
                 "nome": "2025",
-                "valor": 16.88,
+                "valor": 4062546.8,
                 "displayValue": null
               },
               {
                 "ano": 2026,
                 "nome": "Out / 2026",
-                "valor": 19.76,
-                "displayValue": null
-              }
-            ]
-          },
-          {
-            "endpoint": "MunicipioControllers_Educacao_GetIndicadoresVAATEducacaoInfantilFUNDEBPercentualExigidoAnual",
-            "query": "idEsferaAdministrativa=73&anoExercicio=2026",
-            "dados": [
-              {
-                "ano": 2022,
-                "nome": "2022",
-                "valor": null,
-                "displayValue": null
-              },
-              {
-                "ano": 2023,
-                "nome": "2023",
-                "valor": null,
-                "displayValue": null
-              },
-              {
-                "ano": 2024,
-                "nome": "2024",
-                "valor": null,
-                "displayValue": null
-              },
-              {
-                "ano": 2025,
-                "nome": "2025",
-                "valor": 46.24,
-                "displayValue": null
-              },
-              {
-                "ano": 2026,
-                "nome": "Out / 2026",
-                "valor": 49.57,
+                "valor": 3816811.42,
                 "displayValue": null
               }
             ]
@@ -30135,51 +30126,6 @@
             ]
           },
           {
-            "endpoint": "MunicipioControllers_Educacao_GetIndicadoresVAATDespesaCapitalFUNDEBPercentualExigidoAnual",
-            "query": "idEsferaAdministrativa=73&anoExercicio=2026",
-            "dados": [
-              {
-                "ano": 2022,
-                "nome": "2022",
-                "valor": null,
-                "displayValue": null
-              },
-              {
-                "ano": 2023,
-                "nome": "2023",
-                "valor": null,
-                "displayValue": null
-              },
-              {
-                "ano": 2024,
-                "nome": "2024",
-                "valor": null,
-                "displayValue": null
-              },
-              {
-                "ano": 2025,
-                "nome": "2025",
-                "valor": 15.0,
-                "displayValue": null
-              },
-              {
-                "ano": 2026,
-                "nome": "Out / 2026",
-                "valor": 15.0,
-                "displayValue": null
-              }
-            ]
-          },
-          {
-            "endpoint": "MunicipioControllers_Receita_GetReceitaArrecadadaFundeb",
-            "query": "idEsferaAdministrativa=73&anoExercicio=2026",
-            "dados": {
-              "nomeEsferaAdministrativa": "Viana",
-              "recebido": 100885653.44,
-              "enviado": 55103388.72
-            }
-          },
-          {
             "endpoint": "MunicipioControllers_Educacao_GetIndicadoresTempoIntegralFUNDEBAplicadoAnual",
             "query": "idEsferaAdministrativa=73&anoExercicio=2026",
             "dados": [
@@ -30211,6 +30157,42 @@
                 "ano": 2026,
                 "nome": "Out / 2026",
                 "valor": 0.0,
+                "displayValue": null
+              }
+            ]
+          },
+          {
+            "endpoint": "MunicipioControllers_Educacao_GetIndicadoresTempoIntegralFUNDEBExigidoAnual",
+            "query": "idEsferaAdministrativa=73&anoExercicio=2026",
+            "dados": [
+              {
+                "ano": 2022,
+                "nome": "2022",
+                "valor": null,
+                "displayValue": null
+              },
+              {
+                "ano": 2023,
+                "nome": "2023",
+                "valor": null,
+                "displayValue": null
+              },
+              {
+                "ano": 2024,
+                "nome": "2024",
+                "valor": null,
+                "displayValue": null
+              },
+              {
+                "ano": 2025,
+                "nome": "2025",
+                "valor": null,
+                "displayValue": null
+              },
+              {
+                "ano": 2026,
+                "nome": "Out / 2026",
+                "valor": 4408935.54,
                 "displayValue": null
               }
             ]
@@ -30250,113 +30232,6 @@
                 "displayValue": null
               }
             ]
-          },
-          {
-            "endpoint": "MunicipioControllers_Educacao_GetIndicadoresVAATEducacaoInfantilFUNDEBExigidoAnual",
-            "query": "idEsferaAdministrativa=73&anoExercicio=2026",
-            "dados": [
-              {
-                "ano": 2022,
-                "nome": "2022",
-                "valor": null,
-                "displayValue": null
-              },
-              {
-                "ano": 2023,
-                "nome": "2023",
-                "valor": null,
-                "displayValue": null
-              },
-              {
-                "ano": 2024,
-                "nome": "2024",
-                "valor": null,
-                "displayValue": null
-              },
-              {
-                "ano": 2025,
-                "nome": "2025",
-                "valor": 4062546.8,
-                "displayValue": null
-              },
-              {
-                "ano": 2026,
-                "nome": "Out / 2026",
-                "valor": 3816811.42,
-                "displayValue": null
-              }
-            ]
-          },
-          {
-            "endpoint": "MunicipioControllers_Receita_GetGraficosEvolucaoAnualFundeb",
-            "query": "anoExercicio=2026&idEsferaAdministrativa=73",
-            "dados": {
-              "labels": [
-                "Destinado",
-                "Recebido"
-              ],
-              "series": [
-                {
-                  "name": "2022",
-                  "values": [
-                    38132169.7,
-                    88037279.87
-                  ],
-                  "displayValues": null
-                },
-                {
-                  "name": "2023",
-                  "values": [
-                    41037115.99,
-                    87559342.16
-                  ],
-                  "displayValues": null
-                },
-                {
-                  "name": "2024",
-                  "values": [
-                    45398824.94,
-                    103623872.51
-                  ],
-                  "displayValues": null
-                },
-                {
-                  "name": "2025",
-                  "values": [
-                    55961423.65,
-                    112504324.5
-                  ],
-                  "displayValues": null
-                },
-                {
-                  "name": "Out / 2026",
-                  "values": [
-                    55103388.72,
-                    100885653.44
-                  ],
-                  "displayValues": null
-                }
-              ]
-            }
-          },
-          {
-            "endpoint": "MunicipioControllers_Educacao_GetSumario",
-            "query": "anoExercicio=2026&idEsferaAdministrativa=73",
-            "dados": {
-              "aplicacao": 86723082.83,
-              "valorDeclarado": 86723082.83,
-              "aplicacaoPercentual": 24.71,
-              "aplicacaoPerCapita": 6076.874979328709,
-              "participacaoMunicipal": 45896759.390641026,
-              "participacaoPerCapitaMunicipal": 6620.985935690414,
-              "rankingMunicipal": 8,
-              "rankingPerCapitaMunicipal": 56,
-              "receitaArrecadadaFUNDEBComputada": 110223388.4,
-              "aplicacaoPercentualMagisterioComputada": 74.56,
-              "receitaArrecadadaFUNDEB": 110223388.4,
-              "aplicacaoPercentualMagisterio": 74.56,
-              "valorComplementacaoCovid": 0
-            }
           },
           {
             "endpoint": "MunicipioControllers_Receita_GetTotalRecebidoXEnvidadoFundebMunicipiosMensal",
@@ -37201,6 +37076,131 @@
             ]
           },
           {
+            "endpoint": "MunicipioControllers_Receita_GetComposicaoReceitaDestinadaFundeb",
+            "query": "idEsferaAdministrativa=73&anoExercicio=2026",
+            "dados": [
+              {
+                "name": "Viana",
+                "value": 55103388.72
+              },
+              {
+                "name": "Municípios",
+                "value": 1840908052.09
+              },
+              {
+                "name": "Estado",
+                "value": 3892211697.22
+              }
+            ]
+          },
+          {
+            "endpoint": "MunicipioControllers_Receita_GetGraficosEvolucaoAnualFundeb",
+            "query": "anoExercicio=2026&idEsferaAdministrativa=73",
+            "dados": {
+              "labels": [
+                "Destinado",
+                "Recebido"
+              ],
+              "series": [
+                {
+                  "name": "2022",
+                  "values": [
+                    38132169.7,
+                    88037279.87
+                  ],
+                  "displayValues": null
+                },
+                {
+                  "name": "2023",
+                  "values": [
+                    41037115.99,
+                    87559342.16
+                  ],
+                  "displayValues": null
+                },
+                {
+                  "name": "2024",
+                  "values": [
+                    45398824.94,
+                    103623872.51
+                  ],
+                  "displayValues": null
+                },
+                {
+                  "name": "2025",
+                  "values": [
+                    55961423.65,
+                    112504324.5
+                  ],
+                  "displayValues": null
+                },
+                {
+                  "name": "Out / 2026",
+                  "values": [
+                    55103388.72,
+                    100885653.44
+                  ],
+                  "displayValues": null
+                }
+              ]
+            }
+          },
+          {
+            "endpoint": "MunicipioControllers_Educacao_GetIndicadoresVAATDespesaCapitalFUNDEBPercentualAplicadoAnual",
+            "query": "idEsferaAdministrativa=73&anoExercicio=2026",
+            "dados": [
+              {
+                "ano": 2022,
+                "nome": "2022",
+                "valor": null,
+                "displayValue": null
+              },
+              {
+                "ano": 2023,
+                "nome": "2023",
+                "valor": null,
+                "displayValue": null
+              },
+              {
+                "ano": 2024,
+                "nome": "2024",
+                "valor": null,
+                "displayValue": null
+              },
+              {
+                "ano": 2025,
+                "nome": "2025",
+                "valor": 16.88,
+                "displayValue": null
+              },
+              {
+                "ano": 2026,
+                "nome": "Out / 2026",
+                "valor": 19.76,
+                "displayValue": null
+              }
+            ]
+          },
+          {
+            "endpoint": "MunicipioControllers_Educacao_GetSumario",
+            "query": "anoExercicio=2026&idEsferaAdministrativa=73",
+            "dados": {
+              "aplicacao": 86723082.83,
+              "valorDeclarado": 86723082.83,
+              "aplicacaoPercentual": 24.71,
+              "aplicacaoPerCapita": 6076.874979328709,
+              "participacaoMunicipal": 45896759.390641026,
+              "participacaoPerCapitaMunicipal": 6620.985935690414,
+              "rankingMunicipal": 8,
+              "rankingPerCapitaMunicipal": 56,
+              "receitaArrecadadaFUNDEBComputada": 110223388.4,
+              "aplicacaoPercentualMagisterioComputada": 74.56,
+              "receitaArrecadadaFUNDEB": 110223388.4,
+              "aplicacaoPercentualMagisterio": 74.56,
+              "valorComplementacaoCovid": 0
+            }
+          },
+          {
             "endpoint": "MunicipioControllers_Educacao_GetSumario",
             "query": "anoExercicio=2026&idEsferaAdministrativa=73",
             "dados": {
@@ -37244,80 +37244,6 @@
         "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/viana/gestaoFiscal/receitaCorrenteLiquida",
         "quadros": [],
         "series_api": {
-          "MunicipioControllers_Endividamento_GetEvolucaoMensalRCLAjustadaEndividamento": [
-            {
-              "ano": 2025,
-              "nome": "Nov/2025",
-              "valor": 497001537.69,
-              "displayValue": null
-            },
-            {
-              "ano": 2025,
-              "nome": "Dez/2025",
-              "valor": 510726348.71,
-              "displayValue": null
-            },
-            {
-              "ano": 2026,
-              "nome": "Jan/2026",
-              "valor": 516079325.84,
-              "displayValue": null
-            },
-            {
-              "ano": 2026,
-              "nome": "Fev/2026",
-              "valor": 520665984.37,
-              "displayValue": null
-            },
-            {
-              "ano": 2026,
-              "nome": "Mar/2026",
-              "valor": 528207550.66,
-              "displayValue": null
-            },
-            {
-              "ano": 2026,
-              "nome": "Abr/2026",
-              "valor": 536425031.87,
-              "displayValue": null
-            },
-            {
-              "ano": 2026,
-              "nome": "Mai/2026",
-              "valor": 542241369.49,
-              "displayValue": null
-            },
-            {
-              "ano": 2026,
-              "nome": "Jun/2026",
-              "valor": 556381245.64,
-              "displayValue": null
-            },
-            {
-              "ano": 2026,
-              "nome": "Jul/2026",
-              "valor": 564846702.09,
-              "displayValue": null
-            },
-            {
-              "ano": 2026,
-              "nome": "Ago/2026",
-              "valor": 570261011.65,
-              "displayValue": null
-            },
-            {
-              "ano": 2026,
-              "nome": "Set/2026",
-              "valor": 579479060.62,
-              "displayValue": null
-            },
-            {
-              "ano": 2026,
-              "nome": "Out/2026",
-              "valor": 581374506.58,
-              "displayValue": null
-            }
-          ],
           "MunicipioControllers_ObrigacaoEnvio_GetUnidadeGestoraPendenciaEnvioPCM": [
             {
               "mes": 1,
@@ -37428,80 +37354,6 @@
               "comDebito": false
             }
           ],
-          "MunicipioControllers_PessoalConsolidado_GetEvolucaoMensalRCLAjustadaPessoal": [
-            {
-              "ano": 2025,
-              "nome": "Nov/2025",
-              "valor": 493737881.69,
-              "displayValue": null
-            },
-            {
-              "ano": 2025,
-              "nome": "Dez/2025",
-              "valor": 506627720.71,
-              "displayValue": null
-            },
-            {
-              "ano": 2026,
-              "nome": "Jan/2026",
-              "valor": 511973997.84,
-              "displayValue": null
-            },
-            {
-              "ano": 2026,
-              "nome": "Fev/2026",
-              "valor": 517257198.37,
-              "displayValue": null
-            },
-            {
-              "ano": 2026,
-              "nome": "Mar/2026",
-              "valor": 524795306.66,
-              "displayValue": null
-            },
-            {
-              "ano": 2026,
-              "nome": "Abr/2026",
-              "valor": 533009329.87,
-              "displayValue": null
-            },
-            {
-              "ano": 2026,
-              "nome": "Mai/2026",
-              "valor": 538822209.49,
-              "displayValue": null
-            },
-            {
-              "ano": 2026,
-              "nome": "Jun/2026",
-              "valor": 552959276.04,
-              "displayValue": null
-            },
-            {
-              "ano": 2026,
-              "nome": "Jul/2026",
-              "valor": 561421274.49,
-              "displayValue": null
-            },
-            {
-              "ano": 2026,
-              "nome": "Ago/2026",
-              "valor": 565971338.65,
-              "displayValue": null
-            },
-            {
-              "ano": 2026,
-              "nome": "Set/2026",
-              "valor": 575185929.62,
-              "displayValue": null
-            },
-            {
-              "ano": 2026,
-              "nome": "Out/2026",
-              "valor": 577084607.58,
-              "displayValue": null
-            }
-          ],
           "MunicipioControllers_Receita_GetEvolucaoMensalReceitaCorrenteLiquida": [
             {
               "ano": 2025,
@@ -37576,6 +37428,186 @@
               "displayValue": null
             }
           ],
+          "MunicipioControllers_PessoalConsolidado_GetEvolucaoMensalRCLAjustadaPessoal": [
+            {
+              "ano": 2025,
+              "nome": "Nov/2025",
+              "valor": 493737881.69,
+              "displayValue": null
+            },
+            {
+              "ano": 2025,
+              "nome": "Dez/2025",
+              "valor": 506627720.71,
+              "displayValue": null
+            },
+            {
+              "ano": 2026,
+              "nome": "Jan/2026",
+              "valor": 511973997.84,
+              "displayValue": null
+            },
+            {
+              "ano": 2026,
+              "nome": "Fev/2026",
+              "valor": 517257198.37,
+              "displayValue": null
+            },
+            {
+              "ano": 2026,
+              "nome": "Mar/2026",
+              "valor": 524795306.66,
+              "displayValue": null
+            },
+            {
+              "ano": 2026,
+              "nome": "Abr/2026",
+              "valor": 533009329.87,
+              "displayValue": null
+            },
+            {
+              "ano": 2026,
+              "nome": "Mai/2026",
+              "valor": 538822209.49,
+              "displayValue": null
+            },
+            {
+              "ano": 2026,
+              "nome": "Jun/2026",
+              "valor": 552959276.04,
+              "displayValue": null
+            },
+            {
+              "ano": 2026,
+              "nome": "Jul/2026",
+              "valor": 561421274.49,
+              "displayValue": null
+            },
+            {
+              "ano": 2026,
+              "nome": "Ago/2026",
+              "valor": 565971338.65,
+              "displayValue": null
+            },
+            {
+              "ano": 2026,
+              "nome": "Set/2026",
+              "valor": 575185929.62,
+              "displayValue": null
+            },
+            {
+              "ano": 2026,
+              "nome": "Out/2026",
+              "valor": 577084607.58,
+              "displayValue": null
+            }
+          ],
+          "MunicipioControllers_Endividamento_GetEvolucaoAnualRCLAjustadaEndividamento": [
+            {
+              "ano": 2021,
+              "nome": "2021",
+              "valor": 292303277.55,
+              "displayValue": null
+            },
+            {
+              "ano": 2022,
+              "nome": "2022",
+              "valor": 369952697.69,
+              "displayValue": null
+            },
+            {
+              "ano": 2023,
+              "nome": "2023",
+              "valor": 408956103.3,
+              "displayValue": null
+            },
+            {
+              "ano": 2024,
+              "nome": "2024",
+              "valor": 461975456.73,
+              "displayValue": null
+            },
+            {
+              "ano": 2025,
+              "nome": "2025",
+              "valor": 510726348.71,
+              "displayValue": null
+            }
+          ],
+          "MunicipioControllers_Endividamento_GetEvolucaoMensalRCLAjustadaEndividamento": [
+            {
+              "ano": 2025,
+              "nome": "Nov/2025",
+              "valor": 497001537.69,
+              "displayValue": null
+            },
+            {
+              "ano": 2025,
+              "nome": "Dez/2025",
+              "valor": 510726348.71,
+              "displayValue": null
+            },
+            {
+              "ano": 2026,
+              "nome": "Jan/2026",
+              "valor": 516079325.84,
+              "displayValue": null
+            },
+            {
+              "ano": 2026,
+              "nome": "Fev/2026",
+              "valor": 520665984.37,
+              "displayValue": null
+            },
+            {
+              "ano": 2026,
+              "nome": "Mar/2026",
+              "valor": 528207550.66,
+              "displayValue": null
+            },
+            {
+              "ano": 2026,
+              "nome": "Abr/2026",
+              "valor": 536425031.87,
+              "displayValue": null
+            },
+            {
+              "ano": 2026,
+              "nome": "Mai/2026",
+              "valor": 542241369.49,
+              "displayValue": null
+            },
+            {
+              "ano": 2026,
+              "nome": "Jun/2026",
+              "valor": 556381245.64,
+              "displayValue": null
+            },
+            {
+              "ano": 2026,
+              "nome": "Jul/2026",
+              "valor": 564846702.09,
+              "displayValue": null
+            },
+            {
+              "ano": 2026,
+              "nome": "Ago/2026",
+              "valor": 570261011.65,
+              "displayValue": null
+            },
+            {
+              "ano": 2026,
+              "nome": "Set/2026",
+              "valor": 579479060.62,
+              "displayValue": null
+            },
+            {
+              "ano": 2026,
+              "nome": "Out/2026",
+              "valor": 581374506.58,
+              "displayValue": null
+            }
+          ],
           "MunicipioControllers_Receita_GetEvolucaoAnualReceitaCorrenteLiquida": [
             {
               "ano": 2021,
@@ -37639,119 +37671,9 @@
               "valor": 506627720.71,
               "displayValue": null
             }
-          ],
-          "MunicipioControllers_Endividamento_GetEvolucaoAnualRCLAjustadaEndividamento": [
-            {
-              "ano": 2021,
-              "nome": "2021",
-              "valor": 292303277.55,
-              "displayValue": null
-            },
-            {
-              "ano": 2022,
-              "nome": "2022",
-              "valor": 369952697.69,
-              "displayValue": null
-            },
-            {
-              "ano": 2023,
-              "nome": "2023",
-              "valor": 408956103.3,
-              "displayValue": null
-            },
-            {
-              "ano": 2024,
-              "nome": "2024",
-              "valor": 461975456.73,
-              "displayValue": null
-            },
-            {
-              "ano": 2025,
-              "nome": "2025",
-              "valor": 510726348.71,
-              "displayValue": null
-            }
           ]
         },
         "chamadas_api_multiplas": [
-          {
-            "endpoint": "MunicipioControllers_Endividamento_GetEvolucaoMensalRCLAjustadaEndividamento",
-            "query": "idEsferaAdministrativa=73&anoExercicio=2026",
-            "dados": [
-              {
-                "ano": 2025,
-                "nome": "Nov/2025",
-                "valor": 497001537.69,
-                "displayValue": null
-              },
-              {
-                "ano": 2025,
-                "nome": "Dez/2025",
-                "valor": 510726348.71,
-                "displayValue": null
-              },
-              {
-                "ano": 2026,
-                "nome": "Jan/2026",
-                "valor": 516079325.84,
-                "displayValue": null
-              },
-              {
-                "ano": 2026,
-                "nome": "Fev/2026",
-                "valor": 520665984.37,
-                "displayValue": null
-              },
-              {
-                "ano": 2026,
-                "nome": "Mar/2026",
-                "valor": 528207550.66,
-                "displayValue": null
-              },
-              {
-                "ano": 2026,
-                "nome": "Abr/2026",
-                "valor": 536425031.87,
-                "displayValue": null
-              },
-              {
-                "ano": 2026,
-                "nome": "Mai/2026",
-                "valor": 542241369.49,
-                "displayValue": null
-              },
-              {
-                "ano": 2026,
-                "nome": "Jun/2026",
-                "valor": 556381245.64,
-                "displayValue": null
-              },
-              {
-                "ano": 2026,
-                "nome": "Jul/2026",
-                "valor": 564846702.09,
-                "displayValue": null
-              },
-              {
-                "ano": 2026,
-                "nome": "Ago/2026",
-                "valor": 570261011.65,
-                "displayValue": null
-              },
-              {
-                "ano": 2026,
-                "nome": "Set/2026",
-                "valor": 579479060.62,
-                "displayValue": null
-              },
-              {
-                "ano": 2026,
-                "nome": "Out/2026",
-                "valor": 581374506.58,
-                "displayValue": null
-              }
-            ]
-          },
           {
             "endpoint": "MunicipioControllers_ObrigacaoEnvio_GetUnidadeGestoraPendenciaEnvioPCM",
             "query": "anoExercicio=2026&codigoUnidadeGestora=073E0700001",
@@ -37867,84 +37789,6 @@
             ]
           },
           {
-            "endpoint": "MunicipioControllers_PessoalConsolidado_GetEvolucaoMensalRCLAjustadaPessoal",
-            "query": "idEsferaAdministrativa=73&anoExercicio=2026",
-            "dados": [
-              {
-                "ano": 2025,
-                "nome": "Nov/2025",
-                "valor": 493737881.69,
-                "displayValue": null
-              },
-              {
-                "ano": 2025,
-                "nome": "Dez/2025",
-                "valor": 506627720.71,
-                "displayValue": null
-              },
-              {
-                "ano": 2026,
-                "nome": "Jan/2026",
-                "valor": 511973997.84,
-                "displayValue": null
-              },
-              {
-                "ano": 2026,
-                "nome": "Fev/2026",
-                "valor": 517257198.37,
-                "displayValue": null
-              },
-              {
-                "ano": 2026,
-                "nome": "Mar/2026",
-                "valor": 524795306.66,
-                "displayValue": null
-              },
-              {
-                "ano": 2026,
-                "nome": "Abr/2026",
-                "valor": 533009329.87,
-                "displayValue": null
-              },
-              {
-                "ano": 2026,
-                "nome": "Mai/2026",
-                "valor": 538822209.49,
-                "displayValue": null
-              },
-              {
-                "ano": 2026,
-                "nome": "Jun/2026",
-                "valor": 552959276.04,
-                "displayValue": null
-              },
-              {
-                "ano": 2026,
-                "nome": "Jul/2026",
-                "valor": 561421274.49,
-                "displayValue": null
-              },
-              {
-                "ano": 2026,
-                "nome": "Ago/2026",
-                "valor": 565971338.65,
-                "displayValue": null
-              },
-              {
-                "ano": 2026,
-                "nome": "Set/2026",
-                "valor": 575185929.62,
-                "displayValue": null
-              },
-              {
-                "ano": 2026,
-                "nome": "Out/2026",
-                "valor": 577084607.58,
-                "displayValue": null
-              }
-            ]
-          },
-          {
             "endpoint": "MunicipioControllers_Receita_GetEvolucaoMensalReceitaCorrenteLiquida",
             "query": "idEsferaAdministrativa=73&anoExercicio=2026",
             "dados": [
@@ -38023,6 +37867,198 @@
             ]
           },
           {
+            "endpoint": "MunicipioControllers_PessoalConsolidado_GetEvolucaoMensalRCLAjustadaPessoal",
+            "query": "idEsferaAdministrativa=73&anoExercicio=2026",
+            "dados": [
+              {
+                "ano": 2025,
+                "nome": "Nov/2025",
+                "valor": 493737881.69,
+                "displayValue": null
+              },
+              {
+                "ano": 2025,
+                "nome": "Dez/2025",
+                "valor": 506627720.71,
+                "displayValue": null
+              },
+              {
+                "ano": 2026,
+                "nome": "Jan/2026",
+                "valor": 511973997.84,
+                "displayValue": null
+              },
+              {
+                "ano": 2026,
+                "nome": "Fev/2026",
+                "valor": 517257198.37,
+                "displayValue": null
+              },
+              {
+                "ano": 2026,
+                "nome": "Mar/2026",
+                "valor": 524795306.66,
+                "displayValue": null
+              },
+              {
+                "ano": 2026,
+                "nome": "Abr/2026",
+                "valor": 533009329.87,
+                "displayValue": null
+              },
+              {
+                "ano": 2026,
+                "nome": "Mai/2026",
+                "valor": 538822209.49,
+                "displayValue": null
+              },
+              {
+                "ano": 2026,
+                "nome": "Jun/2026",
+                "valor": 552959276.04,
+                "displayValue": null
+              },
+              {
+                "ano": 2026,
+                "nome": "Jul/2026",
+                "valor": 561421274.49,
+                "displayValue": null
+              },
+              {
+                "ano": 2026,
+                "nome": "Ago/2026",
+                "valor": 565971338.65,
+                "displayValue": null
+              },
+              {
+                "ano": 2026,
+                "nome": "Set/2026",
+                "valor": 575185929.62,
+                "displayValue": null
+              },
+              {
+                "ano": 2026,
+                "nome": "Out/2026",
+                "valor": 577084607.58,
+                "displayValue": null
+              }
+            ]
+          },
+          {
+            "endpoint": "MunicipioControllers_Endividamento_GetEvolucaoAnualRCLAjustadaEndividamento",
+            "query": "idEsferaAdministrativa=73&anoExercicio=2026",
+            "dados": [
+              {
+                "ano": 2021,
+                "nome": "2021",
+                "valor": 292303277.55,
+                "displayValue": null
+              },
+              {
+                "ano": 2022,
+                "nome": "2022",
+                "valor": 369952697.69,
+                "displayValue": null
+              },
+              {
+                "ano": 2023,
+                "nome": "2023",
+                "valor": 408956103.3,
+                "displayValue": null
+              },
+              {
+                "ano": 2024,
+                "nome": "2024",
+                "valor": 461975456.73,
+                "displayValue": null
+              },
+              {
+                "ano": 2025,
+                "nome": "2025",
+                "valor": 510726348.71,
+                "displayValue": null
+              }
+            ]
+          },
+          {
+            "endpoint": "MunicipioControllers_Endividamento_GetEvolucaoMensalRCLAjustadaEndividamento",
+            "query": "idEsferaAdministrativa=73&anoExercicio=2026",
+            "dados": [
+              {
+                "ano": 2025,
+                "nome": "Nov/2025",
+                "valor": 497001537.69,
+                "displayValue": null
+              },
+              {
+                "ano": 2025,
+                "nome": "Dez/2025",
+                "valor": 510726348.71,
+                "displayValue": null
+              },
+              {
+                "ano": 2026,
+                "nome": "Jan/2026",
+                "valor": 516079325.84,
+                "displayValue": null
+              },
+              {
+                "ano": 2026,
+                "nome": "Fev/2026",
+                "valor": 520665984.37,
+                "displayValue": null
+              },
+              {
+                "ano": 2026,
+                "nome": "Mar/2026",
+                "valor": 528207550.66,
+                "displayValue": null
+              },
+              {
+                "ano": 2026,
+                "nome": "Abr/2026",
+                "valor": 536425031.87,
+                "displayValue": null
+              },
+              {
+                "ano": 2026,
+                "nome": "Mai/2026",
+                "valor": 542241369.49,
+                "displayValue": null
+              },
+              {
+                "ano": 2026,
+                "nome": "Jun/2026",
+                "valor": 556381245.64,
+                "displayValue": null
+              },
+              {
+                "ano": 2026,
+                "nome": "Jul/2026",
+                "valor": 564846702.09,
+                "displayValue": null
+              },
+              {
+                "ano": 2026,
+                "nome": "Ago/2026",
+                "valor": 570261011.65,
+                "displayValue": null
+              },
+              {
+                "ano": 2026,
+                "nome": "Set/2026",
+                "valor": 579479060.62,
+                "displayValue": null
+              },
+              {
+                "ano": 2026,
+                "nome": "Out/2026",
+                "valor": 581374506.58,
+                "displayValue": null
+              }
+            ]
+          },
+          {
             "endpoint": "MunicipioControllers_Receita_GetEvolucaoAnualReceitaCorrenteLiquida",
             "query": "idEsferaAdministrativa=73&anoExercicio=2026",
             "dados": [
@@ -38090,42 +38126,6 @@
                 "ano": 2025,
                 "nome": "2025",
                 "valor": 506627720.71,
-                "displayValue": null
-              }
-            ]
-          },
-          {
-            "endpoint": "MunicipioControllers_Endividamento_GetEvolucaoAnualRCLAjustadaEndividamento",
-            "query": "idEsferaAdministrativa=73&anoExercicio=2026",
-            "dados": [
-              {
-                "ano": 2021,
-                "nome": "2021",
-                "valor": 292303277.55,
-                "displayValue": null
-              },
-              {
-                "ano": 2022,
-                "nome": "2022",
-                "valor": 369952697.69,
-                "displayValue": null
-              },
-              {
-                "ano": 2023,
-                "nome": "2023",
-                "valor": 408956103.3,
-                "displayValue": null
-              },
-              {
-                "ano": 2024,
-                "nome": "2024",
-                "valor": 461975456.73,
-                "displayValue": null
-              },
-              {
-                "ano": 2025,
-                "nome": "2025",
-                "valor": 510726348.71,
                 "displayValue": null
               }
             ]
