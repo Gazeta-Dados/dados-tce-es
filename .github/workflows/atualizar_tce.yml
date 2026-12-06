@@ -15,6 +15,9 @@ on:
           - historico_completo
           - teste_rapido
 
+permissions:
+  contents: write
+
 jobs:
   coletar_principal:
     name: Bloco Principal ${{ matrix.bloco }}
@@ -50,9 +53,12 @@ jobs:
         run: |
           git config --global user.name 'Robô TCE-ES'
           git config --global user.email 'robo@gazeta.dados'
-          git pull --rebase origin main || true
-          git add dados/
-          git diff --quiet && git diff --staged --quiet || (git commit -m "chore(tce): dados bloco ${{ matrix.bloco }} [skip ci]" && git push)
+          for i in {1..5}; do
+            git pull --rebase origin main || true
+            git add dados/
+            git diff --quiet && git diff --staged --quiet && exit 0
+            git commit -m "chore(tce): dados bloco ${{ matrix.bloco }} [skip ci]" && git push && exit 0 || sleep 5
+          done
 
   coletar_detalhado_e_previdencia:
     name: Detalhado (Mensal/Funções) e Previdência
@@ -84,6 +90,9 @@ jobs:
         run: |
           git config --global user.name 'Robô TCE-ES'
           git config --global user.email 'robo@gazeta.dados'
-          git pull --rebase origin main || true
-          git add dados/
-          git diff --quiet && git diff --staged --quiet || (git commit -m "chore(tce): detalhado e previdência [skip ci]" && git push)
+          for i in {1..5}; do
+            git pull --rebase origin main || true
+            git add dados/
+            git diff --quiet && git diff --staged --quiet && exit 0
+            git commit -m "chore(tce): detalhado e previdência [skip ci]" && git push && exit 0 || sleep 5
+          done
