@@ -5,19 +5,35 @@ Cada parte é o mesmo arquivo bruto salvo por um bloco. Para cada ente, fica a
 versão que o bloco alterou em relação à base; entes não coletados ficam como estavam.
 """
 import glob, json, os, sys
+from copy import deepcopy
 from datetime import datetime
 
 
 def consolidar(base, partes):
-    entes = dict(base.get("entes", {}))
+    entes = deepcopy(base.get("entes", {}))
     alterados = {}
     for parte in partes:
         for slug, dados in parte.get("entes", {}).items():
-            if dados != base.get("entes", {}).get(slug):
-                if slug in alterados and alterados[slug] != dados:
-                    raise ValueError(f"Dois blocos alteraram o mesmo ente: {slug}")
-                alterados[slug] = dados
-                entes[slug] = dados
+            original = base.get("entes", {}).get(slug, {})
+            if dados == original:
+                continue
+            destino = entes.setdefault(slug, {})
+            # Metadados e cada ano são unidades independentes. Não combinar
+            # resultados divergentes dentro de um mesmo ano silenciosamente.
+            for campo, valor in dados.items():
+                itens = valor.items() if campo == "anos" else [(None, valor)]
+                for ano, novo in itens:
+                    anterior = original.get("anos", {}).get(ano) if campo == "anos" else original.get(campo)
+                    if novo == anterior:
+                        continue
+                    chave = (slug, campo, ano)
+                    if chave in alterados and alterados[chave] != novo:
+                        raise ValueError(f"Dois blocos alteraram o mesmo ente/ano: {slug}/{ano or campo}")
+                    alterados[chave] = novo
+                    if campo == "anos":
+                        destino.setdefault("anos", {})[ano] = deepcopy(novo)
+                    else:
+                        destino[campo] = deepcopy(novo)
     return {**base, "entes": entes, "ultima_atualizacao": datetime.now().strftime("%Y-%m-%d %H:%M:%S")}
 
 
