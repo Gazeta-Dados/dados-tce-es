@@ -375,7 +375,7 @@ def exportar_despesas_funcoes(base_mensal):
             ano_int = int(ano_str)
             desp_api = secoes.get("despesas", {}).get("series_api", {})
 
-            maiores = desp_api.get("EstadoControllers_Despesa_GetMaioresDespesasLiquidadasPorFuncao", [])
+            maiores = (desp_api.get("EstadoControllers_Despesa_GetMaioresDespesasLiquidadasPorFuncao") or desp_api.get("MunicipioControllers_Despesa_GetMaioresDespesasLiquidadasPorFuncao") or [])
             if isinstance(maiores, list):
                 for item in maiores:
                     if isinstance(item, dict) and item.get("name"):
@@ -392,7 +392,7 @@ def exportar_despesas_funcoes(base_mensal):
                             "valor_liquidado_mi": to_mi(item.get("value")),
                         })
 
-            treemap = desp_api.get("EstadoControllers_Despesa_GetTreemapDespesaLiquidadaPorClassificacaoFuncional", [])
+            treemap = (desp_api.get("EstadoControllers_Despesa_GetTreemapDespesaLiquidadaPorClassificacaoFuncional") or desp_api.get("MunicipioControllers_Despesa_GetTreemapDespesaLiquidadaPorClassificacaoFuncional") or [])
             if isinstance(treemap, list):
                 for fn in treemap:
                     if not isinstance(fn, dict):
