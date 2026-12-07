@@ -2813,7 +2813,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/aguia-branca/previdencia/receitas/003E0800001",
-    "endpoints_capturados": 14,
+    "endpoints_capturados": 13,
     "resumo_quadros": "Receitas próprias do Município em destaque : Servidor : 1,27M : Aporte Atuarial : 0,00 : Compensação Previdenciária : 137,88K : Rendimentos de Aplicações : 2,43M : Patronal : 5,71M : Parcelamentos : 0,00"
   },
   {
@@ -5857,7 +5857,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/alegre/previdencia/despesas/004E0800001",
-    "endpoints_capturados": 13,
+    "endpoints_capturados": 11,
     "resumo_quadros": "Receitas próprias do Município em destaque : Aposentadorias : 16,14M : Pensões : 2,88M : Outros benefícios previdenciários : 0,00"
   },
   {
@@ -6041,7 +6041,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/alegre/previdencia/resultadoAtuarial/004E0800001",
-    "endpoints_capturados": 10,
+    "endpoints_capturados": 7,
     "resumo_quadros": ""
   },
   {
@@ -8657,7 +8657,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/anchieta/previdencia/despesas/007E0800001",
-    "endpoints_capturados": 13,
+    "endpoints_capturados": 12,
     "resumo_quadros": "Receitas próprias do Município em destaque : Aposentadorias : 0,00 : Pensões : 0,00 : Outros benefícios previdenciários : 0,00"
   },
   {
@@ -8824,7 +8824,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/anchieta/previdencia/receitas/007E0800001",
-    "endpoints_capturados": 14,
+    "endpoints_capturados": 13,
     "resumo_quadros": "Receitas próprias do Município em destaque : Servidor : 0,00 : Aporte Atuarial : 0,00 : Compensação Previdenciária : 0,00 : Rendimentos de Aplicações : 3,86K : Patronal : 0,00 : Parcelamentos : 0,00"
   },
   {
@@ -32433,7 +32433,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/domingos-martins/previdencia/despesas/023E0800001",
-    "endpoints_capturados": 13,
+    "endpoints_capturados": 12,
     "resumo_quadros": "Receitas próprias do Município em destaque : Aposentadorias : 10,08M : Pensões : 1,22M : Outros benefícios previdenciários : 0,00"
   },
   {
@@ -35481,7 +35481,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/dores-do-rio-preto/previdencia/despesas/024E0800001",
-    "endpoints_capturados": 13,
+    "endpoints_capturados": 11,
     "resumo_quadros": "Receitas próprias do Município em destaque : Aposentadorias : 2,69M : Pensões : 721,73K : Outros benefícios previdenciários : 0,00"
   },
   {
@@ -44451,7 +44451,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/estado/2026/previdencia/resultadoAtuarial/500E0900001",
-    "endpoints_capturados": 12,
+    "endpoints_capturados": 9,
     "resumo_quadros": ""
   },
   {
@@ -44802,7 +44802,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/estado/2026/previdencia/resultadoAtuarial/500E0900002",
-    "endpoints_capturados": 8,
+    "endpoints_capturados": 1,
     "resumo_quadros": ""
   },
   {
@@ -49746,7 +49746,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/guacui/previdencia/despesas/027E0800001",
-    "endpoints_capturados": 13,
+    "endpoints_capturados": 10,
     "resumo_quadros": "Receitas próprias do Município em destaque : Aposentadorias : 15,24M : Pensões : 3,16M : Outros benefícios previdenciários : 0,00"
   },
   {
@@ -52760,7 +52760,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/guarapari/previdencia/despesas/028E0900001",
-    "endpoints_capturados": 13,
+    "endpoints_capturados": 12,
     "resumo_quadros": "Receitas próprias do Município em destaque : Aposentadorias : 43,83M : Pensões : 4,86M : Outros benefícios previdenciários : 0,00"
   },
   {
@@ -62037,7 +62037,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/itapemirim/previdencia/receitas/035E0800001",
-    "endpoints_capturados": 14,
+    "endpoints_capturados": 13,
     "resumo_quadros": "Receitas próprias do Município em destaque : Servidor : 10,41M : Aporte Atuarial : 5,63M : Compensação Previdenciária : 798,62K : Rendimentos de Aplicações : 80,77K : Patronal : 15,79M : Parcelamentos : 0,00"
   },
   {
@@ -74028,7 +74028,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/mantenopolis/previdencia/despesas/043E0800001",
-    "endpoints_capturados": 13,
+    "endpoints_capturados": 12,
     "resumo_quadros": "Receitas próprias do Município em destaque : Aposentadorias : 5,78M : Pensões : 1,10M : Outros benefícios previdenciários : 0,00"
   },
   {
@@ -77423,7 +77423,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/mimoso-do-sul/previdencia/receitas/047E0900001",
-    "endpoints_capturados": 14,
+    "endpoints_capturados": 11,
     "resumo_quadros": "Receitas próprias do Município em destaque : Servidor : 508,36K : Aporte Atuarial : 0,00 : Compensação Previdenciária : 0,00 : Rendimentos de Aplicações : 0,00 : Patronal : 1,02M : Parcelamentos : 0,00"
   },
   {
@@ -77440,7 +77440,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/mimoso-do-sul/previdencia/resultadoAtuarial/047E0900001",
-    "endpoints_capturados": 12,
+    "endpoints_capturados": 9,
     "resumo_quadros": ""
   },
   {
@@ -80107,7 +80107,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/pedro-canario/previdencia/despesas/054E0800001",
-    "endpoints_capturados": 13,
+    "endpoints_capturados": 9,
     "resumo_quadros": "Receitas próprias do Município em destaque : Aposentadorias : 7,52M : Pensões : 891,79K : Outros benefícios previdenciários : 0,00"
   },
   {
@@ -83305,7 +83305,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/rio-bananal/previdencia/receitas/059E0800001",
-    "endpoints_capturados": 14,
+    "endpoints_capturados": 13,
     "resumo_quadros": "Receitas próprias do Município em destaque : Servidor : 2,85M : Aporte Atuarial : 3,65M : Compensação Previdenciária : 286,98K : Rendimentos de Aplicações : 20,11M : Patronal : 3,50M : Parcelamentos : 0,00"
   },
   {
@@ -89060,156 +89060,6 @@
     "ano": 2026,
     "ug": "061E0800001",
     "ug_nome": "Taxa de Administração",
-    "secao": "despesas",
-    "mes_num": 1,
-    "mes": "Jan",
-    "competencia": "Jan/2026",
-    "valor_1_mi": 0.5038,
-    "valor_2_mi": 0.8795,
-    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/santa-leopoldina/previdencia/despesas/061E0800001"
-  },
-  {
-    "codigo_ibge": "3204500",
-    "ente": "Santa Leopoldina",
-    "tipo": "Município",
-    "ano": 2026,
-    "ug": "061E0800001",
-    "ug_nome": "Taxa de Administração",
-    "secao": "despesas",
-    "mes_num": 2,
-    "mes": "Fev",
-    "competencia": "Fev/2026",
-    "valor_1_mi": 1.5499,
-    "valor_2_mi": 0.8396,
-    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/santa-leopoldina/previdencia/despesas/061E0800001"
-  },
-  {
-    "codigo_ibge": "3204500",
-    "ente": "Santa Leopoldina",
-    "tipo": "Município",
-    "ano": 2026,
-    "ug": "061E0800001",
-    "ug_nome": "Taxa de Administração",
-    "secao": "despesas",
-    "mes_num": 3,
-    "mes": "Mar",
-    "competencia": "Mar/2026",
-    "valor_1_mi": 0.9011,
-    "valor_2_mi": 0.8743,
-    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/santa-leopoldina/previdencia/despesas/061E0800001"
-  },
-  {
-    "codigo_ibge": "3204500",
-    "ente": "Santa Leopoldina",
-    "tipo": "Município",
-    "ano": 2026,
-    "ug": "061E0800001",
-    "ug_nome": "Taxa de Administração",
-    "secao": "despesas",
-    "mes_num": 4,
-    "mes": "Abr",
-    "competencia": "Abr/2026",
-    "valor_1_mi": 1.4301,
-    "valor_2_mi": 0.8741,
-    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/santa-leopoldina/previdencia/despesas/061E0800001"
-  },
-  {
-    "codigo_ibge": "3204500",
-    "ente": "Santa Leopoldina",
-    "tipo": "Município",
-    "ano": 2026,
-    "ug": "061E0800001",
-    "ug_nome": "Taxa de Administração",
-    "secao": "despesas",
-    "mes_num": 5,
-    "mes": "Mai",
-    "competencia": "Mai/2026",
-    "valor_1_mi": 1.1913,
-    "valor_2_mi": 0.8257,
-    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/santa-leopoldina/previdencia/despesas/061E0800001"
-  },
-  {
-    "codigo_ibge": "3204500",
-    "ente": "Santa Leopoldina",
-    "tipo": "Município",
-    "ano": 2026,
-    "ug": "061E0800001",
-    "ug_nome": "Taxa de Administração",
-    "secao": "despesas",
-    "mes_num": 6,
-    "mes": "Jun",
-    "competencia": "Jun/2026",
-    "valor_1_mi": 1.0621,
-    "valor_2_mi": 0.8515,
-    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/santa-leopoldina/previdencia/despesas/061E0800001"
-  },
-  {
-    "codigo_ibge": "3204500",
-    "ente": "Santa Leopoldina",
-    "tipo": "Município",
-    "ano": 2026,
-    "ug": "061E0800001",
-    "ug_nome": "Taxa de Administração",
-    "secao": "despesas",
-    "mes_num": 7,
-    "mes": "Jul",
-    "competencia": "Jul/2026",
-    "valor_1_mi": 1.061,
-    "valor_2_mi": 0.9215,
-    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/santa-leopoldina/previdencia/despesas/061E0800001"
-  },
-  {
-    "codigo_ibge": "3204500",
-    "ente": "Santa Leopoldina",
-    "tipo": "Município",
-    "ano": 2026,
-    "ug": "061E0800001",
-    "ug_nome": "Taxa de Administração",
-    "secao": "despesas",
-    "mes_num": 8,
-    "mes": "Ago",
-    "competencia": "Ago/2026",
-    "valor_1_mi": 2.5338,
-    "valor_2_mi": 0.9609,
-    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/santa-leopoldina/previdencia/despesas/061E0800001"
-  },
-  {
-    "codigo_ibge": "3204500",
-    "ente": "Santa Leopoldina",
-    "tipo": "Município",
-    "ano": 2026,
-    "ug": "061E0800001",
-    "ug_nome": "Taxa de Administração",
-    "secao": "despesas",
-    "mes_num": 9,
-    "mes": "Set",
-    "competencia": "Set/2026",
-    "valor_1_mi": 1.1286,
-    "valor_2_mi": 0.9126,
-    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/santa-leopoldina/previdencia/despesas/061E0800001"
-  },
-  {
-    "codigo_ibge": "3204500",
-    "ente": "Santa Leopoldina",
-    "tipo": "Município",
-    "ano": 2026,
-    "ug": "061E0800001",
-    "ug_nome": "Taxa de Administração",
-    "secao": "despesas",
-    "mes_num": 10,
-    "mes": "Out",
-    "competencia": "Out/2026",
-    "valor_1_mi": 1.0737,
-    "valor_2_mi": 0.8841,
-    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/santa-leopoldina/previdencia/despesas/061E0800001"
-  },
-  {
-    "codigo_ibge": "3204500",
-    "ente": "Santa Leopoldina",
-    "tipo": "Município",
-    "ano": 2026,
-    "ug": "061E0800001",
-    "ug_nome": "Taxa de Administração",
     "secao": "despesas_resumo",
     "mes_num": null,
     "mes": "",
@@ -89217,8 +89067,8 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/santa-leopoldina/previdencia/despesas/061E0800001",
-    "endpoints_capturados": 13,
-    "resumo_quadros": "Receitas próprias do Município em destaque : Aposentadorias : 7,13M : Pensões : 1,42M : Outros benefícios previdenciários : 0,00"
+    "endpoints_capturados": 3,
+    "resumo_quadros": "Receitas próprias do Município em destaque : Obtendo os dados..."
   },
   {
     "codigo_ibge": "3204500",
@@ -92445,7 +92295,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/santa-maria-de-jetiba/previdencia/despesas/062E0800001",
-    "endpoints_capturados": 13,
+    "endpoints_capturados": 12,
     "resumo_quadros": "Receitas próprias do Município em destaque : Aposentadorias : 12,85M : Pensões : 1,16M : Outros benefícios previdenciários : 0,00"
   },
   {
@@ -95480,7 +95330,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/sao-gabriel-da-palha/previdencia/resultadoAtuarial/065E0800001",
-    "endpoints_capturados": 10,
+    "endpoints_capturados": 1,
     "resumo_quadros": ""
   },
   {
