@@ -17964,7 +17964,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/boa-esperanca/previdencia/despesas/013E0900001",
-    "endpoints_capturados": 10,
+    "endpoints_capturados": 13,
     "resumo_quadros": "Receitas próprias do Município em destaque : Aposentadorias : 8,32M : Pensões : 914,29K : Outros benefícios previdenciários : 0,00"
   },
   {
@@ -27078,7 +27078,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/castelo/previdencia/resultadoAtuarial/018E0800001",
-    "endpoints_capturados": 6,
+    "endpoints_capturados": 4,
     "resumo_quadros": ""
   },
   {
@@ -35481,8 +35481,8 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/dores-do-rio-preto/previdencia/despesas/024E0800001",
-    "endpoints_capturados": 10,
-    "resumo_quadros": "Receitas próprias do Município em destaque : Obtendo os dados..."
+    "endpoints_capturados": 13,
+    "resumo_quadros": "Receitas próprias do Município em destaque : Aposentadorias : 2,69M : Pensões : 721,73K : Outros benefícios previdenciários : 0,00"
   },
   {
     "codigo_ibge": "3202009",
@@ -35648,7 +35648,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/dores-do-rio-preto/previdencia/receitas/024E0800001",
-    "endpoints_capturados": 10,
+    "endpoints_capturados": 14,
     "resumo_quadros": "Receitas próprias do Município em destaque : Servidor : 1,19M : Aporte Atuarial : 623,68K : Compensação Previdenciária : 33,10K : Rendimentos de Aplicações : 0,00 : Patronal : 1,95M : Parcelamentos : 0,00"
   },
   {
@@ -44802,7 +44802,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/estado/2026/previdencia/resultadoAtuarial/500E0900002",
-    "endpoints_capturados": 9,
+    "endpoints_capturados": 10,
     "resumo_quadros": ""
   },
   {
@@ -73888,6 +73888,156 @@
     "ano": 2026,
     "ug": "043E0800001",
     "ug_nome": "Taxa de Administração",
+    "secao": "receitas",
+    "mes_num": 1,
+    "mes": "Jan",
+    "competencia": "Jan/2026",
+    "valor_1_mi": 0.3362,
+    "valor_2_mi": 0.6806,
+    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/mantenopolis/previdencia/receitas/043E0800001"
+  },
+  {
+    "codigo_ibge": "3203304",
+    "ente": "Mantenópolis",
+    "tipo": "Município",
+    "ano": 2026,
+    "ug": "043E0800001",
+    "ug_nome": "Taxa de Administração",
+    "secao": "receitas",
+    "mes_num": 2,
+    "mes": "Fev",
+    "competencia": "Fev/2026",
+    "valor_1_mi": 0.6326,
+    "valor_2_mi": 0.7001,
+    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/mantenopolis/previdencia/receitas/043E0800001"
+  },
+  {
+    "codigo_ibge": "3203304",
+    "ente": "Mantenópolis",
+    "tipo": "Município",
+    "ano": 2026,
+    "ug": "043E0800001",
+    "ug_nome": "Taxa de Administração",
+    "secao": "receitas",
+    "mes_num": 3,
+    "mes": "Mar",
+    "competencia": "Mar/2026",
+    "valor_1_mi": 0.4589,
+    "valor_2_mi": 0.7054,
+    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/mantenopolis/previdencia/receitas/043E0800001"
+  },
+  {
+    "codigo_ibge": "3203304",
+    "ente": "Mantenópolis",
+    "tipo": "Município",
+    "ano": 2026,
+    "ug": "043E0800001",
+    "ug_nome": "Taxa de Administração",
+    "secao": "receitas",
+    "mes_num": 4,
+    "mes": "Abr",
+    "competencia": "Abr/2026",
+    "valor_1_mi": 0.5763,
+    "valor_2_mi": 0.732,
+    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/mantenopolis/previdencia/receitas/043E0800001"
+  },
+  {
+    "codigo_ibge": "3203304",
+    "ente": "Mantenópolis",
+    "tipo": "Município",
+    "ano": 2026,
+    "ug": "043E0800001",
+    "ug_nome": "Taxa de Administração",
+    "secao": "receitas",
+    "mes_num": 5,
+    "mes": "Mai",
+    "competencia": "Mai/2026",
+    "valor_1_mi": 0.6482,
+    "valor_2_mi": 0.7728,
+    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/mantenopolis/previdencia/receitas/043E0800001"
+  },
+  {
+    "codigo_ibge": "3203304",
+    "ente": "Mantenópolis",
+    "tipo": "Município",
+    "ano": 2026,
+    "ug": "043E0800001",
+    "ug_nome": "Taxa de Administração",
+    "secao": "receitas",
+    "mes_num": 6,
+    "mes": "Jun",
+    "competencia": "Jun/2026",
+    "valor_1_mi": 0.572,
+    "valor_2_mi": 0.7815,
+    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/mantenopolis/previdencia/receitas/043E0800001"
+  },
+  {
+    "codigo_ibge": "3203304",
+    "ente": "Mantenópolis",
+    "tipo": "Município",
+    "ano": 2026,
+    "ug": "043E0800001",
+    "ug_nome": "Taxa de Administração",
+    "secao": "receitas",
+    "mes_num": 7,
+    "mes": "Jul",
+    "competencia": "Jul/2026",
+    "valor_1_mi": 0.432,
+    "valor_2_mi": 0.7418,
+    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/mantenopolis/previdencia/receitas/043E0800001"
+  },
+  {
+    "codigo_ibge": "3203304",
+    "ente": "Mantenópolis",
+    "tipo": "Município",
+    "ano": 2026,
+    "ug": "043E0800001",
+    "ug_nome": "Taxa de Administração",
+    "secao": "receitas",
+    "mes_num": 8,
+    "mes": "Ago",
+    "competencia": "Ago/2026",
+    "valor_1_mi": 0.4831,
+    "valor_2_mi": 0.7495,
+    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/mantenopolis/previdencia/receitas/043E0800001"
+  },
+  {
+    "codigo_ibge": "3203304",
+    "ente": "Mantenópolis",
+    "tipo": "Município",
+    "ano": 2026,
+    "ug": "043E0800001",
+    "ug_nome": "Taxa de Administração",
+    "secao": "receitas",
+    "mes_num": 9,
+    "mes": "Set",
+    "competencia": "Set/2026",
+    "valor_1_mi": 0.4472,
+    "valor_2_mi": 0.7476,
+    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/mantenopolis/previdencia/receitas/043E0800001"
+  },
+  {
+    "codigo_ibge": "3203304",
+    "ente": "Mantenópolis",
+    "tipo": "Município",
+    "ano": 2026,
+    "ug": "043E0800001",
+    "ug_nome": "Taxa de Administração",
+    "secao": "receitas",
+    "mes_num": 10,
+    "mes": "Out",
+    "competencia": "Out/2026",
+    "valor_1_mi": 0.8359,
+    "valor_2_mi": 0.7568,
+    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/mantenopolis/previdencia/receitas/043E0800001"
+  },
+  {
+    "codigo_ibge": "3203304",
+    "ente": "Mantenópolis",
+    "tipo": "Município",
+    "ano": 2026,
+    "ug": "043E0800001",
+    "ug_nome": "Taxa de Administração",
     "secao": "receitas_resumo",
     "mes_num": null,
     "mes": "",
@@ -73895,7 +74045,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/mantenopolis/previdencia/receitas/043E0800001",
-    "endpoints_capturados": 5,
+    "endpoints_capturados": 14,
     "resumo_quadros": "Receitas próprias do Município em destaque : Servidor : 1,81M : Aporte Atuarial : 147,58K : Compensação Previdenciária : 24,20K : Rendimentos de Aplicações : 0,00 : Patronal : 2,49M : Parcelamentos : 950,57K"
   },
   {
@@ -73912,7 +74062,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/mantenopolis/previdencia/resultadoAtuarial/043E0800001",
-    "endpoints_capturados": 3,
+    "endpoints_capturados": 10,
     "resumo_quadros": ""
   },
   {
@@ -76956,7 +77106,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/mimoso-do-sul/previdencia/despesas/047E0900001",
-    "endpoints_capturados": 12,
+    "endpoints_capturados": 13,
     "resumo_quadros": "Receitas próprias do Município em destaque : Aposentadorias : 10,74M : Pensões : 2,24M : Outros benefícios previdenciários : 0,00"
   },
   {
@@ -107321,7 +107471,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/vargem-alta/previdencia/resultadoAtuarial/071E0800001",
-    "endpoints_capturados": 10,
+    "endpoints_capturados": 7,
     "resumo_quadros": ""
   },
   {
