@@ -6041,7 +6041,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/alegre/previdencia/resultadoAtuarial/004E0800001",
-    "endpoints_capturados": 9,
+    "endpoints_capturados": 6,
     "resumo_quadros": ""
   },
   {
@@ -11885,7 +11885,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/aracruz/previdencia/despesas/009E0800001",
-    "endpoints_capturados": 12,
+    "endpoints_capturados": 13,
     "resumo_quadros": "Receitas próprias do Município em destaque : Aposentadorias : 51,97M : Pensões : 7,17M : Outros benefícios previdenciários : 0,00"
   },
   {
@@ -18131,7 +18131,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/boa-esperanca/previdencia/receitas/013E0900001",
-    "endpoints_capturados": 12,
+    "endpoints_capturados": 14,
     "resumo_quadros": "Receitas próprias do Município em destaque : Servidor : 1,11M : Aporte Atuarial : 0,00 : Compensação Previdenciária : 567,94K : Rendimentos de Aplicações : 26,01K : Patronal : 1,78M : Parcelamentos : 0,00"
   },
   {
@@ -27078,7 +27078,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/castelo/previdencia/resultadoAtuarial/018E0800001",
-    "endpoints_capturados": 4,
+    "endpoints_capturados": 6,
     "resumo_quadros": ""
   },
   {
@@ -35665,7 +35665,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/dores-do-rio-preto/previdencia/resultadoAtuarial/024E0800001",
-    "endpoints_capturados": 10,
+    "endpoints_capturados": 9,
     "resumo_quadros": ""
   },
   {
@@ -74062,7 +74062,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/mantenopolis/previdencia/resultadoAtuarial/043E0800001",
-    "endpoints_capturados": 10,
+    "endpoints_capturados": 6,
     "resumo_quadros": ""
   },
   {
@@ -107471,7 +107471,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/vargem-alta/previdencia/resultadoAtuarial/071E0800001",
-    "endpoints_capturados": 7,
+    "endpoints_capturados": 8,
     "resumo_quadros": ""
   },
   {

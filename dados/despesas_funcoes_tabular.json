@@ -30222,10 +30222,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "08",
-    "codigo_subfuncao": "08243",
+    "codigo_subfuncao": "08244",
     "funcao": "ASSISTÊNCIA SOCIAL",
-    "subfuncao": "ASSISTÊNCIA À CRIANÇA E AO ADOLESCENTE",
-    "valor_liquidado_mi": 0.1413
+    "subfuncao": "ASSISTÊNCIA COMUNITÁRIA",
+    "valor_liquidado_mi": 2.006
   },
   {
     "codigo_ibge": "3200359",
@@ -30234,10 +30234,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "08",
-    "codigo_subfuncao": "08244",
+    "codigo_subfuncao": "08243",
     "funcao": "ASSISTÊNCIA SOCIAL",
-    "subfuncao": "ASSISTÊNCIA COMUNITÁRIA",
-    "valor_liquidado_mi": 2.006
+    "subfuncao": "ASSISTÊNCIA À CRIANÇA E AO ADOLESCENTE",
+    "valor_liquidado_mi": 0.1413
   },
   {
     "codigo_ibge": "3200359",
@@ -30354,10 +30354,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "10",
-    "codigo_subfuncao": "10301",
+    "codigo_subfuncao": "10305",
     "funcao": "SAÚDE",
-    "subfuncao": "ATENÇÃO BÁSICA",
-    "valor_liquidado_mi": 6.5843
+    "subfuncao": "VIGILÂNCIA EPIDEMIOLÓGICA",
+    "valor_liquidado_mi": 0.8574
   },
   {
     "codigo_ibge": "3200359",
@@ -30366,10 +30366,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "10",
-    "codigo_subfuncao": "10305",
+    "codigo_subfuncao": "10301",
     "funcao": "SAÚDE",
-    "subfuncao": "VIGILÂNCIA EPIDEMIOLÓGICA",
-    "valor_liquidado_mi": 0.8574
+    "subfuncao": "ATENÇÃO BÁSICA",
+    "valor_liquidado_mi": 6.5843
   },
   {
     "codigo_ibge": "3200359",
@@ -30425,11 +30425,11 @@
     "tipo": "Município",
     "ano": 2026,
     "nivel": "funcao_completa",
-    "codigo_funcao": "03",
+    "codigo_funcao": "15",
     "codigo_subfuncao": "",
-    "funcao": "ESSENCIAL À JUSTIÇA",
+    "funcao": "URBANISMO",
     "subfuncao": "",
-    "valor_liquidado_mi": 0.3401
+    "valor_liquidado_mi": 1.9557
   },
   {
     "codigo_ibge": "3200359",
@@ -30437,23 +30437,11 @@
     "tipo": "Município",
     "ano": 2026,
     "nivel": "subfuncao",
-    "codigo_funcao": "03",
-    "codigo_subfuncao": "03062",
-    "funcao": "ESSENCIAL À JUSTIÇA",
-    "subfuncao": "DEFESA DO INTERESSE PÚBLICO NO PROCESSO  JUDICIÁRIO",
-    "valor_liquidado_mi": 0.3401
-  },
-  {
-    "codigo_ibge": "3200359",
-    "ente": "Alto Rio Novo",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "funcao_completa",
     "codigo_funcao": "15",
-    "codigo_subfuncao": "",
+    "codigo_subfuncao": "15452",
     "funcao": "URBANISMO",
-    "subfuncao": "",
-    "valor_liquidado_mi": 1.9557
+    "subfuncao": "SERVIÇOS URBANOS",
+    "valor_liquidado_mi": 1.32
   },
   {
     "codigo_ibge": "3200359",
@@ -30472,12 +30460,24 @@
     "ente": "Alto Rio Novo",
     "tipo": "Município",
     "ano": 2026,
+    "nivel": "funcao_completa",
+    "codigo_funcao": "03",
+    "codigo_subfuncao": "",
+    "funcao": "ESSENCIAL À JUSTIÇA",
+    "subfuncao": "",
+    "valor_liquidado_mi": 0.3401
+  },
+  {
+    "codigo_ibge": "3200359",
+    "ente": "Alto Rio Novo",
+    "tipo": "Município",
+    "ano": 2026,
     "nivel": "subfuncao",
-    "codigo_funcao": "15",
-    "codigo_subfuncao": "15452",
-    "funcao": "URBANISMO",
-    "subfuncao": "SERVIÇOS URBANOS",
-    "valor_liquidado_mi": 1.32
+    "codigo_funcao": "03",
+    "codigo_subfuncao": "03062",
+    "funcao": "ESSENCIAL À JUSTIÇA",
+    "subfuncao": "DEFESA DO INTERESSE PÚBLICO NO PROCESSO  JUDICIÁRIO",
+    "valor_liquidado_mi": 0.3401
   },
   {
     "codigo_ibge": "3200359",
@@ -260490,18 +260490,6 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "08",
-    "codigo_subfuncao": "08243",
-    "funcao": "ASSISTÊNCIA SOCIAL",
-    "subfuncao": "ASSISTÊNCIA À CRIANÇA E AO ADOLESCENTE",
-    "valor_liquidado_mi": 0.1315
-  },
-  {
-    "codigo_ibge": "3203320",
-    "ente": "Marataízes",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "08",
     "codigo_subfuncao": "08241",
     "funcao": "ASSISTÊNCIA SOCIAL",
     "subfuncao": "ASSISTÊNCIA À PESSOA IDOSA",
@@ -260518,6 +260506,18 @@
     "funcao": "ASSISTÊNCIA SOCIAL",
     "subfuncao": "ASSISTÊNCIA COMUNITÁRIA",
     "valor_liquidado_mi": 2.1562
+  },
+  {
+    "codigo_ibge": "3203320",
+    "ente": "Marataízes",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "08",
+    "codigo_subfuncao": "08243",
+    "funcao": "ASSISTÊNCIA SOCIAL",
+    "subfuncao": "ASSISTÊNCIA À CRIANÇA E AO ADOLESCENTE",
+    "valor_liquidado_mi": 0.1315
   },
   {
     "codigo_ibge": "3203320",
@@ -260610,10 +260610,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "02",
-    "codigo_subfuncao": "02061",
+    "codigo_subfuncao": "02062",
     "funcao": "JUDICIÁRIA",
-    "subfuncao": "AÇÃO JUDICIÁRIA",
-    "valor_liquidado_mi": 0.1985
+    "subfuncao": "DEFESA DO INTERESSE PÚBLICO NO PROCESSO  JUDICIÁRIO",
+    "valor_liquidado_mi": 1.577
   },
   {
     "codigo_ibge": "3203320",
@@ -260622,10 +260622,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "02",
-    "codigo_subfuncao": "02062",
+    "codigo_subfuncao": "02061",
     "funcao": "JUDICIÁRIA",
-    "subfuncao": "DEFESA DO INTERESSE PÚBLICO NO PROCESSO  JUDICIÁRIO",
-    "valor_liquidado_mi": 1.577
+    "subfuncao": "AÇÃO JUDICIÁRIA",
+    "valor_liquidado_mi": 0.1985
   },
   {
     "codigo_ibge": "3203320",
@@ -260646,46 +260646,22 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "04",
+    "codigo_subfuncao": "04126",
+    "funcao": "ADMINISTRAÇÃO",
+    "subfuncao": "TECNOLOGIA DA INFORMAÇÃO",
+    "valor_liquidado_mi": 0.4735
+  },
+  {
+    "codigo_ibge": "3203320",
+    "ente": "Marataízes",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "04",
     "codigo_subfuncao": "04123",
     "funcao": "ADMINISTRAÇÃO",
     "subfuncao": "ADMINISTRAÇÃO FINANCEIRA",
     "valor_liquidado_mi": 10.4998
-  },
-  {
-    "codigo_ibge": "3203320",
-    "ente": "Marataízes",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "04",
-    "codigo_subfuncao": "04122",
-    "funcao": "ADMINISTRAÇÃO",
-    "subfuncao": "ADMINISTRAÇÃO GERAL",
-    "valor_liquidado_mi": 37.29
-  },
-  {
-    "codigo_ibge": "3203320",
-    "ente": "Marataízes",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "04",
-    "codigo_subfuncao": "04124",
-    "funcao": "ADMINISTRAÇÃO",
-    "subfuncao": "CONTROLE INTERNO",
-    "valor_liquidado_mi": 0.3826
-  },
-  {
-    "codigo_ibge": "3203320",
-    "ente": "Marataízes",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "04",
-    "codigo_subfuncao": "04121",
-    "funcao": "ADMINISTRAÇÃO",
-    "subfuncao": "PLANEJAMENTO E ORÇAMENTO",
-    "valor_liquidado_mi": 0.9337
   },
   {
     "codigo_ibge": "3203320",
@@ -260706,10 +260682,34 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "04",
-    "codigo_subfuncao": "04126",
+    "codigo_subfuncao": "04121",
     "funcao": "ADMINISTRAÇÃO",
-    "subfuncao": "TECNOLOGIA DA INFORMAÇÃO",
-    "valor_liquidado_mi": 0.4735
+    "subfuncao": "PLANEJAMENTO E ORÇAMENTO",
+    "valor_liquidado_mi": 0.9337
+  },
+  {
+    "codigo_ibge": "3203320",
+    "ente": "Marataízes",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "04",
+    "codigo_subfuncao": "04124",
+    "funcao": "ADMINISTRAÇÃO",
+    "subfuncao": "CONTROLE INTERNO",
+    "valor_liquidado_mi": 0.3826
+  },
+  {
+    "codigo_ibge": "3203320",
+    "ente": "Marataízes",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "04",
+    "codigo_subfuncao": "04122",
+    "funcao": "ADMINISTRAÇÃO",
+    "subfuncao": "ADMINISTRAÇÃO GERAL",
+    "valor_liquidado_mi": 37.29
   },
   {
     "codigo_ibge": "3203320",
@@ -260742,6 +260742,42 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "10",
+    "codigo_subfuncao": "10304",
+    "funcao": "SAÚDE",
+    "subfuncao": "VIGILÂNCIA SANITÁRIA",
+    "valor_liquidado_mi": 0.4861
+  },
+  {
+    "codigo_ibge": "3203320",
+    "ente": "Marataízes",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "10",
+    "codigo_subfuncao": "10305",
+    "funcao": "SAÚDE",
+    "subfuncao": "VIGILÂNCIA EPIDEMIOLÓGICA",
+    "valor_liquidado_mi": 3.834
+  },
+  {
+    "codigo_ibge": "3203320",
+    "ente": "Marataízes",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "10",
+    "codigo_subfuncao": "10301",
+    "funcao": "SAÚDE",
+    "subfuncao": "ATENÇÃO BÁSICA",
+    "valor_liquidado_mi": 17.4136
+  },
+  {
+    "codigo_ibge": "3203320",
+    "ente": "Marataízes",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "10",
     "codigo_subfuncao": "10306",
     "funcao": "SAÚDE",
     "subfuncao": "ALIMENTAÇÃO E NUTRIÇÃO",
@@ -260766,46 +260802,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "10",
-    "codigo_subfuncao": "10301",
-    "funcao": "SAÚDE",
-    "subfuncao": "ATENÇÃO BÁSICA",
-    "valor_liquidado_mi": 17.4136
-  },
-  {
-    "codigo_ibge": "3203320",
-    "ente": "Marataízes",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "10",
     "codigo_subfuncao": "10303",
     "funcao": "SAÚDE",
     "subfuncao": "SUPORTE PROFILÁTICO E TERAPÊUTICO",
     "valor_liquidado_mi": 3.0761
-  },
-  {
-    "codigo_ibge": "3203320",
-    "ente": "Marataízes",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "10",
-    "codigo_subfuncao": "10305",
-    "funcao": "SAÚDE",
-    "subfuncao": "VIGILÂNCIA EPIDEMIOLÓGICA",
-    "valor_liquidado_mi": 3.834
-  },
-  {
-    "codigo_ibge": "3203320",
-    "ente": "Marataízes",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "10",
-    "codigo_subfuncao": "10304",
-    "funcao": "SAÚDE",
-    "subfuncao": "VIGILÂNCIA SANITÁRIA",
-    "valor_liquidado_mi": 0.4861
   },
   {
     "codigo_ibge": "3203320",
@@ -260837,42 +260837,6 @@
     "tipo": "Município",
     "ano": 2026,
     "nivel": "funcao_completa",
-    "codigo_funcao": "06",
-    "codigo_subfuncao": "",
-    "funcao": "SEGURANÇA PÚBLICA",
-    "subfuncao": "",
-    "valor_liquidado_mi": 16.9956
-  },
-  {
-    "codigo_ibge": "3203320",
-    "ente": "Marataízes",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "06",
-    "codigo_subfuncao": "06153",
-    "funcao": "SEGURANÇA PÚBLICA",
-    "subfuncao": "DEFESA TERRESTRE",
-    "valor_liquidado_mi": 16.6542
-  },
-  {
-    "codigo_ibge": "3203320",
-    "ente": "Marataízes",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "06",
-    "codigo_subfuncao": "06181",
-    "funcao": "SEGURANÇA PÚBLICA",
-    "subfuncao": "POLICIAMENTO",
-    "valor_liquidado_mi": 0.3414
-  },
-  {
-    "codigo_ibge": "3203320",
-    "ente": "Marataízes",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "funcao_completa",
     "codigo_funcao": "13",
     "codigo_subfuncao": "",
     "funcao": "CULTURA",
@@ -260897,11 +260861,59 @@
     "tipo": "Município",
     "ano": 2026,
     "nivel": "funcao_completa",
+    "codigo_funcao": "06",
+    "codigo_subfuncao": "",
+    "funcao": "SEGURANÇA PÚBLICA",
+    "subfuncao": "",
+    "valor_liquidado_mi": 16.9956
+  },
+  {
+    "codigo_ibge": "3203320",
+    "ente": "Marataízes",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "06",
+    "codigo_subfuncao": "06181",
+    "funcao": "SEGURANÇA PÚBLICA",
+    "subfuncao": "POLICIAMENTO",
+    "valor_liquidado_mi": 0.3414
+  },
+  {
+    "codigo_ibge": "3203320",
+    "ente": "Marataízes",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "06",
+    "codigo_subfuncao": "06153",
+    "funcao": "SEGURANÇA PÚBLICA",
+    "subfuncao": "DEFESA TERRESTRE",
+    "valor_liquidado_mi": 16.6542
+  },
+  {
+    "codigo_ibge": "3203320",
+    "ente": "Marataízes",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "funcao_completa",
     "codigo_funcao": "15",
     "codigo_subfuncao": "",
     "funcao": "URBANISMO",
     "subfuncao": "",
     "valor_liquidado_mi": 45.0582
+  },
+  {
+    "codigo_ibge": "3203320",
+    "ente": "Marataízes",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "15",
+    "codigo_subfuncao": "15452",
+    "funcao": "URBANISMO",
+    "subfuncao": "SERVIÇOS URBANOS",
+    "valor_liquidado_mi": 16.0608
   },
   {
     "codigo_ibge": "3203320",
@@ -260926,18 +260938,6 @@
     "funcao": "URBANISMO",
     "subfuncao": "INFRA-ESTRUTURA URBANA",
     "valor_liquidado_mi": 22.0451
-  },
-  {
-    "codigo_ibge": "3203320",
-    "ente": "Marataízes",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "15",
-    "codigo_subfuncao": "15452",
-    "funcao": "URBANISMO",
-    "subfuncao": "SERVIÇOS URBANOS",
-    "valor_liquidado_mi": 16.0608
   },
   {
     "codigo_ibge": "3203320",
@@ -261066,34 +261066,34 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "12",
-    "codigo_subfuncao": "12306",
-    "funcao": "EDUCAÇÃO",
-    "subfuncao": "ALIMENTAÇÃO E NUTRIÇÃO",
-    "valor_liquidado_mi": 2.7611
-  },
-  {
-    "codigo_ibge": "3203320",
-    "ente": "Marataízes",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "12",
-    "codigo_subfuncao": "12366",
-    "funcao": "EDUCAÇÃO",
-    "subfuncao": "EDUCAÇÃO DE JOVENS E ADULTOS",
-    "valor_liquidado_mi": 0.4683
-  },
-  {
-    "codigo_ibge": "3203320",
-    "ente": "Marataízes",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "12",
     "codigo_subfuncao": "12367",
     "funcao": "EDUCAÇÃO",
     "subfuncao": "EDUCAÇÃO ESPECIAL",
     "valor_liquidado_mi": 1.5803
+  },
+  {
+    "codigo_ibge": "3203320",
+    "ente": "Marataízes",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "12",
+    "codigo_subfuncao": "12782",
+    "funcao": "EDUCAÇÃO",
+    "subfuncao": "TRANSPORTE RODOVIÁRIO",
+    "valor_liquidado_mi": 9.951
+  },
+  {
+    "codigo_ibge": "3203320",
+    "ente": "Marataízes",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "12",
+    "codigo_subfuncao": "12306",
+    "funcao": "EDUCAÇÃO",
+    "subfuncao": "ALIMENTAÇÃO E NUTRIÇÃO",
+    "valor_liquidado_mi": 2.7611
   },
   {
     "codigo_ibge": "3203320",
@@ -261126,10 +261126,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "12",
-    "codigo_subfuncao": "12331",
+    "codigo_subfuncao": "12366",
     "funcao": "EDUCAÇÃO",
-    "subfuncao": "PROTEÇÃO E BENEFÍCIOS AO TRABALHADOR",
-    "valor_liquidado_mi": 0.3645
+    "subfuncao": "EDUCAÇÃO DE JOVENS E ADULTOS",
+    "valor_liquidado_mi": 0.4683
   },
   {
     "codigo_ibge": "3203320",
@@ -261138,10 +261138,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "12",
-    "codigo_subfuncao": "12782",
+    "codigo_subfuncao": "12331",
     "funcao": "EDUCAÇÃO",
-    "subfuncao": "TRANSPORTE RODOVIÁRIO",
-    "valor_liquidado_mi": 9.951
+    "subfuncao": "PROTEÇÃO E BENEFÍCIOS AO TRABALHADOR",
+    "valor_liquidado_mi": 0.3645
   },
   {
     "codigo_ibge": "3203346",
@@ -340866,10 +340866,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "09",
-    "codigo_subfuncao": "09122",
+    "codigo_subfuncao": "09272",
     "funcao": "PREVIDÊNCIA SOCIAL",
-    "subfuncao": "ADMINISTRAÇÃO GERAL",
-    "valor_liquidado_mi": 0.164
+    "subfuncao": "PREVIDÊNCIA DO REGIME ESTATUTÁRIO",
+    "valor_liquidado_mi": 5.3704
   },
   {
     "codigo_ibge": "3204401",
@@ -340878,10 +340878,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "09",
-    "codigo_subfuncao": "09272",
+    "codigo_subfuncao": "09122",
     "funcao": "PREVIDÊNCIA SOCIAL",
-    "subfuncao": "PREVIDÊNCIA DO REGIME ESTATUTÁRIO",
-    "valor_liquidado_mi": 5.3704
+    "subfuncao": "ADMINISTRAÇÃO GERAL",
+    "valor_liquidado_mi": 0.164
   },
   {
     "codigo_ibge": "3204401",
@@ -340998,10 +340998,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "04",
-    "codigo_subfuncao": "04122",
+    "codigo_subfuncao": "04121",
     "funcao": "ADMINISTRAÇÃO",
-    "subfuncao": "ADMINISTRAÇÃO GERAL",
-    "valor_liquidado_mi": 12.0898
+    "subfuncao": "PLANEJAMENTO E ORÇAMENTO",
+    "valor_liquidado_mi": 0.8877
   },
   {
     "codigo_ibge": "3204401",
@@ -341010,10 +341010,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "04",
-    "codigo_subfuncao": "04121",
+    "codigo_subfuncao": "04122",
     "funcao": "ADMINISTRAÇÃO",
-    "subfuncao": "PLANEJAMENTO E ORÇAMENTO",
-    "valor_liquidado_mi": 0.8877
+    "subfuncao": "ADMINISTRAÇÃO GERAL",
+    "valor_liquidado_mi": 12.0898
   },
   {
     "codigo_ibge": "3204401",
@@ -341058,22 +341058,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "10",
-    "codigo_subfuncao": "10302",
+    "codigo_subfuncao": "10304",
     "funcao": "SAÚDE",
-    "subfuncao": "ASSISTÊNCIA HOSPITALAR E AMBULATORIAL",
-    "valor_liquidado_mi": 6.2874
-  },
-  {
-    "codigo_ibge": "3204401",
-    "ente": "Rio Novo do Sul",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "10",
-    "codigo_subfuncao": "10301",
-    "funcao": "SAÚDE",
-    "subfuncao": "ATENÇÃO BÁSICA",
-    "valor_liquidado_mi": 7.8277
+    "subfuncao": "VIGILÂNCIA SANITÁRIA",
+    "valor_liquidado_mi": 0.0001
   },
   {
     "codigo_ibge": "3204401",
@@ -341094,10 +341082,22 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "10",
-    "codigo_subfuncao": "10304",
+    "codigo_subfuncao": "10301",
     "funcao": "SAÚDE",
-    "subfuncao": "VIGILÂNCIA SANITÁRIA",
-    "valor_liquidado_mi": 0.0001
+    "subfuncao": "ATENÇÃO BÁSICA",
+    "valor_liquidado_mi": 7.8277
+  },
+  {
+    "codigo_ibge": "3204401",
+    "ente": "Rio Novo do Sul",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "10",
+    "codigo_subfuncao": "10302",
+    "funcao": "SAÚDE",
+    "subfuncao": "ASSISTÊNCIA HOSPITALAR E AMBULATORIAL",
+    "valor_liquidado_mi": 6.2874
   },
   {
     "codigo_ibge": "3204401",
@@ -341129,30 +341129,6 @@
     "tipo": "Município",
     "ano": 2026,
     "nivel": "funcao_completa",
-    "codigo_funcao": "06",
-    "codigo_subfuncao": "",
-    "funcao": "SEGURANÇA PÚBLICA",
-    "subfuncao": "",
-    "valor_liquidado_mi": 0.0921
-  },
-  {
-    "codigo_ibge": "3204401",
-    "ente": "Rio Novo do Sul",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "06",
-    "codigo_subfuncao": "06182",
-    "funcao": "SEGURANÇA PÚBLICA",
-    "subfuncao": "DEFESA CIVIL",
-    "valor_liquidado_mi": 0.0921
-  },
-  {
-    "codigo_ibge": "3204401",
-    "ente": "Rio Novo do Sul",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "funcao_completa",
     "codigo_funcao": "13",
     "codigo_subfuncao": "",
     "funcao": "CULTURA",
@@ -341177,6 +341153,30 @@
     "tipo": "Município",
     "ano": 2026,
     "nivel": "funcao_completa",
+    "codigo_funcao": "06",
+    "codigo_subfuncao": "",
+    "funcao": "SEGURANÇA PÚBLICA",
+    "subfuncao": "",
+    "valor_liquidado_mi": 0.0921
+  },
+  {
+    "codigo_ibge": "3204401",
+    "ente": "Rio Novo do Sul",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "06",
+    "codigo_subfuncao": "06182",
+    "funcao": "SEGURANÇA PÚBLICA",
+    "subfuncao": "DEFESA CIVIL",
+    "valor_liquidado_mi": 0.0921
+  },
+  {
+    "codigo_ibge": "3204401",
+    "ente": "Rio Novo do Sul",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "funcao_completa",
     "codigo_funcao": "15",
     "codigo_subfuncao": "",
     "funcao": "URBANISMO",
@@ -341190,10 +341190,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "15",
-    "codigo_subfuncao": "15451",
+    "codigo_subfuncao": "15452",
     "funcao": "URBANISMO",
-    "subfuncao": "INFRA-ESTRUTURA URBANA",
-    "valor_liquidado_mi": 0.1902
+    "subfuncao": "SERVIÇOS URBANOS",
+    "valor_liquidado_mi": 1.3885
   },
   {
     "codigo_ibge": "3204401",
@@ -341202,10 +341202,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "15",
-    "codigo_subfuncao": "15452",
+    "codigo_subfuncao": "15451",
     "funcao": "URBANISMO",
-    "subfuncao": "SERVIÇOS URBANOS",
-    "valor_liquidado_mi": 1.3885
+    "subfuncao": "INFRA-ESTRUTURA URBANA",
+    "valor_liquidado_mi": 0.1902
   },
   {
     "codigo_ibge": "3204401",
@@ -345738,10 +345738,22 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "08",
-    "codigo_subfuncao": "08243",
+    "codigo_subfuncao": "08245",
     "funcao": "ASSISTÊNCIA SOCIAL",
-    "subfuncao": "ASSISTÊNCIA À CRIANÇA E AO ADOLESCENTE",
-    "valor_liquidado_mi": 0.5318
+    "subfuncao": "SERVIÇOS SOCIOASSISTENCIAIS",
+    "valor_liquidado_mi": 0.1
+  },
+  {
+    "codigo_ibge": "3204500",
+    "ente": "Santa Leopoldina",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "08",
+    "codigo_subfuncao": "08334",
+    "funcao": "ASSISTÊNCIA SOCIAL",
+    "subfuncao": "FOMENTO AO TRABALHO",
+    "valor_liquidado_mi": 0.1522
   },
   {
     "codigo_ibge": "3204500",
@@ -345774,22 +345786,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "08",
-    "codigo_subfuncao": "08334",
+    "codigo_subfuncao": "08243",
     "funcao": "ASSISTÊNCIA SOCIAL",
-    "subfuncao": "FOMENTO AO TRABALHO",
-    "valor_liquidado_mi": 0.1522
-  },
-  {
-    "codigo_ibge": "3204500",
-    "ente": "Santa Leopoldina",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "08",
-    "codigo_subfuncao": "08245",
-    "funcao": "ASSISTÊNCIA SOCIAL",
-    "subfuncao": "SERVIÇOS SOCIOASSISTENCIAIS",
-    "valor_liquidado_mi": 0.1
+    "subfuncao": "ASSISTÊNCIA À CRIANÇA E AO ADOLESCENTE",
+    "valor_liquidado_mi": 0.5318
   },
   {
     "codigo_ibge": "3204500",
@@ -345870,30 +345870,6 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "04",
-    "codigo_subfuncao": "04061",
-    "funcao": "ADMINISTRAÇÃO",
-    "subfuncao": "AÇÃO JUDICIÁRIA",
-    "valor_liquidado_mi": 0.0914
-  },
-  {
-    "codigo_ibge": "3204500",
-    "ente": "Santa Leopoldina",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "04",
-    "codigo_subfuncao": "04129",
-    "funcao": "ADMINISTRAÇÃO",
-    "subfuncao": "ADMINISTRAÇÃO DE RECEITAS",
-    "valor_liquidado_mi": 0.376
-  },
-  {
-    "codigo_ibge": "3204500",
-    "ente": "Santa Leopoldina",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "04",
     "codigo_subfuncao": "04123",
     "funcao": "ADMINISTRAÇÃO",
     "subfuncao": "ADMINISTRAÇÃO FINANCEIRA",
@@ -345906,10 +345882,22 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "04",
-    "codigo_subfuncao": "04122",
+    "codigo_subfuncao": "04121",
     "funcao": "ADMINISTRAÇÃO",
-    "subfuncao": "ADMINISTRAÇÃO GERAL",
-    "valor_liquidado_mi": 7.7052
+    "subfuncao": "PLANEJAMENTO E ORÇAMENTO",
+    "valor_liquidado_mi": 0.3527
+  },
+  {
+    "codigo_ibge": "3204500",
+    "ente": "Santa Leopoldina",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "04",
+    "codigo_subfuncao": "04061",
+    "funcao": "ADMINISTRAÇÃO",
+    "subfuncao": "AÇÃO JUDICIÁRIA",
+    "valor_liquidado_mi": 0.0914
   },
   {
     "codigo_ibge": "3204500",
@@ -345930,10 +345918,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "04",
-    "codigo_subfuncao": "04182",
+    "codigo_subfuncao": "04122",
     "funcao": "ADMINISTRAÇÃO",
-    "subfuncao": "DEFESA CIVIL",
-    "valor_liquidado_mi": 0.1704
+    "subfuncao": "ADMINISTRAÇÃO GERAL",
+    "valor_liquidado_mi": 7.7052
   },
   {
     "codigo_ibge": "3204500",
@@ -345946,6 +345934,18 @@
     "funcao": "ADMINISTRAÇÃO",
     "subfuncao": "DESPORTO COMUNITÁRIO",
     "valor_liquidado_mi": 0.5303
+  },
+  {
+    "codigo_ibge": "3204500",
+    "ente": "Santa Leopoldina",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "04",
+    "codigo_subfuncao": "04182",
+    "funcao": "ADMINISTRAÇÃO",
+    "subfuncao": "DEFESA CIVIL",
+    "valor_liquidado_mi": 0.1704
   },
   {
     "codigo_ibge": "3204500",
@@ -345978,18 +345978,6 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "04",
-    "codigo_subfuncao": "04121",
-    "funcao": "ADMINISTRAÇÃO",
-    "subfuncao": "PLANEJAMENTO E ORÇAMENTO",
-    "valor_liquidado_mi": 0.3527
-  },
-  {
-    "codigo_ibge": "3204500",
-    "ente": "Santa Leopoldina",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "04",
     "codigo_subfuncao": "04452",
     "funcao": "ADMINISTRAÇÃO",
     "subfuncao": "SERVIÇOS URBANOS",
@@ -346006,6 +345994,18 @@
     "funcao": "ADMINISTRAÇÃO",
     "subfuncao": "TURISMO",
     "valor_liquidado_mi": 0.0432
+  },
+  {
+    "codigo_ibge": "3204500",
+    "ente": "Santa Leopoldina",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "04",
+    "codigo_subfuncao": "04129",
+    "funcao": "ADMINISTRAÇÃO",
+    "subfuncao": "ADMINISTRAÇÃO DE RECEITAS",
+    "valor_liquidado_mi": 0.376
   },
   {
     "codigo_ibge": "3204500",
@@ -346038,10 +346038,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "10",
-    "codigo_subfuncao": "10302",
+    "codigo_subfuncao": "10304",
     "funcao": "SAÚDE",
-    "subfuncao": "ASSISTÊNCIA HOSPITALAR E AMBULATORIAL",
-    "valor_liquidado_mi": 6.1384
+    "subfuncao": "VIGILÂNCIA SANITÁRIA",
+    "valor_liquidado_mi": 0.3471
   },
   {
     "codigo_ibge": "3204500",
@@ -346062,10 +346062,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "10",
-    "codigo_subfuncao": "10303",
+    "codigo_subfuncao": "10302",
     "funcao": "SAÚDE",
-    "subfuncao": "SUPORTE PROFILÁTICO E TERAPÊUTICO",
-    "valor_liquidado_mi": 0.3065
+    "subfuncao": "ASSISTÊNCIA HOSPITALAR E AMBULATORIAL",
+    "valor_liquidado_mi": 6.1384
   },
   {
     "codigo_ibge": "3204500",
@@ -346074,10 +346074,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "10",
-    "codigo_subfuncao": "10304",
+    "codigo_subfuncao": "10303",
     "funcao": "SAÚDE",
-    "subfuncao": "VIGILÂNCIA SANITÁRIA",
-    "valor_liquidado_mi": 0.3471
+    "subfuncao": "SUPORTE PROFILÁTICO E TERAPÊUTICO",
+    "valor_liquidado_mi": 0.3065
   },
   {
     "codigo_ibge": "3204500",
@@ -346098,10 +346098,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "18",
-    "codigo_subfuncao": "18542",
+    "codigo_subfuncao": "18541",
     "funcao": "GESTÃO AMBIENTAL",
-    "subfuncao": "CONTROLE AMBIENTAL",
-    "valor_liquidado_mi": 0.084
+    "subfuncao": "PRESERVAÇÃO E CONSERVAÇÃO AMBIENTAL",
+    "valor_liquidado_mi": 0.0006
   },
   {
     "codigo_ibge": "3204500",
@@ -346110,10 +346110,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "18",
-    "codigo_subfuncao": "18541",
+    "codigo_subfuncao": "18542",
     "funcao": "GESTÃO AMBIENTAL",
-    "subfuncao": "PRESERVAÇÃO E CONSERVAÇÃO AMBIENTAL",
-    "valor_liquidado_mi": 0.0006
+    "subfuncao": "CONTROLE AMBIENTAL",
+    "valor_liquidado_mi": 0.084
   },
   {
     "codigo_ibge": "3204500",
@@ -346170,10 +346170,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "13",
-    "codigo_subfuncao": "13392",
+    "codigo_subfuncao": "13813",
     "funcao": "CULTURA",
-    "subfuncao": "DIFUSÃO CULTURAL",
-    "valor_liquidado_mi": 1.2352
+    "subfuncao": "LAZER",
+    "valor_liquidado_mi": 2.7878
   },
   {
     "codigo_ibge": "3204500",
@@ -346182,10 +346182,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "13",
-    "codigo_subfuncao": "13813",
+    "codigo_subfuncao": "13392",
     "funcao": "CULTURA",
-    "subfuncao": "LAZER",
-    "valor_liquidado_mi": 2.7878
+    "subfuncao": "DIFUSÃO CULTURAL",
+    "valor_liquidado_mi": 1.2352
   },
   {
     "codigo_ibge": "3204500",
@@ -346290,10 +346290,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "26",
-    "codigo_subfuncao": "26122",
+    "codigo_subfuncao": "26782",
     "funcao": "TRANSPORTE",
-    "subfuncao": "ADMINISTRAÇÃO GERAL",
-    "valor_liquidado_mi": 4.709
+    "subfuncao": "TRANSPORTE RODOVIÁRIO",
+    "valor_liquidado_mi": 2.1121
   },
   {
     "codigo_ibge": "3204500",
@@ -346302,10 +346302,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "26",
-    "codigo_subfuncao": "26782",
+    "codigo_subfuncao": "26122",
     "funcao": "TRANSPORTE",
-    "subfuncao": "TRANSPORTE RODOVIÁRIO",
-    "valor_liquidado_mi": 2.1121
+    "subfuncao": "ADMINISTRAÇÃO GERAL",
+    "valor_liquidado_mi": 4.709
   },
   {
     "codigo_ibge": "3204500",
@@ -346386,6 +346386,18 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "12",
+    "codigo_subfuncao": "12364",
+    "funcao": "EDUCAÇÃO",
+    "subfuncao": "ENSINO SUPERIOR",
+    "valor_liquidado_mi": 0.6135
+  },
+  {
+    "codigo_ibge": "3204500",
+    "ente": "Santa Leopoldina",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "12",
     "codigo_subfuncao": "12306",
     "funcao": "EDUCAÇÃO",
     "subfuncao": "ALIMENTAÇÃO E NUTRIÇÃO",
@@ -346414,18 +346426,6 @@
     "funcao": "EDUCAÇÃO",
     "subfuncao": "ENSINO FUNDAMENTAL",
     "valor_liquidado_mi": 19.6167
-  },
-  {
-    "codigo_ibge": "3204500",
-    "ente": "Santa Leopoldina",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "12",
-    "codigo_subfuncao": "12364",
-    "funcao": "EDUCAÇÃO",
-    "subfuncao": "ENSINO SUPERIOR",
-    "valor_liquidado_mi": 0.6135
   },
   {
     "codigo_ibge": "3204559",
@@ -351870,10 +351870,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "09",
-    "codigo_subfuncao": "09122",
+    "codigo_subfuncao": "09272",
     "funcao": "PREVIDÊNCIA SOCIAL",
-    "subfuncao": "ADMINISTRAÇÃO GERAL",
-    "valor_liquidado_mi": 0.03
+    "subfuncao": "PREVIDÊNCIA DO REGIME ESTATUTÁRIO",
+    "valor_liquidado_mi": 20.2782
   },
   {
     "codigo_ibge": "3204559",
@@ -351882,10 +351882,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "09",
-    "codigo_subfuncao": "09272",
+    "codigo_subfuncao": "09122",
     "funcao": "PREVIDÊNCIA SOCIAL",
-    "subfuncao": "PREVIDÊNCIA DO REGIME ESTATUTÁRIO",
-    "valor_liquidado_mi": 20.2782
+    "subfuncao": "ADMINISTRAÇÃO GERAL",
+    "valor_liquidado_mi": 0.03
   },
   {
     "codigo_ibge": "3204559",
@@ -351942,18 +351942,6 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "08",
-    "codigo_subfuncao": "08244",
-    "funcao": "ASSISTÊNCIA SOCIAL",
-    "subfuncao": "ASSISTÊNCIA COMUNITÁRIA",
-    "valor_liquidado_mi": 2.8409
-  },
-  {
-    "codigo_ibge": "3204559",
-    "ente": "Santa Maria de Jetibá",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "08",
     "codigo_subfuncao": "08245",
     "funcao": "ASSISTÊNCIA SOCIAL",
     "subfuncao": "SERVIÇOS SOCIOASSISTENCIAIS",
@@ -351964,24 +351952,12 @@
     "ente": "Santa Maria de Jetibá",
     "tipo": "Município",
     "ano": 2026,
-    "nivel": "funcao_completa",
-    "codigo_funcao": "16",
-    "codigo_subfuncao": "",
-    "funcao": "HABITAÇÃO",
-    "subfuncao": "",
-    "valor_liquidado_mi": 0.0762
-  },
-  {
-    "codigo_ibge": "3204559",
-    "ente": "Santa Maria de Jetibá",
-    "tipo": "Município",
-    "ano": 2026,
     "nivel": "subfuncao",
-    "codigo_funcao": "16",
-    "codigo_subfuncao": "16244",
-    "funcao": "HABITAÇÃO",
+    "codigo_funcao": "08",
+    "codigo_subfuncao": "08244",
+    "funcao": "ASSISTÊNCIA SOCIAL",
     "subfuncao": "ASSISTÊNCIA COMUNITÁRIA",
-    "valor_liquidado_mi": 0.0762
+    "valor_liquidado_mi": 2.8409
   },
   {
     "codigo_ibge": "3204559",
@@ -352025,6 +352001,30 @@
     "tipo": "Município",
     "ano": 2026,
     "nivel": "funcao_completa",
+    "codigo_funcao": "16",
+    "codigo_subfuncao": "",
+    "funcao": "HABITAÇÃO",
+    "subfuncao": "",
+    "valor_liquidado_mi": 0.0762
+  },
+  {
+    "codigo_ibge": "3204559",
+    "ente": "Santa Maria de Jetibá",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "16",
+    "codigo_subfuncao": "16244",
+    "funcao": "HABITAÇÃO",
+    "subfuncao": "ASSISTÊNCIA COMUNITÁRIA",
+    "valor_liquidado_mi": 0.0762
+  },
+  {
+    "codigo_ibge": "3204559",
+    "ente": "Santa Maria de Jetibá",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "funcao_completa",
     "codigo_funcao": "04",
     "codigo_subfuncao": "",
     "funcao": "ADMINISTRAÇÃO",
@@ -352038,22 +352038,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "04",
-    "codigo_subfuncao": "04129",
+    "codigo_subfuncao": "04121",
     "funcao": "ADMINISTRAÇÃO",
-    "subfuncao": "ADMINISTRAÇÃO DE RECEITAS",
-    "valor_liquidado_mi": 0.6942
-  },
-  {
-    "codigo_ibge": "3204559",
-    "ente": "Santa Maria de Jetibá",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "04",
-    "codigo_subfuncao": "04122",
-    "funcao": "ADMINISTRAÇÃO",
-    "subfuncao": "ADMINISTRAÇÃO GERAL",
-    "valor_liquidado_mi": 19.8383
+    "subfuncao": "PLANEJAMENTO E ORÇAMENTO",
+    "valor_liquidado_mi": 3.2267
   },
   {
     "codigo_ibge": "3204559",
@@ -352074,10 +352062,22 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "04",
-    "codigo_subfuncao": "04121",
+    "codigo_subfuncao": "04122",
     "funcao": "ADMINISTRAÇÃO",
-    "subfuncao": "PLANEJAMENTO E ORÇAMENTO",
-    "valor_liquidado_mi": 3.2267
+    "subfuncao": "ADMINISTRAÇÃO GERAL",
+    "valor_liquidado_mi": 19.8383
+  },
+  {
+    "codigo_ibge": "3204559",
+    "ente": "Santa Maria de Jetibá",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "04",
+    "codigo_subfuncao": "04129",
+    "funcao": "ADMINISTRAÇÃO",
+    "subfuncao": "ADMINISTRAÇÃO DE RECEITAS",
+    "valor_liquidado_mi": 0.6942
   },
   {
     "codigo_ibge": "3204559",
@@ -352110,10 +352110,22 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "10",
-    "codigo_subfuncao": "10302",
+    "codigo_subfuncao": "10304",
     "funcao": "SAÚDE",
-    "subfuncao": "ASSISTÊNCIA HOSPITALAR E AMBULATORIAL",
-    "valor_liquidado_mi": 33.62
+    "subfuncao": "VIGILÂNCIA SANITÁRIA",
+    "valor_liquidado_mi": 0.8234
+  },
+  {
+    "codigo_ibge": "3204559",
+    "ente": "Santa Maria de Jetibá",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "10",
+    "codigo_subfuncao": "10305",
+    "funcao": "SAÚDE",
+    "subfuncao": "VIGILÂNCIA EPIDEMIOLÓGICA",
+    "valor_liquidado_mi": 1.4029
   },
   {
     "codigo_ibge": "3204559",
@@ -352146,34 +352158,22 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "10",
+    "codigo_subfuncao": "10302",
+    "funcao": "SAÚDE",
+    "subfuncao": "ASSISTÊNCIA HOSPITALAR E AMBULATORIAL",
+    "valor_liquidado_mi": 33.62
+  },
+  {
+    "codigo_ibge": "3204559",
+    "ente": "Santa Maria de Jetibá",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "10",
     "codigo_subfuncao": "10303",
     "funcao": "SAÚDE",
     "subfuncao": "SUPORTE PROFILÁTICO E TERAPÊUTICO",
     "valor_liquidado_mi": 2.0108
-  },
-  {
-    "codigo_ibge": "3204559",
-    "ente": "Santa Maria de Jetibá",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "10",
-    "codigo_subfuncao": "10305",
-    "funcao": "SAÚDE",
-    "subfuncao": "VIGILÂNCIA EPIDEMIOLÓGICA",
-    "valor_liquidado_mi": 1.4029
-  },
-  {
-    "codigo_ibge": "3204559",
-    "ente": "Santa Maria de Jetibá",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "10",
-    "codigo_subfuncao": "10304",
-    "funcao": "SAÚDE",
-    "subfuncao": "VIGILÂNCIA SANITÁRIA",
-    "valor_liquidado_mi": 0.8234
   },
   {
     "codigo_ibge": "3204559",
@@ -352194,18 +352194,6 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "18",
-    "codigo_subfuncao": "18122",
-    "funcao": "GESTÃO AMBIENTAL",
-    "subfuncao": "ADMINISTRAÇÃO GERAL",
-    "valor_liquidado_mi": 1.8947
-  },
-  {
-    "codigo_ibge": "3204559",
-    "ente": "Santa Maria de Jetibá",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "18",
     "codigo_subfuncao": "18541",
     "funcao": "GESTÃO AMBIENTAL",
     "subfuncao": "PRESERVAÇÃO E CONSERVAÇÃO AMBIENTAL",
@@ -352216,48 +352204,12 @@
     "ente": "Santa Maria de Jetibá",
     "tipo": "Município",
     "ano": 2026,
-    "nivel": "funcao_completa",
-    "codigo_funcao": "06",
-    "codigo_subfuncao": "",
-    "funcao": "SEGURANÇA PÚBLICA",
-    "subfuncao": "",
-    "valor_liquidado_mi": 1.8372
-  },
-  {
-    "codigo_ibge": "3204559",
-    "ente": "Santa Maria de Jetibá",
-    "tipo": "Município",
-    "ano": 2026,
     "nivel": "subfuncao",
-    "codigo_funcao": "06",
-    "codigo_subfuncao": "06122",
-    "funcao": "SEGURANÇA PÚBLICA",
+    "codigo_funcao": "18",
+    "codigo_subfuncao": "18122",
+    "funcao": "GESTÃO AMBIENTAL",
     "subfuncao": "ADMINISTRAÇÃO GERAL",
-    "valor_liquidado_mi": 0.9329
-  },
-  {
-    "codigo_ibge": "3204559",
-    "ente": "Santa Maria de Jetibá",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "06",
-    "codigo_subfuncao": "06182",
-    "funcao": "SEGURANÇA PÚBLICA",
-    "subfuncao": "DEFESA CIVIL",
-    "valor_liquidado_mi": 0.8827
-  },
-  {
-    "codigo_ibge": "3204559",
-    "ente": "Santa Maria de Jetibá",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "06",
-    "codigo_subfuncao": "06183",
-    "funcao": "SEGURANÇA PÚBLICA",
-    "subfuncao": "INFORMAÇÃO E INTELIGÊNCIA",
-    "valor_liquidado_mi": 0.0216
+    "valor_liquidado_mi": 1.8947
   },
   {
     "codigo_ibge": "3204559",
@@ -352290,18 +352242,6 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "13",
-    "codigo_subfuncao": "13392",
-    "funcao": "CULTURA",
-    "subfuncao": "DIFUSÃO CULTURAL",
-    "valor_liquidado_mi": 3.5809
-  },
-  {
-    "codigo_ibge": "3204559",
-    "ente": "Santa Maria de Jetibá",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "13",
     "codigo_subfuncao": "13695",
     "funcao": "CULTURA",
     "subfuncao": "TURISMO",
@@ -352312,12 +352252,24 @@
     "ente": "Santa Maria de Jetibá",
     "tipo": "Município",
     "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "13",
+    "codigo_subfuncao": "13392",
+    "funcao": "CULTURA",
+    "subfuncao": "DIFUSÃO CULTURAL",
+    "valor_liquidado_mi": 3.5809
+  },
+  {
+    "codigo_ibge": "3204559",
+    "ente": "Santa Maria de Jetibá",
+    "tipo": "Município",
+    "ano": 2026,
     "nivel": "funcao_completa",
-    "codigo_funcao": "03",
+    "codigo_funcao": "06",
     "codigo_subfuncao": "",
-    "funcao": "ESSENCIAL À JUSTIÇA",
+    "funcao": "SEGURANÇA PÚBLICA",
     "subfuncao": "",
-    "valor_liquidado_mi": 1.3234
+    "valor_liquidado_mi": 1.8372
   },
   {
     "codigo_ibge": "3204559",
@@ -352325,11 +352277,23 @@
     "tipo": "Município",
     "ano": 2026,
     "nivel": "subfuncao",
-    "codigo_funcao": "03",
-    "codigo_subfuncao": "03122",
-    "funcao": "ESSENCIAL À JUSTIÇA",
+    "codigo_funcao": "06",
+    "codigo_subfuncao": "06183",
+    "funcao": "SEGURANÇA PÚBLICA",
+    "subfuncao": "INFORMAÇÃO E INTELIGÊNCIA",
+    "valor_liquidado_mi": 0.0216
+  },
+  {
+    "codigo_ibge": "3204559",
+    "ente": "Santa Maria de Jetibá",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "06",
+    "codigo_subfuncao": "06122",
+    "funcao": "SEGURANÇA PÚBLICA",
     "subfuncao": "ADMINISTRAÇÃO GERAL",
-    "valor_liquidado_mi": 1.2695
+    "valor_liquidado_mi": 0.9329
   },
   {
     "codigo_ibge": "3204559",
@@ -352337,11 +352301,11 @@
     "tipo": "Município",
     "ano": 2026,
     "nivel": "subfuncao",
-    "codigo_funcao": "03",
-    "codigo_subfuncao": "03091",
-    "funcao": "ESSENCIAL À JUSTIÇA",
-    "subfuncao": "DEFESA DA ORDEM JURÍDICA",
-    "valor_liquidado_mi": 0.0539
+    "codigo_funcao": "06",
+    "codigo_subfuncao": "06182",
+    "funcao": "SEGURANÇA PÚBLICA",
+    "subfuncao": "DEFESA CIVIL",
+    "valor_liquidado_mi": 0.8827
   },
   {
     "codigo_ibge": "3204559",
@@ -352374,6 +352338,18 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "15",
+    "codigo_subfuncao": "15452",
+    "funcao": "URBANISMO",
+    "subfuncao": "SERVIÇOS URBANOS",
+    "valor_liquidado_mi": 7.5447
+  },
+  {
+    "codigo_ibge": "3204559",
+    "ente": "Santa Maria de Jetibá",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "15",
     "codigo_subfuncao": "15451",
     "funcao": "URBANISMO",
     "subfuncao": "INFRA-ESTRUTURA URBANA",
@@ -352384,12 +352360,36 @@
     "ente": "Santa Maria de Jetibá",
     "tipo": "Município",
     "ano": 2026,
+    "nivel": "funcao_completa",
+    "codigo_funcao": "03",
+    "codigo_subfuncao": "",
+    "funcao": "ESSENCIAL À JUSTIÇA",
+    "subfuncao": "",
+    "valor_liquidado_mi": 1.3234
+  },
+  {
+    "codigo_ibge": "3204559",
+    "ente": "Santa Maria de Jetibá",
+    "tipo": "Município",
+    "ano": 2026,
     "nivel": "subfuncao",
-    "codigo_funcao": "15",
-    "codigo_subfuncao": "15452",
-    "funcao": "URBANISMO",
-    "subfuncao": "SERVIÇOS URBANOS",
-    "valor_liquidado_mi": 7.5447
+    "codigo_funcao": "03",
+    "codigo_subfuncao": "03091",
+    "funcao": "ESSENCIAL À JUSTIÇA",
+    "subfuncao": "DEFESA DA ORDEM JURÍDICA",
+    "valor_liquidado_mi": 0.0539
+  },
+  {
+    "codigo_ibge": "3204559",
+    "ente": "Santa Maria de Jetibá",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "03",
+    "codigo_subfuncao": "03122",
+    "funcao": "ESSENCIAL À JUSTIÇA",
+    "subfuncao": "ADMINISTRAÇÃO GERAL",
+    "valor_liquidado_mi": 1.2695
   },
   {
     "codigo_ibge": "3204559",
@@ -352434,6 +352434,18 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "26",
+    "codigo_subfuncao": "26782",
+    "funcao": "TRANSPORTE",
+    "subfuncao": "TRANSPORTE RODOVIÁRIO",
+    "valor_liquidado_mi": 0.0026
+  },
+  {
+    "codigo_ibge": "3204559",
+    "ente": "Santa Maria de Jetibá",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "26",
     "codigo_subfuncao": "26122",
     "funcao": "TRANSPORTE",
     "subfuncao": "ADMINISTRAÇÃO GERAL",
@@ -352458,34 +352470,22 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "26",
-    "codigo_subfuncao": "26606",
-    "funcao": "TRANSPORTE",
-    "subfuncao": "EXTENSÃO RURAL",
-    "valor_liquidado_mi": 8.8232
-  },
-  {
-    "codigo_ibge": "3204559",
-    "ente": "Santa Maria de Jetibá",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "26",
-    "codigo_subfuncao": "26782",
-    "funcao": "TRANSPORTE",
-    "subfuncao": "TRANSPORTE RODOVIÁRIO",
-    "valor_liquidado_mi": 0.0026
-  },
-  {
-    "codigo_ibge": "3204559",
-    "ente": "Santa Maria de Jetibá",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "26",
     "codigo_subfuncao": "26453",
     "funcao": "TRANSPORTE",
     "subfuncao": "TRANSPORTES COLETIVOS URBANOS",
     "valor_liquidado_mi": 0.156
+  },
+  {
+    "codigo_ibge": "3204559",
+    "ente": "Santa Maria de Jetibá",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "26",
+    "codigo_subfuncao": "26606",
+    "funcao": "TRANSPORTE",
+    "subfuncao": "EXTENSÃO RURAL",
+    "valor_liquidado_mi": 8.8232
   },
   {
     "codigo_ibge": "3204559",
@@ -357894,34 +357894,22 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "08",
+    "codigo_subfuncao": "08246",
+    "funcao": "ASSISTÊNCIA SOCIAL",
+    "subfuncao": "SEGURANÇA DE RENDA",
+    "valor_liquidado_mi": 0.4858
+  },
+  {
+    "codigo_ibge": "3204609",
+    "ente": "Santa Teresa",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "08",
     "codigo_subfuncao": "08122",
     "funcao": "ASSISTÊNCIA SOCIAL",
     "subfuncao": "ADMINISTRAÇÃO GERAL",
     "valor_liquidado_mi": 1.4426
-  },
-  {
-    "codigo_ibge": "3204609",
-    "ente": "Santa Teresa",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "08",
-    "codigo_subfuncao": "08243",
-    "funcao": "ASSISTÊNCIA SOCIAL",
-    "subfuncao": "ASSISTÊNCIA À CRIANÇA E AO ADOLESCENTE",
-    "valor_liquidado_mi": 0.1935
-  },
-  {
-    "codigo_ibge": "3204609",
-    "ente": "Santa Teresa",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "08",
-    "codigo_subfuncao": "08242",
-    "funcao": "ASSISTÊNCIA SOCIAL",
-    "subfuncao": "ASSISTÊNCIA À PESSOA COM DEFICIÊNCIA",
-    "valor_liquidado_mi": 1.4398
   },
   {
     "codigo_ibge": "3204609",
@@ -357942,6 +357930,30 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "08",
+    "codigo_subfuncao": "08245",
+    "funcao": "ASSISTÊNCIA SOCIAL",
+    "subfuncao": "SERVIÇOS SOCIOASSISTENCIAIS",
+    "valor_liquidado_mi": 1.4221
+  },
+  {
+    "codigo_ibge": "3204609",
+    "ente": "Santa Teresa",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "08",
+    "codigo_subfuncao": "08242",
+    "funcao": "ASSISTÊNCIA SOCIAL",
+    "subfuncao": "ASSISTÊNCIA À PESSOA COM DEFICIÊNCIA",
+    "valor_liquidado_mi": 1.4398
+  },
+  {
+    "codigo_ibge": "3204609",
+    "ente": "Santa Teresa",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "08",
     "codigo_subfuncao": "08244",
     "funcao": "ASSISTÊNCIA SOCIAL",
     "subfuncao": "ASSISTÊNCIA COMUNITÁRIA",
@@ -357954,22 +357966,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "08",
-    "codigo_subfuncao": "08246",
+    "codigo_subfuncao": "08243",
     "funcao": "ASSISTÊNCIA SOCIAL",
-    "subfuncao": "SEGURANÇA DE RENDA",
-    "valor_liquidado_mi": 0.4858
-  },
-  {
-    "codigo_ibge": "3204609",
-    "ente": "Santa Teresa",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "08",
-    "codigo_subfuncao": "08245",
-    "funcao": "ASSISTÊNCIA SOCIAL",
-    "subfuncao": "SERVIÇOS SOCIOASSISTENCIAIS",
-    "valor_liquidado_mi": 1.4221
+    "subfuncao": "ASSISTÊNCIA À CRIANÇA E AO ADOLESCENTE",
+    "valor_liquidado_mi": 0.1935
   },
   {
     "codigo_ibge": "3204609",
@@ -357982,6 +357982,18 @@
     "funcao": "AGRICULTURA",
     "subfuncao": "",
     "valor_liquidado_mi": 1.9737
+  },
+  {
+    "codigo_ibge": "3204609",
+    "ente": "Santa Teresa",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "20",
+    "codigo_subfuncao": "20608",
+    "funcao": "AGRICULTURA",
+    "subfuncao": "PROMOÇÃO DA PRODUÇÃO AGROPECUÁRIA",
+    "valor_liquidado_mi": 0.1325
   },
   {
     "codigo_ibge": "3204609",
@@ -358012,36 +358024,12 @@
     "ente": "Santa Teresa",
     "tipo": "Município",
     "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "20",
-    "codigo_subfuncao": "20608",
-    "funcao": "AGRICULTURA",
-    "subfuncao": "PROMOÇÃO DA PRODUÇÃO AGROPECUÁRIA",
-    "valor_liquidado_mi": 0.1325
-  },
-  {
-    "codigo_ibge": "3204609",
-    "ente": "Santa Teresa",
-    "tipo": "Município",
-    "ano": 2026,
     "nivel": "funcao_completa",
     "codigo_funcao": "04",
     "codigo_subfuncao": "",
     "funcao": "ADMINISTRAÇÃO",
     "subfuncao": "",
     "valor_liquidado_mi": 15.4577
-  },
-  {
-    "codigo_ibge": "3204609",
-    "ente": "Santa Teresa",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "04",
-    "codigo_subfuncao": "04129",
-    "funcao": "ADMINISTRAÇÃO",
-    "subfuncao": "ADMINISTRAÇÃO DE RECEITAS",
-    "valor_liquidado_mi": 0.7931
   },
   {
     "codigo_ibge": "3204609",
@@ -358062,46 +358050,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "04",
-    "codigo_subfuncao": "04122",
+    "codigo_subfuncao": "04272",
     "funcao": "ADMINISTRAÇÃO",
-    "subfuncao": "ADMINISTRAÇÃO GERAL",
-    "valor_liquidado_mi": 8.5096
-  },
-  {
-    "codigo_ibge": "3204609",
-    "ente": "Santa Teresa",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "04",
-    "codigo_subfuncao": "04124",
-    "funcao": "ADMINISTRAÇÃO",
-    "subfuncao": "CONTROLE INTERNO",
-    "valor_liquidado_mi": 0.1778
-  },
-  {
-    "codigo_ibge": "3204609",
-    "ente": "Santa Teresa",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "04",
-    "codigo_subfuncao": "04128",
-    "funcao": "ADMINISTRAÇÃO",
-    "subfuncao": "FORMAÇÃO DE RECURSOS HUMANOS",
-    "valor_liquidado_mi": 0.0006
-  },
-  {
-    "codigo_ibge": "3204609",
-    "ente": "Santa Teresa",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "04",
-    "codigo_subfuncao": "04845",
-    "funcao": "ADMINISTRAÇÃO",
-    "subfuncao": "OUTRAS TRANSFERÊNCIAS",
-    "valor_liquidado_mi": 1.4811
+    "subfuncao": "PREVIDÊNCIA DO REGIME ESTATUTÁRIO",
+    "valor_liquidado_mi": 2.6057
   },
   {
     "codigo_ibge": "3204609",
@@ -358122,10 +358074,58 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "04",
-    "codigo_subfuncao": "04272",
+    "codigo_subfuncao": "04124",
     "funcao": "ADMINISTRAÇÃO",
-    "subfuncao": "PREVIDÊNCIA DO REGIME ESTATUTÁRIO",
-    "valor_liquidado_mi": 2.6057
+    "subfuncao": "CONTROLE INTERNO",
+    "valor_liquidado_mi": 0.1778
+  },
+  {
+    "codigo_ibge": "3204609",
+    "ente": "Santa Teresa",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "04",
+    "codigo_subfuncao": "04122",
+    "funcao": "ADMINISTRAÇÃO",
+    "subfuncao": "ADMINISTRAÇÃO GERAL",
+    "valor_liquidado_mi": 8.5096
+  },
+  {
+    "codigo_ibge": "3204609",
+    "ente": "Santa Teresa",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "04",
+    "codigo_subfuncao": "04128",
+    "funcao": "ADMINISTRAÇÃO",
+    "subfuncao": "FORMAÇÃO DE RECURSOS HUMANOS",
+    "valor_liquidado_mi": 0.0006
+  },
+  {
+    "codigo_ibge": "3204609",
+    "ente": "Santa Teresa",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "04",
+    "codigo_subfuncao": "04129",
+    "funcao": "ADMINISTRAÇÃO",
+    "subfuncao": "ADMINISTRAÇÃO DE RECEITAS",
+    "valor_liquidado_mi": 0.7931
+  },
+  {
+    "codigo_ibge": "3204609",
+    "ente": "Santa Teresa",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "04",
+    "codigo_subfuncao": "04845",
+    "funcao": "ADMINISTRAÇÃO",
+    "subfuncao": "OUTRAS TRANSFERÊNCIAS",
+    "valor_liquidado_mi": 1.4811
   },
   {
     "codigo_ibge": "3204609",
@@ -358158,34 +358158,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "10",
-    "codigo_subfuncao": "10302",
+    "codigo_subfuncao": "10304",
     "funcao": "SAÚDE",
-    "subfuncao": "ASSISTÊNCIA HOSPITALAR E AMBULATORIAL",
-    "valor_liquidado_mi": 23.6926
-  },
-  {
-    "codigo_ibge": "3204609",
-    "ente": "Santa Teresa",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "10",
-    "codigo_subfuncao": "10301",
-    "funcao": "SAÚDE",
-    "subfuncao": "ATENÇÃO BÁSICA",
-    "valor_liquidado_mi": 8.2997
-  },
-  {
-    "codigo_ibge": "3204609",
-    "ente": "Santa Teresa",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "10",
-    "codigo_subfuncao": "10303",
-    "funcao": "SAÚDE",
-    "subfuncao": "SUPORTE PROFILÁTICO E TERAPÊUTICO",
-    "valor_liquidado_mi": 0.4224
+    "subfuncao": "VIGILÂNCIA SANITÁRIA",
+    "valor_liquidado_mi": 0.4999
   },
   {
     "codigo_ibge": "3204609",
@@ -358206,10 +358182,34 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "10",
-    "codigo_subfuncao": "10304",
+    "codigo_subfuncao": "10301",
     "funcao": "SAÚDE",
-    "subfuncao": "VIGILÂNCIA SANITÁRIA",
-    "valor_liquidado_mi": 0.4999
+    "subfuncao": "ATENÇÃO BÁSICA",
+    "valor_liquidado_mi": 8.2997
+  },
+  {
+    "codigo_ibge": "3204609",
+    "ente": "Santa Teresa",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "10",
+    "codigo_subfuncao": "10302",
+    "funcao": "SAÚDE",
+    "subfuncao": "ASSISTÊNCIA HOSPITALAR E AMBULATORIAL",
+    "valor_liquidado_mi": 23.6926
+  },
+  {
+    "codigo_ibge": "3204609",
+    "ente": "Santa Teresa",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "10",
+    "codigo_subfuncao": "10303",
+    "funcao": "SAÚDE",
+    "subfuncao": "SUPORTE PROFILÁTICO E TERAPÊUTICO",
+    "valor_liquidado_mi": 0.4224
   },
   {
     "codigo_ibge": "3204609",
@@ -358277,42 +358277,6 @@
     "tipo": "Município",
     "ano": 2026,
     "nivel": "funcao_completa",
-    "codigo_funcao": "06",
-    "codigo_subfuncao": "",
-    "funcao": "SEGURANÇA PÚBLICA",
-    "subfuncao": "",
-    "valor_liquidado_mi": 0.0933
-  },
-  {
-    "codigo_ibge": "3204609",
-    "ente": "Santa Teresa",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "06",
-    "codigo_subfuncao": "06182",
-    "funcao": "SEGURANÇA PÚBLICA",
-    "subfuncao": "DEFESA CIVIL",
-    "valor_liquidado_mi": 0.0869
-  },
-  {
-    "codigo_ibge": "3204609",
-    "ente": "Santa Teresa",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "06",
-    "codigo_subfuncao": "06183",
-    "funcao": "SEGURANÇA PÚBLICA",
-    "subfuncao": "INFORMAÇÃO E INTELIGÊNCIA",
-    "valor_liquidado_mi": 0.0064
-  },
-  {
-    "codigo_ibge": "3204609",
-    "ente": "Santa Teresa",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "funcao_completa",
     "codigo_funcao": "13",
     "codigo_subfuncao": "",
     "funcao": "CULTURA",
@@ -358349,6 +358313,42 @@
     "tipo": "Município",
     "ano": 2026,
     "nivel": "funcao_completa",
+    "codigo_funcao": "06",
+    "codigo_subfuncao": "",
+    "funcao": "SEGURANÇA PÚBLICA",
+    "subfuncao": "",
+    "valor_liquidado_mi": 0.0933
+  },
+  {
+    "codigo_ibge": "3204609",
+    "ente": "Santa Teresa",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "06",
+    "codigo_subfuncao": "06183",
+    "funcao": "SEGURANÇA PÚBLICA",
+    "subfuncao": "INFORMAÇÃO E INTELIGÊNCIA",
+    "valor_liquidado_mi": 0.0064
+  },
+  {
+    "codigo_ibge": "3204609",
+    "ente": "Santa Teresa",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "06",
+    "codigo_subfuncao": "06182",
+    "funcao": "SEGURANÇA PÚBLICA",
+    "subfuncao": "DEFESA CIVIL",
+    "valor_liquidado_mi": 0.0869
+  },
+  {
+    "codigo_ibge": "3204609",
+    "ente": "Santa Teresa",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "funcao_completa",
     "codigo_funcao": "15",
     "codigo_subfuncao": "",
     "funcao": "URBANISMO",
@@ -358362,10 +358362,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "15",
-    "codigo_subfuncao": "15451",
+    "codigo_subfuncao": "15452",
     "funcao": "URBANISMO",
-    "subfuncao": "INFRA-ESTRUTURA URBANA",
-    "valor_liquidado_mi": 3.5938
+    "subfuncao": "SERVIÇOS URBANOS",
+    "valor_liquidado_mi": 13.1233
   },
   {
     "codigo_ibge": "3204609",
@@ -358374,10 +358374,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "15",
-    "codigo_subfuncao": "15452",
+    "codigo_subfuncao": "15451",
     "funcao": "URBANISMO",
-    "subfuncao": "SERVIÇOS URBANOS",
-    "valor_liquidado_mi": 13.1233
+    "subfuncao": "INFRA-ESTRUTURA URBANA",
+    "valor_liquidado_mi": 3.5938
   },
   {
     "codigo_ibge": "3204609",
@@ -358422,10 +358422,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "26",
-    "codigo_subfuncao": "26122",
+    "codigo_subfuncao": "26782",
     "funcao": "TRANSPORTE",
-    "subfuncao": "ADMINISTRAÇÃO GERAL",
-    "valor_liquidado_mi": 0.8699
+    "subfuncao": "TRANSPORTE RODOVIÁRIO",
+    "valor_liquidado_mi": 3.675
   },
   {
     "codigo_ibge": "3204609",
@@ -358434,10 +358434,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "26",
-    "codigo_subfuncao": "26782",
+    "codigo_subfuncao": "26122",
     "funcao": "TRANSPORTE",
-    "subfuncao": "TRANSPORTE RODOVIÁRIO",
-    "valor_liquidado_mi": 3.675
+    "subfuncao": "ADMINISTRAÇÃO GERAL",
+    "valor_liquidado_mi": 0.8699
   },
   {
     "codigo_ibge": "3204609",
@@ -358482,10 +358482,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "27",
-    "codigo_subfuncao": "27812",
+    "codigo_subfuncao": "27813",
     "funcao": "DESPORTO E LAZER",
-    "subfuncao": "DESPORTO COMUNITÁRIO",
-    "valor_liquidado_mi": 1.7116
+    "subfuncao": "LAZER",
+    "valor_liquidado_mi": 0.0969
   },
   {
     "codigo_ibge": "3204609",
@@ -358494,10 +358494,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "27",
-    "codigo_subfuncao": "27813",
+    "codigo_subfuncao": "27812",
     "funcao": "DESPORTO E LAZER",
-    "subfuncao": "LAZER",
-    "valor_liquidado_mi": 0.0969
+    "subfuncao": "DESPORTO COMUNITÁRIO",
+    "valor_liquidado_mi": 1.7116
   },
   {
     "codigo_ibge": "3204609",
@@ -358530,10 +358530,34 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "12",
+    "codigo_subfuncao": "12364",
+    "funcao": "EDUCAÇÃO",
+    "subfuncao": "ENSINO SUPERIOR",
+    "valor_liquidado_mi": 0.3436
+  },
+  {
+    "codigo_ibge": "3204609",
+    "ente": "Santa Teresa",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "12",
     "codigo_subfuncao": "12367",
     "funcao": "EDUCAÇÃO",
     "subfuncao": "EDUCAÇÃO ESPECIAL",
     "valor_liquidado_mi": 1.4284
+  },
+  {
+    "codigo_ibge": "3204609",
+    "ente": "Santa Teresa",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "12",
+    "codigo_subfuncao": "12362",
+    "funcao": "EDUCAÇÃO",
+    "subfuncao": "ENSINO MÉDIO",
+    "valor_liquidado_mi": 2.4577
   },
   {
     "codigo_ibge": "3204609",
@@ -358558,30 +358582,6 @@
     "funcao": "EDUCAÇÃO",
     "subfuncao": "ENSINO FUNDAMENTAL",
     "valor_liquidado_mi": 22.0632
-  },
-  {
-    "codigo_ibge": "3204609",
-    "ente": "Santa Teresa",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "12",
-    "codigo_subfuncao": "12362",
-    "funcao": "EDUCAÇÃO",
-    "subfuncao": "ENSINO MÉDIO",
-    "valor_liquidado_mi": 2.4577
-  },
-  {
-    "codigo_ibge": "3204609",
-    "ente": "Santa Teresa",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "12",
-    "codigo_subfuncao": "12364",
-    "funcao": "EDUCAÇÃO",
-    "subfuncao": "ENSINO SUPERIOR",
-    "valor_liquidado_mi": 0.3436
   },
   {
     "codigo_ibge": "3204609",
@@ -364422,10 +364422,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "28",
-    "codigo_subfuncao": "28845",
+    "codigo_subfuncao": "28846",
     "funcao": "ENCARGOS ESPECIAIS",
-    "subfuncao": "OUTRAS TRANSFERÊNCIAS",
-    "valor_liquidado_mi": 0.0245
+    "subfuncao": "OUTROS ENCARGOS ESPECIAIS",
+    "valor_liquidado_mi": 0.7343
   },
   {
     "codigo_ibge": "3204658",
@@ -364434,10 +364434,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "28",
-    "codigo_subfuncao": "28846",
+    "codigo_subfuncao": "28845",
     "funcao": "ENCARGOS ESPECIAIS",
-    "subfuncao": "OUTROS ENCARGOS ESPECIAIS",
-    "valor_liquidado_mi": 0.7343
+    "subfuncao": "OUTRAS TRANSFERÊNCIAS",
+    "valor_liquidado_mi": 0.0245
   },
   {
     "codigo_ibge": "3204658",
@@ -364470,10 +364470,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "08",
-    "codigo_subfuncao": "08243",
+    "codigo_subfuncao": "08241",
     "funcao": "ASSISTÊNCIA SOCIAL",
-    "subfuncao": "ASSISTÊNCIA À CRIANÇA E AO ADOLESCENTE",
-    "valor_liquidado_mi": 0.2629
+    "subfuncao": "ASSISTÊNCIA À PESSOA IDOSA",
+    "valor_liquidado_mi": 0.0263
   },
   {
     "codigo_ibge": "3204658",
@@ -364482,10 +364482,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "08",
-    "codigo_subfuncao": "08241",
+    "codigo_subfuncao": "08245",
     "funcao": "ASSISTÊNCIA SOCIAL",
-    "subfuncao": "ASSISTÊNCIA À PESSOA IDOSA",
-    "valor_liquidado_mi": 0.0263
+    "subfuncao": "SERVIÇOS SOCIOASSISTENCIAIS",
+    "valor_liquidado_mi": 0.2858
   },
   {
     "codigo_ibge": "3204658",
@@ -364506,10 +364506,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "08",
-    "codigo_subfuncao": "08482",
+    "codigo_subfuncao": "08243",
     "funcao": "ASSISTÊNCIA SOCIAL",
-    "subfuncao": "HABITAÇÃO URBANA",
-    "valor_liquidado_mi": 0.9421
+    "subfuncao": "ASSISTÊNCIA À CRIANÇA E AO ADOLESCENTE",
+    "valor_liquidado_mi": 0.2629
   },
   {
     "codigo_ibge": "3204658",
@@ -364518,10 +364518,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "08",
-    "codigo_subfuncao": "08245",
+    "codigo_subfuncao": "08482",
     "funcao": "ASSISTÊNCIA SOCIAL",
-    "subfuncao": "SERVIÇOS SOCIOASSISTENCIAIS",
-    "valor_liquidado_mi": 0.2858
+    "subfuncao": "HABITAÇÃO URBANA",
+    "valor_liquidado_mi": 0.9421
   },
   {
     "codigo_ibge": "3204658",
@@ -364590,46 +364590,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "04",
-    "codigo_subfuncao": "04129",
+    "codigo_subfuncao": "04126",
     "funcao": "ADMINISTRAÇÃO",
-    "subfuncao": "ADMINISTRAÇÃO DE RECEITAS",
-    "valor_liquidado_mi": 0.0031
-  },
-  {
-    "codigo_ibge": "3204658",
-    "ente": "São Domingos do Norte",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "04",
-    "codigo_subfuncao": "04122",
-    "funcao": "ADMINISTRAÇÃO",
-    "subfuncao": "ADMINISTRAÇÃO GERAL",
-    "valor_liquidado_mi": 8.4579
-  },
-  {
-    "codigo_ibge": "3204658",
-    "ente": "São Domingos do Norte",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "04",
-    "codigo_subfuncao": "04124",
-    "funcao": "ADMINISTRAÇÃO",
-    "subfuncao": "CONTROLE INTERNO",
-    "valor_liquidado_mi": 0.2069
-  },
-  {
-    "codigo_ibge": "3204658",
-    "ente": "São Domingos do Norte",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "04",
-    "codigo_subfuncao": "04128",
-    "funcao": "ADMINISTRAÇÃO",
-    "subfuncao": "FORMAÇÃO DE RECURSOS HUMANOS",
-    "valor_liquidado_mi": 0.0301
+    "subfuncao": "TECNOLOGIA DA INFORMAÇÃO",
+    "valor_liquidado_mi": 0.0679
   },
   {
     "codigo_ibge": "3204658",
@@ -364650,10 +364614,22 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "04",
-    "codigo_subfuncao": "04126",
+    "codigo_subfuncao": "04124",
     "funcao": "ADMINISTRAÇÃO",
-    "subfuncao": "TECNOLOGIA DA INFORMAÇÃO",
-    "valor_liquidado_mi": 0.0679
+    "subfuncao": "CONTROLE INTERNO",
+    "valor_liquidado_mi": 0.2069
+  },
+  {
+    "codigo_ibge": "3204658",
+    "ente": "São Domingos do Norte",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "04",
+    "codigo_subfuncao": "04122",
+    "funcao": "ADMINISTRAÇÃO",
+    "subfuncao": "ADMINISTRAÇÃO GERAL",
+    "valor_liquidado_mi": 8.4579
   },
   {
     "codigo_ibge": "3204658",
@@ -364666,6 +364642,30 @@
     "funcao": "ADMINISTRAÇÃO",
     "subfuncao": "TRANSPORTE RODOVIÁRIO",
     "valor_liquidado_mi": 0.065
+  },
+  {
+    "codigo_ibge": "3204658",
+    "ente": "São Domingos do Norte",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "04",
+    "codigo_subfuncao": "04128",
+    "funcao": "ADMINISTRAÇÃO",
+    "subfuncao": "FORMAÇÃO DE RECURSOS HUMANOS",
+    "valor_liquidado_mi": 0.0301
+  },
+  {
+    "codigo_ibge": "3204658",
+    "ente": "São Domingos do Norte",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "04",
+    "codigo_subfuncao": "04129",
+    "funcao": "ADMINISTRAÇÃO",
+    "subfuncao": "ADMINISTRAÇÃO DE RECEITAS",
+    "valor_liquidado_mi": 0.0031
   },
   {
     "codigo_ibge": "3204658",
@@ -364698,42 +364698,6 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "10",
-    "codigo_subfuncao": "10244",
-    "funcao": "SAÚDE",
-    "subfuncao": "ASSISTÊNCIA COMUNITÁRIA",
-    "valor_liquidado_mi": 0.0315
-  },
-  {
-    "codigo_ibge": "3204658",
-    "ente": "São Domingos do Norte",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "10",
-    "codigo_subfuncao": "10302",
-    "funcao": "SAÚDE",
-    "subfuncao": "ASSISTÊNCIA HOSPITALAR E AMBULATORIAL",
-    "valor_liquidado_mi": 1.1115
-  },
-  {
-    "codigo_ibge": "3204658",
-    "ente": "São Domingos do Norte",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "10",
-    "codigo_subfuncao": "10301",
-    "funcao": "SAÚDE",
-    "subfuncao": "ATENÇÃO BÁSICA",
-    "valor_liquidado_mi": 11.7488
-  },
-  {
-    "codigo_ibge": "3204658",
-    "ente": "São Domingos do Norte",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "10",
     "codigo_subfuncao": "10272",
     "funcao": "SAÚDE",
     "subfuncao": "PREVIDÊNCIA DO REGIME ESTATUTÁRIO",
@@ -364746,10 +364710,22 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "10",
-    "codigo_subfuncao": "10303",
+    "codigo_subfuncao": "10244",
     "funcao": "SAÚDE",
-    "subfuncao": "SUPORTE PROFILÁTICO E TERAPÊUTICO",
-    "valor_liquidado_mi": 0.6331
+    "subfuncao": "ASSISTÊNCIA COMUNITÁRIA",
+    "valor_liquidado_mi": 0.0315
+  },
+  {
+    "codigo_ibge": "3204658",
+    "ente": "São Domingos do Norte",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "10",
+    "codigo_subfuncao": "10304",
+    "funcao": "SAÚDE",
+    "subfuncao": "VIGILÂNCIA SANITÁRIA",
+    "valor_liquidado_mi": 0.0934
   },
   {
     "codigo_ibge": "3204658",
@@ -364770,10 +364746,34 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "10",
-    "codigo_subfuncao": "10304",
+    "codigo_subfuncao": "10301",
     "funcao": "SAÚDE",
-    "subfuncao": "VIGILÂNCIA SANITÁRIA",
-    "valor_liquidado_mi": 0.0934
+    "subfuncao": "ATENÇÃO BÁSICA",
+    "valor_liquidado_mi": 11.7488
+  },
+  {
+    "codigo_ibge": "3204658",
+    "ente": "São Domingos do Norte",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "10",
+    "codigo_subfuncao": "10302",
+    "funcao": "SAÚDE",
+    "subfuncao": "ASSISTÊNCIA HOSPITALAR E AMBULATORIAL",
+    "valor_liquidado_mi": 1.1115
+  },
+  {
+    "codigo_ibge": "3204658",
+    "ente": "São Domingos do Norte",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "10",
+    "codigo_subfuncao": "10303",
+    "funcao": "SAÚDE",
+    "subfuncao": "SUPORTE PROFILÁTICO E TERAPÊUTICO",
+    "valor_liquidado_mi": 0.6331
   },
   {
     "codigo_ibge": "3204658",
@@ -364794,10 +364794,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "18",
-    "codigo_subfuncao": "18542",
+    "codigo_subfuncao": "18541",
     "funcao": "GESTÃO AMBIENTAL",
-    "subfuncao": "CONTROLE AMBIENTAL",
-    "valor_liquidado_mi": 0.1887
+    "subfuncao": "PRESERVAÇÃO E CONSERVAÇÃO AMBIENTAL",
+    "valor_liquidado_mi": 0.0088
   },
   {
     "codigo_ibge": "3204658",
@@ -364806,10 +364806,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "18",
-    "codigo_subfuncao": "18541",
+    "codigo_subfuncao": "18542",
     "funcao": "GESTÃO AMBIENTAL",
-    "subfuncao": "PRESERVAÇÃO E CONSERVAÇÃO AMBIENTAL",
-    "valor_liquidado_mi": 0.0088
+    "subfuncao": "CONTROLE AMBIENTAL",
+    "valor_liquidado_mi": 0.1887
   },
   {
     "codigo_ibge": "3204658",
@@ -364865,47 +364865,23 @@
     "tipo": "Município",
     "ano": 2026,
     "nivel": "funcao_completa",
-    "codigo_funcao": "03",
-    "codigo_subfuncao": "",
-    "funcao": "ESSENCIAL À JUSTIÇA",
-    "subfuncao": "",
-    "valor_liquidado_mi": 0.0216
-  },
-  {
-    "codigo_ibge": "3204658",
-    "ente": "São Domingos do Norte",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "03",
-    "codigo_subfuncao": "03122",
-    "funcao": "ESSENCIAL À JUSTIÇA",
-    "subfuncao": "ADMINISTRAÇÃO GERAL",
-    "valor_liquidado_mi": 0.0193
-  },
-  {
-    "codigo_ibge": "3204658",
-    "ente": "São Domingos do Norte",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "03",
-    "codigo_subfuncao": "03091",
-    "funcao": "ESSENCIAL À JUSTIÇA",
-    "subfuncao": "DEFESA DA ORDEM JURÍDICA",
-    "valor_liquidado_mi": 0.0023
-  },
-  {
-    "codigo_ibge": "3204658",
-    "ente": "São Domingos do Norte",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "funcao_completa",
     "codigo_funcao": "15",
     "codigo_subfuncao": "",
     "funcao": "URBANISMO",
     "subfuncao": "",
     "valor_liquidado_mi": 8.6626
+  },
+  {
+    "codigo_ibge": "3204658",
+    "ente": "São Domingos do Norte",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "15",
+    "codigo_subfuncao": "15452",
+    "funcao": "URBANISMO",
+    "subfuncao": "SERVIÇOS URBANOS",
+    "valor_liquidado_mi": 1.3699
   },
   {
     "codigo_ibge": "3204658",
@@ -364924,12 +364900,36 @@
     "ente": "São Domingos do Norte",
     "tipo": "Município",
     "ano": 2026,
+    "nivel": "funcao_completa",
+    "codigo_funcao": "03",
+    "codigo_subfuncao": "",
+    "funcao": "ESSENCIAL À JUSTIÇA",
+    "subfuncao": "",
+    "valor_liquidado_mi": 0.0216
+  },
+  {
+    "codigo_ibge": "3204658",
+    "ente": "São Domingos do Norte",
+    "tipo": "Município",
+    "ano": 2026,
     "nivel": "subfuncao",
-    "codigo_funcao": "15",
-    "codigo_subfuncao": "15452",
-    "funcao": "URBANISMO",
-    "subfuncao": "SERVIÇOS URBANOS",
-    "valor_liquidado_mi": 1.3699
+    "codigo_funcao": "03",
+    "codigo_subfuncao": "03091",
+    "funcao": "ESSENCIAL À JUSTIÇA",
+    "subfuncao": "DEFESA DA ORDEM JURÍDICA",
+    "valor_liquidado_mi": 0.0023
+  },
+  {
+    "codigo_ibge": "3204658",
+    "ente": "São Domingos do Norte",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "03",
+    "codigo_subfuncao": "03122",
+    "funcao": "ESSENCIAL À JUSTIÇA",
+    "subfuncao": "ADMINISTRAÇÃO GERAL",
+    "valor_liquidado_mi": 0.0193
   },
   {
     "codigo_ibge": "3204658",
@@ -365046,6 +365046,18 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "12",
+    "codigo_subfuncao": "12364",
+    "funcao": "EDUCAÇÃO",
+    "subfuncao": "ENSINO SUPERIOR",
+    "valor_liquidado_mi": 0.298
+  },
+  {
+    "codigo_ibge": "3204658",
+    "ente": "São Domingos do Norte",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "12",
     "codigo_subfuncao": "12306",
     "funcao": "EDUCAÇÃO",
     "subfuncao": "ALIMENTAÇÃO E NUTRIÇÃO",
@@ -365074,18 +365086,6 @@
     "funcao": "EDUCAÇÃO",
     "subfuncao": "ENSINO FUNDAMENTAL",
     "valor_liquidado_mi": 16.1718
-  },
-  {
-    "codigo_ibge": "3204658",
-    "ente": "São Domingos do Norte",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "12",
-    "codigo_subfuncao": "12364",
-    "funcao": "EDUCAÇÃO",
-    "subfuncao": "ENSINO SUPERIOR",
-    "valor_liquidado_mi": 0.298
   },
   {
     "codigo_ibge": "3204708",
@@ -371238,10 +371238,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "09",
-    "codigo_subfuncao": "09122",
+    "codigo_subfuncao": "09272",
     "funcao": "PREVIDÊNCIA SOCIAL",
-    "subfuncao": "ADMINISTRAÇÃO GERAL",
-    "valor_liquidado_mi": 0.3255
+    "subfuncao": "PREVIDÊNCIA DO REGIME ESTATUTÁRIO",
+    "valor_liquidado_mi": 21.0636
   },
   {
     "codigo_ibge": "3204708",
@@ -371250,10 +371250,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "09",
-    "codigo_subfuncao": "09272",
+    "codigo_subfuncao": "09122",
     "funcao": "PREVIDÊNCIA SOCIAL",
-    "subfuncao": "PREVIDÊNCIA DO REGIME ESTATUTÁRIO",
-    "valor_liquidado_mi": 21.0636
+    "subfuncao": "ADMINISTRAÇÃO GERAL",
+    "valor_liquidado_mi": 0.3255
   },
   {
     "codigo_ibge": "3204708",
@@ -371298,10 +371298,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "08",
-    "codigo_subfuncao": "08243",
+    "codigo_subfuncao": "08241",
     "funcao": "ASSISTÊNCIA SOCIAL",
-    "subfuncao": "ASSISTÊNCIA À CRIANÇA E AO ADOLESCENTE",
-    "valor_liquidado_mi": 1.09
+    "subfuncao": "ASSISTÊNCIA À PESSOA IDOSA",
+    "valor_liquidado_mi": 0.1392
   },
   {
     "codigo_ibge": "3204708",
@@ -371322,10 +371322,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "08",
-    "codigo_subfuncao": "08241",
+    "codigo_subfuncao": "08244",
     "funcao": "ASSISTÊNCIA SOCIAL",
-    "subfuncao": "ASSISTÊNCIA À PESSOA IDOSA",
-    "valor_liquidado_mi": 0.1392
+    "subfuncao": "ASSISTÊNCIA COMUNITÁRIA",
+    "valor_liquidado_mi": 3.9505
   },
   {
     "codigo_ibge": "3204708",
@@ -371334,10 +371334,46 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "08",
-    "codigo_subfuncao": "08244",
+    "codigo_subfuncao": "08243",
     "funcao": "ASSISTÊNCIA SOCIAL",
-    "subfuncao": "ASSISTÊNCIA COMUNITÁRIA",
-    "valor_liquidado_mi": 3.9505
+    "subfuncao": "ASSISTÊNCIA À CRIANÇA E AO ADOLESCENTE",
+    "valor_liquidado_mi": 1.09
+  },
+  {
+    "codigo_ibge": "3204708",
+    "ente": "São Gabriel da Palha",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "funcao_completa",
+    "codigo_funcao": "20",
+    "codigo_subfuncao": "",
+    "funcao": "AGRICULTURA",
+    "subfuncao": "",
+    "valor_liquidado_mi": 3.0537
+  },
+  {
+    "codigo_ibge": "3204708",
+    "ente": "São Gabriel da Palha",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "20",
+    "codigo_subfuncao": "20608",
+    "funcao": "AGRICULTURA",
+    "subfuncao": "PROMOÇÃO DA PRODUÇÃO AGROPECUÁRIA",
+    "valor_liquidado_mi": 0.9719
+  },
+  {
+    "codigo_ibge": "3204708",
+    "ente": "São Gabriel da Palha",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "20",
+    "codigo_subfuncao": "20122",
+    "funcao": "AGRICULTURA",
+    "subfuncao": "ADMINISTRAÇÃO GERAL",
+    "valor_liquidado_mi": 2.0817
   },
   {
     "codigo_ibge": "3204708",
@@ -371369,59 +371405,11 @@
     "tipo": "Município",
     "ano": 2026,
     "nivel": "funcao_completa",
-    "codigo_funcao": "20",
-    "codigo_subfuncao": "",
-    "funcao": "AGRICULTURA",
-    "subfuncao": "",
-    "valor_liquidado_mi": 3.0537
-  },
-  {
-    "codigo_ibge": "3204708",
-    "ente": "São Gabriel da Palha",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "20",
-    "codigo_subfuncao": "20122",
-    "funcao": "AGRICULTURA",
-    "subfuncao": "ADMINISTRAÇÃO GERAL",
-    "valor_liquidado_mi": 2.0817
-  },
-  {
-    "codigo_ibge": "3204708",
-    "ente": "São Gabriel da Palha",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "20",
-    "codigo_subfuncao": "20608",
-    "funcao": "AGRICULTURA",
-    "subfuncao": "PROMOÇÃO DA PRODUÇÃO AGROPECUÁRIA",
-    "valor_liquidado_mi": 0.9719
-  },
-  {
-    "codigo_ibge": "3204708",
-    "ente": "São Gabriel da Palha",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "funcao_completa",
     "codigo_funcao": "04",
     "codigo_subfuncao": "",
     "funcao": "ADMINISTRAÇÃO",
     "subfuncao": "",
     "valor_liquidado_mi": 17.332
-  },
-  {
-    "codigo_ibge": "3204708",
-    "ente": "São Gabriel da Palha",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "04",
-    "codigo_subfuncao": "04061",
-    "funcao": "ADMINISTRAÇÃO",
-    "subfuncao": "AÇÃO JUDICIÁRIA",
-    "valor_liquidado_mi": 1.8831
   },
   {
     "codigo_ibge": "3204708",
@@ -371442,58 +371430,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "04",
-    "codigo_subfuncao": "04122",
+    "codigo_subfuncao": "04092",
     "funcao": "ADMINISTRAÇÃO",
-    "subfuncao": "ADMINISTRAÇÃO GERAL",
-    "valor_liquidado_mi": 11.0782
-  },
-  {
-    "codigo_ibge": "3204708",
-    "ente": "São Gabriel da Palha",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "04",
-    "codigo_subfuncao": "04131",
-    "funcao": "ADMINISTRAÇÃO",
-    "subfuncao": "COMUNICAÇÃO SOCIAL",
-    "valor_liquidado_mi": 0.3024
-  },
-  {
-    "codigo_ibge": "3204708",
-    "ente": "São Gabriel da Palha",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "04",
-    "codigo_subfuncao": "04124",
-    "funcao": "ADMINISTRAÇÃO",
-    "subfuncao": "CONTROLE INTERNO",
-    "valor_liquidado_mi": 0.5408
-  },
-  {
-    "codigo_ibge": "3204708",
-    "ente": "São Gabriel da Palha",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "04",
-    "codigo_subfuncao": "04128",
-    "funcao": "ADMINISTRAÇÃO",
-    "subfuncao": "FORMAÇÃO DE RECURSOS HUMANOS",
-    "valor_liquidado_mi": 0.003
-  },
-  {
-    "codigo_ibge": "3204708",
-    "ente": "São Gabriel da Palha",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "04",
-    "codigo_subfuncao": "04183",
-    "funcao": "ADMINISTRAÇÃO",
-    "subfuncao": "INFORMAÇÃO E INTELIGÊNCIA",
-    "valor_liquidado_mi": 0.1292
+    "subfuncao": "REPRESENTAÇÃO JUDICIAL E EXTRAJUDICIAL",
+    "valor_liquidado_mi": 0.9761
   },
   {
     "codigo_ibge": "3204708",
@@ -371514,10 +371454,70 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "04",
-    "codigo_subfuncao": "04092",
+    "codigo_subfuncao": "04061",
     "funcao": "ADMINISTRAÇÃO",
-    "subfuncao": "REPRESENTAÇÃO JUDICIAL E EXTRAJUDICIAL",
-    "valor_liquidado_mi": 0.9761
+    "subfuncao": "AÇÃO JUDICIÁRIA",
+    "valor_liquidado_mi": 1.8831
+  },
+  {
+    "codigo_ibge": "3204708",
+    "ente": "São Gabriel da Palha",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "04",
+    "codigo_subfuncao": "04124",
+    "funcao": "ADMINISTRAÇÃO",
+    "subfuncao": "CONTROLE INTERNO",
+    "valor_liquidado_mi": 0.5408
+  },
+  {
+    "codigo_ibge": "3204708",
+    "ente": "São Gabriel da Palha",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "04",
+    "codigo_subfuncao": "04131",
+    "funcao": "ADMINISTRAÇÃO",
+    "subfuncao": "COMUNICAÇÃO SOCIAL",
+    "valor_liquidado_mi": 0.3024
+  },
+  {
+    "codigo_ibge": "3204708",
+    "ente": "São Gabriel da Palha",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "04",
+    "codigo_subfuncao": "04122",
+    "funcao": "ADMINISTRAÇÃO",
+    "subfuncao": "ADMINISTRAÇÃO GERAL",
+    "valor_liquidado_mi": 11.0782
+  },
+  {
+    "codigo_ibge": "3204708",
+    "ente": "São Gabriel da Palha",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "04",
+    "codigo_subfuncao": "04183",
+    "funcao": "ADMINISTRAÇÃO",
+    "subfuncao": "INFORMAÇÃO E INTELIGÊNCIA",
+    "valor_liquidado_mi": 0.1292
+  },
+  {
+    "codigo_ibge": "3204708",
+    "ente": "São Gabriel da Palha",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "04",
+    "codigo_subfuncao": "04128",
+    "funcao": "ADMINISTRAÇÃO",
+    "subfuncao": "FORMAÇÃO DE RECURSOS HUMANOS",
+    "valor_liquidado_mi": 0.003
   },
   {
     "codigo_ibge": "3204708",
@@ -371538,34 +371538,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "10",
-    "codigo_subfuncao": "10302",
+    "codigo_subfuncao": "10304",
     "funcao": "SAÚDE",
-    "subfuncao": "ASSISTÊNCIA HOSPITALAR E AMBULATORIAL",
-    "valor_liquidado_mi": 17.9835
-  },
-  {
-    "codigo_ibge": "3204708",
-    "ente": "São Gabriel da Palha",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "10",
-    "codigo_subfuncao": "10301",
-    "funcao": "SAÚDE",
-    "subfuncao": "ATENÇÃO BÁSICA",
-    "valor_liquidado_mi": 18.3037
-  },
-  {
-    "codigo_ibge": "3204708",
-    "ente": "São Gabriel da Palha",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "10",
-    "codigo_subfuncao": "10303",
-    "funcao": "SAÚDE",
-    "subfuncao": "SUPORTE PROFILÁTICO E TERAPÊUTICO",
-    "valor_liquidado_mi": 2.149
+    "subfuncao": "VIGILÂNCIA SANITÁRIA",
+    "valor_liquidado_mi": 0.0106
   },
   {
     "codigo_ibge": "3204708",
@@ -371586,10 +371562,34 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "10",
-    "codigo_subfuncao": "10304",
+    "codigo_subfuncao": "10301",
     "funcao": "SAÚDE",
-    "subfuncao": "VIGILÂNCIA SANITÁRIA",
-    "valor_liquidado_mi": 0.0106
+    "subfuncao": "ATENÇÃO BÁSICA",
+    "valor_liquidado_mi": 18.3037
+  },
+  {
+    "codigo_ibge": "3204708",
+    "ente": "São Gabriel da Palha",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "10",
+    "codigo_subfuncao": "10302",
+    "funcao": "SAÚDE",
+    "subfuncao": "ASSISTÊNCIA HOSPITALAR E AMBULATORIAL",
+    "valor_liquidado_mi": 17.9835
+  },
+  {
+    "codigo_ibge": "3204708",
+    "ente": "São Gabriel da Palha",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "10",
+    "codigo_subfuncao": "10303",
+    "funcao": "SAÚDE",
+    "subfuncao": "SUPORTE PROFILÁTICO E TERAPÊUTICO",
+    "valor_liquidado_mi": 2.149
   },
   {
     "codigo_ibge": "3204708",
@@ -371657,6 +371657,42 @@
     "tipo": "Município",
     "ano": 2026,
     "nivel": "funcao_completa",
+    "codigo_funcao": "13",
+    "codigo_subfuncao": "",
+    "funcao": "CULTURA",
+    "subfuncao": "",
+    "valor_liquidado_mi": 5.3634
+  },
+  {
+    "codigo_ibge": "3204708",
+    "ente": "São Gabriel da Palha",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "13",
+    "codigo_subfuncao": "13122",
+    "funcao": "CULTURA",
+    "subfuncao": "ADMINISTRAÇÃO GERAL",
+    "valor_liquidado_mi": 0.5867
+  },
+  {
+    "codigo_ibge": "3204708",
+    "ente": "São Gabriel da Palha",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "13",
+    "codigo_subfuncao": "13392",
+    "funcao": "CULTURA",
+    "subfuncao": "DIFUSÃO CULTURAL",
+    "valor_liquidado_mi": 4.7767
+  },
+  {
+    "codigo_ibge": "3204708",
+    "ente": "São Gabriel da Palha",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "funcao_completa",
     "codigo_funcao": "06",
     "codigo_subfuncao": "",
     "funcao": "SEGURANÇA PÚBLICA",
@@ -371717,42 +371753,6 @@
     "tipo": "Município",
     "ano": 2026,
     "nivel": "funcao_completa",
-    "codigo_funcao": "13",
-    "codigo_subfuncao": "",
-    "funcao": "CULTURA",
-    "subfuncao": "",
-    "valor_liquidado_mi": 5.3634
-  },
-  {
-    "codigo_ibge": "3204708",
-    "ente": "São Gabriel da Palha",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "13",
-    "codigo_subfuncao": "13122",
-    "funcao": "CULTURA",
-    "subfuncao": "ADMINISTRAÇÃO GERAL",
-    "valor_liquidado_mi": 0.5867
-  },
-  {
-    "codigo_ibge": "3204708",
-    "ente": "São Gabriel da Palha",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "13",
-    "codigo_subfuncao": "13392",
-    "funcao": "CULTURA",
-    "subfuncao": "DIFUSÃO CULTURAL",
-    "valor_liquidado_mi": 4.7767
-  },
-  {
-    "codigo_ibge": "3204708",
-    "ente": "São Gabriel da Palha",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "funcao_completa",
     "codigo_funcao": "15",
     "codigo_subfuncao": "",
     "funcao": "URBANISMO",
@@ -371778,10 +371778,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "15",
-    "codigo_subfuncao": "15451",
+    "codigo_subfuncao": "15452",
     "funcao": "URBANISMO",
-    "subfuncao": "INFRA-ESTRUTURA URBANA",
-    "valor_liquidado_mi": 10.4619
+    "subfuncao": "SERVIÇOS URBANOS",
+    "valor_liquidado_mi": 0.0649
   },
   {
     "codigo_ibge": "3204708",
@@ -371790,10 +371790,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "15",
-    "codigo_subfuncao": "15452",
+    "codigo_subfuncao": "15451",
     "funcao": "URBANISMO",
-    "subfuncao": "SERVIÇOS URBANOS",
-    "valor_liquidado_mi": 0.0649
+    "subfuncao": "INFRA-ESTRUTURA URBANA",
+    "valor_liquidado_mi": 10.4619
   },
   {
     "codigo_ibge": "3204708",
@@ -371849,11 +371849,11 @@
     "tipo": "Município",
     "ano": 2026,
     "nivel": "funcao_completa",
-    "codigo_funcao": "22",
+    "codigo_funcao": "23",
     "codigo_subfuncao": "",
-    "funcao": "INDÚSTRIA",
+    "funcao": "COMÉRCIO E SERVIÇOS",
     "subfuncao": "",
-    "valor_liquidado_mi": 0.0009
+    "valor_liquidado_mi": 0.5544
   },
   {
     "codigo_ibge": "3204708",
@@ -371861,23 +371861,11 @@
     "tipo": "Município",
     "ano": 2026,
     "nivel": "subfuncao",
-    "codigo_funcao": "22",
-    "codigo_subfuncao": "22661",
-    "funcao": "INDÚSTRIA",
-    "subfuncao": "PROMOÇÃO INDUSTRIAL",
-    "valor_liquidado_mi": 0.0009
-  },
-  {
-    "codigo_ibge": "3204708",
-    "ente": "São Gabriel da Palha",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "funcao_completa",
     "codigo_funcao": "23",
-    "codigo_subfuncao": "",
+    "codigo_subfuncao": "23691",
     "funcao": "COMÉRCIO E SERVIÇOS",
-    "subfuncao": "",
-    "valor_liquidado_mi": 0.5544
+    "subfuncao": "PROMOÇÃO COMERCIAL",
+    "valor_liquidado_mi": 0.456
   },
   {
     "codigo_ibge": "3204708",
@@ -371896,12 +371884,24 @@
     "ente": "São Gabriel da Palha",
     "tipo": "Município",
     "ano": 2026,
+    "nivel": "funcao_completa",
+    "codigo_funcao": "22",
+    "codigo_subfuncao": "",
+    "funcao": "INDÚSTRIA",
+    "subfuncao": "",
+    "valor_liquidado_mi": 0.0009
+  },
+  {
+    "codigo_ibge": "3204708",
+    "ente": "São Gabriel da Palha",
+    "tipo": "Município",
+    "ano": 2026,
     "nivel": "subfuncao",
-    "codigo_funcao": "23",
-    "codigo_subfuncao": "23691",
-    "funcao": "COMÉRCIO E SERVIÇOS",
-    "subfuncao": "PROMOÇÃO COMERCIAL",
-    "valor_liquidado_mi": 0.456
+    "codigo_funcao": "22",
+    "codigo_subfuncao": "22661",
+    "funcao": "INDÚSTRIA",
+    "subfuncao": "PROMOÇÃO INDUSTRIAL",
+    "valor_liquidado_mi": 0.0009
   },
   {
     "codigo_ibge": "3204708",
@@ -371958,6 +371958,18 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "12",
+    "codigo_subfuncao": "12364",
+    "funcao": "EDUCAÇÃO",
+    "subfuncao": "ENSINO SUPERIOR",
+    "valor_liquidado_mi": 0.0364
+  },
+  {
+    "codigo_ibge": "3204708",
+    "ente": "São Gabriel da Palha",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "12",
     "codigo_subfuncao": "12365",
     "funcao": "EDUCAÇÃO",
     "subfuncao": "EDUCAÇÃO INFANTIL",
@@ -371974,18 +371986,6 @@
     "funcao": "EDUCAÇÃO",
     "subfuncao": "ENSINO FUNDAMENTAL",
     "valor_liquidado_mi": 29.8475
-  },
-  {
-    "codigo_ibge": "3204708",
-    "ente": "São Gabriel da Palha",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "12",
-    "codigo_subfuncao": "12364",
-    "funcao": "EDUCAÇÃO",
-    "subfuncao": "ENSINO SUPERIOR",
-    "valor_liquidado_mi": 0.0364
   },
   {
     "codigo_ibge": "3204807",
@@ -376002,10 +376002,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "28",
-    "codigo_subfuncao": "28845",
+    "codigo_subfuncao": "28843",
     "funcao": "ENCARGOS ESPECIAIS",
-    "subfuncao": "OUTRAS TRANSFERÊNCIAS",
-    "valor_liquidado_mi": 0.9798
+    "subfuncao": "SERVIÇO DA DÍVIDA INTERNA",
+    "valor_liquidado_mi": 0.0614
   },
   {
     "codigo_ibge": "3204807",
@@ -376014,10 +376014,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "28",
-    "codigo_subfuncao": "28843",
+    "codigo_subfuncao": "28845",
     "funcao": "ENCARGOS ESPECIAIS",
-    "subfuncao": "SERVIÇO DA DÍVIDA INTERNA",
-    "valor_liquidado_mi": 0.0614
+    "subfuncao": "OUTRAS TRANSFERÊNCIAS",
+    "valor_liquidado_mi": 0.9798
   },
   {
     "codigo_ibge": "3204807",
@@ -376062,10 +376062,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "08",
-    "codigo_subfuncao": "08243",
+    "codigo_subfuncao": "08241",
     "funcao": "ASSISTÊNCIA SOCIAL",
-    "subfuncao": "ASSISTÊNCIA À CRIANÇA E AO ADOLESCENTE",
-    "valor_liquidado_mi": 0.2313
+    "subfuncao": "ASSISTÊNCIA À PESSOA IDOSA",
+    "valor_liquidado_mi": 0.0526
   },
   {
     "codigo_ibge": "3204807",
@@ -376086,10 +376086,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "08",
-    "codigo_subfuncao": "08241",
+    "codigo_subfuncao": "08244",
     "funcao": "ASSISTÊNCIA SOCIAL",
-    "subfuncao": "ASSISTÊNCIA À PESSOA IDOSA",
-    "valor_liquidado_mi": 0.0526
+    "subfuncao": "ASSISTÊNCIA COMUNITÁRIA",
+    "valor_liquidado_mi": 3.4813
   },
   {
     "codigo_ibge": "3204807",
@@ -376098,10 +376098,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "08",
-    "codigo_subfuncao": "08244",
+    "codigo_subfuncao": "08243",
     "funcao": "ASSISTÊNCIA SOCIAL",
-    "subfuncao": "ASSISTÊNCIA COMUNITÁRIA",
-    "valor_liquidado_mi": 3.4813
+    "subfuncao": "ASSISTÊNCIA À CRIANÇA E AO ADOLESCENTE",
+    "valor_liquidado_mi": 0.2313
   },
   {
     "codigo_ibge": "3204807",
@@ -376146,10 +376146,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "04",
-    "codigo_subfuncao": "04129",
+    "codigo_subfuncao": "04124",
     "funcao": "ADMINISTRAÇÃO",
-    "subfuncao": "ADMINISTRAÇÃO DE RECEITAS",
-    "valor_liquidado_mi": 1.3347
+    "subfuncao": "CONTROLE INTERNO",
+    "valor_liquidado_mi": 0.3468
   },
   {
     "codigo_ibge": "3204807",
@@ -376170,10 +376170,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "04",
-    "codigo_subfuncao": "04124",
+    "codigo_subfuncao": "04062",
     "funcao": "ADMINISTRAÇÃO",
-    "subfuncao": "CONTROLE INTERNO",
-    "valor_liquidado_mi": 0.3468
+    "subfuncao": "DEFESA DO INTERESSE PÚBLICO NO PROCESSO  JUDICIÁRIO",
+    "valor_liquidado_mi": 0.7805
   },
   {
     "codigo_ibge": "3204807",
@@ -376182,10 +376182,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "04",
-    "codigo_subfuncao": "04062",
+    "codigo_subfuncao": "04129",
     "funcao": "ADMINISTRAÇÃO",
-    "subfuncao": "DEFESA DO INTERESSE PÚBLICO NO PROCESSO  JUDICIÁRIO",
-    "valor_liquidado_mi": 0.7805
+    "subfuncao": "ADMINISTRAÇÃO DE RECEITAS",
+    "valor_liquidado_mi": 1.3347
   },
   {
     "codigo_ibge": "3204807",
@@ -376206,10 +376206,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "10",
-    "codigo_subfuncao": "10302",
+    "codigo_subfuncao": "10305",
     "funcao": "SAÚDE",
-    "subfuncao": "ASSISTÊNCIA HOSPITALAR E AMBULATORIAL",
-    "valor_liquidado_mi": 9.0678
+    "subfuncao": "VIGILÂNCIA EPIDEMIOLÓGICA",
+    "valor_liquidado_mi": 0.1055
   },
   {
     "codigo_ibge": "3204807",
@@ -376230,10 +376230,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "10",
-    "codigo_subfuncao": "10305",
+    "codigo_subfuncao": "10302",
     "funcao": "SAÚDE",
-    "subfuncao": "VIGILÂNCIA EPIDEMIOLÓGICA",
-    "valor_liquidado_mi": 0.1055
+    "subfuncao": "ASSISTÊNCIA HOSPITALAR E AMBULATORIAL",
+    "valor_liquidado_mi": 9.0678
   },
   {
     "codigo_ibge": "3204807",
@@ -376254,10 +376254,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "18",
-    "codigo_subfuncao": "18542",
+    "codigo_subfuncao": "18541",
     "funcao": "GESTÃO AMBIENTAL",
-    "subfuncao": "CONTROLE AMBIENTAL",
-    "valor_liquidado_mi": 0.0
+    "subfuncao": "PRESERVAÇÃO E CONSERVAÇÃO AMBIENTAL",
+    "valor_liquidado_mi": 0.0935
   },
   {
     "codigo_ibge": "3204807",
@@ -376266,10 +376266,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "18",
-    "codigo_subfuncao": "18541",
+    "codigo_subfuncao": "18542",
     "funcao": "GESTÃO AMBIENTAL",
-    "subfuncao": "PRESERVAÇÃO E CONSERVAÇÃO AMBIENTAL",
-    "valor_liquidado_mi": 0.0935
+    "subfuncao": "CONTROLE AMBIENTAL",
+    "valor_liquidado_mi": 0.0
   },
   {
     "codigo_ibge": "3204807",
@@ -376314,10 +376314,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "15",
-    "codigo_subfuncao": "15451",
+    "codigo_subfuncao": "15452",
     "funcao": "URBANISMO",
-    "subfuncao": "INFRA-ESTRUTURA URBANA",
-    "valor_liquidado_mi": 10.4718
+    "subfuncao": "SERVIÇOS URBANOS",
+    "valor_liquidado_mi": 1.9414
   },
   {
     "codigo_ibge": "3204807",
@@ -376326,10 +376326,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "15",
-    "codigo_subfuncao": "15452",
+    "codigo_subfuncao": "15451",
     "funcao": "URBANISMO",
-    "subfuncao": "SERVIÇOS URBANOS",
-    "valor_liquidado_mi": 1.9414
+    "subfuncao": "INFRA-ESTRUTURA URBANA",
+    "valor_liquidado_mi": 10.4718
   },
   {
     "codigo_ibge": "3204807",
@@ -382230,10 +382230,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "09",
-    "codigo_subfuncao": "09122",
+    "codigo_subfuncao": "09272",
     "funcao": "PREVIDÊNCIA SOCIAL",
-    "subfuncao": "ADMINISTRAÇÃO GERAL",
-    "valor_liquidado_mi": 0.0247
+    "subfuncao": "PREVIDÊNCIA DO REGIME ESTATUTÁRIO",
+    "valor_liquidado_mi": 5.1462
   },
   {
     "codigo_ibge": "3204906",
@@ -382242,10 +382242,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "09",
-    "codigo_subfuncao": "09272",
+    "codigo_subfuncao": "09122",
     "funcao": "PREVIDÊNCIA SOCIAL",
-    "subfuncao": "PREVIDÊNCIA DO REGIME ESTATUTÁRIO",
-    "valor_liquidado_mi": 5.1462
+    "subfuncao": "ADMINISTRAÇÃO GERAL",
+    "valor_liquidado_mi": 0.0247
   },
   {
     "codigo_ibge": "3204906",
@@ -382314,10 +382314,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "08",
-    "codigo_subfuncao": "08243",
+    "codigo_subfuncao": "08244",
     "funcao": "ASSISTÊNCIA SOCIAL",
-    "subfuncao": "ASSISTÊNCIA À CRIANÇA E AO ADOLESCENTE",
-    "valor_liquidado_mi": 0.7868
+    "subfuncao": "ASSISTÊNCIA COMUNITÁRIA",
+    "valor_liquidado_mi": 8.8608
   },
   {
     "codigo_ibge": "3204906",
@@ -382326,10 +382326,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "08",
-    "codigo_subfuncao": "08244",
+    "codigo_subfuncao": "08243",
     "funcao": "ASSISTÊNCIA SOCIAL",
-    "subfuncao": "ASSISTÊNCIA COMUNITÁRIA",
-    "valor_liquidado_mi": 8.8608
+    "subfuncao": "ASSISTÊNCIA À CRIANÇA E AO ADOLESCENTE",
+    "valor_liquidado_mi": 0.7868
   },
   {
     "codigo_ibge": "3204906",
@@ -382410,82 +382410,22 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "04",
+    "codigo_subfuncao": "04126",
+    "funcao": "ADMINISTRAÇÃO",
+    "subfuncao": "TECNOLOGIA DA INFORMAÇÃO",
+    "valor_liquidado_mi": 0.7991
+  },
+  {
+    "codigo_ibge": "3204906",
+    "ente": "São Mateus",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "04",
     "codigo_subfuncao": "04123",
     "funcao": "ADMINISTRAÇÃO",
     "subfuncao": "ADMINISTRAÇÃO FINANCEIRA",
     "valor_liquidado_mi": 6.7335
-  },
-  {
-    "codigo_ibge": "3204906",
-    "ente": "São Mateus",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "04",
-    "codigo_subfuncao": "04122",
-    "funcao": "ADMINISTRAÇÃO",
-    "subfuncao": "ADMINISTRAÇÃO GERAL",
-    "valor_liquidado_mi": 30.8827
-  },
-  {
-    "codigo_ibge": "3204906",
-    "ente": "São Mateus",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "04",
-    "codigo_subfuncao": "04131",
-    "funcao": "ADMINISTRAÇÃO",
-    "subfuncao": "COMUNICAÇÃO SOCIAL",
-    "valor_liquidado_mi": 3.598
-  },
-  {
-    "codigo_ibge": "3204906",
-    "ente": "São Mateus",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "04",
-    "codigo_subfuncao": "04124",
-    "funcao": "ADMINISTRAÇÃO",
-    "subfuncao": "CONTROLE INTERNO",
-    "valor_liquidado_mi": 0.8444
-  },
-  {
-    "codigo_ibge": "3204906",
-    "ente": "São Mateus",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "04",
-    "codigo_subfuncao": "04128",
-    "funcao": "ADMINISTRAÇÃO",
-    "subfuncao": "FORMAÇÃO DE RECURSOS HUMANOS",
-    "valor_liquidado_mi": 0.0015
-  },
-  {
-    "codigo_ibge": "3204906",
-    "ente": "São Mateus",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "04",
-    "codigo_subfuncao": "04125",
-    "funcao": "ADMINISTRAÇÃO",
-    "subfuncao": "NORMATIZAÇÃO E FISCALIZAÇÃO",
-    "valor_liquidado_mi": 0.7662
-  },
-  {
-    "codigo_ibge": "3204906",
-    "ente": "São Mateus",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "04",
-    "codigo_subfuncao": "04127",
-    "funcao": "ADMINISTRAÇÃO",
-    "subfuncao": "ORDENAMENTO TERRITORIAL",
-    "valor_liquidado_mi": 0.4354
   },
   {
     "codigo_ibge": "3204906",
@@ -382506,10 +382446,70 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "04",
-    "codigo_subfuncao": "04126",
+    "codigo_subfuncao": "04124",
     "funcao": "ADMINISTRAÇÃO",
-    "subfuncao": "TECNOLOGIA DA INFORMAÇÃO",
-    "valor_liquidado_mi": 0.7991
+    "subfuncao": "CONTROLE INTERNO",
+    "valor_liquidado_mi": 0.8444
+  },
+  {
+    "codigo_ibge": "3204906",
+    "ente": "São Mateus",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "04",
+    "codigo_subfuncao": "04131",
+    "funcao": "ADMINISTRAÇÃO",
+    "subfuncao": "COMUNICAÇÃO SOCIAL",
+    "valor_liquidado_mi": 3.598
+  },
+  {
+    "codigo_ibge": "3204906",
+    "ente": "São Mateus",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "04",
+    "codigo_subfuncao": "04122",
+    "funcao": "ADMINISTRAÇÃO",
+    "subfuncao": "ADMINISTRAÇÃO GERAL",
+    "valor_liquidado_mi": 30.8827
+  },
+  {
+    "codigo_ibge": "3204906",
+    "ente": "São Mateus",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "04",
+    "codigo_subfuncao": "04125",
+    "funcao": "ADMINISTRAÇÃO",
+    "subfuncao": "NORMATIZAÇÃO E FISCALIZAÇÃO",
+    "valor_liquidado_mi": 0.7662
+  },
+  {
+    "codigo_ibge": "3204906",
+    "ente": "São Mateus",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "04",
+    "codigo_subfuncao": "04128",
+    "funcao": "ADMINISTRAÇÃO",
+    "subfuncao": "FORMAÇÃO DE RECURSOS HUMANOS",
+    "valor_liquidado_mi": 0.0015
+  },
+  {
+    "codigo_ibge": "3204906",
+    "ente": "São Mateus",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "04",
+    "codigo_subfuncao": "04127",
+    "funcao": "ADMINISTRAÇÃO",
+    "subfuncao": "ORDENAMENTO TERRITORIAL",
+    "valor_liquidado_mi": 0.4354
   },
   {
     "codigo_ibge": "3204906",
@@ -382542,34 +382542,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "10",
-    "codigo_subfuncao": "10302",
+    "codigo_subfuncao": "10304",
     "funcao": "SAÚDE",
-    "subfuncao": "ASSISTÊNCIA HOSPITALAR E AMBULATORIAL",
-    "valor_liquidado_mi": 48.7464
-  },
-  {
-    "codigo_ibge": "3204906",
-    "ente": "São Mateus",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "10",
-    "codigo_subfuncao": "10301",
-    "funcao": "SAÚDE",
-    "subfuncao": "ATENÇÃO BÁSICA",
-    "valor_liquidado_mi": 29.1978
-  },
-  {
-    "codigo_ibge": "3204906",
-    "ente": "São Mateus",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "10",
-    "codigo_subfuncao": "10303",
-    "funcao": "SAÚDE",
-    "subfuncao": "SUPORTE PROFILÁTICO E TERAPÊUTICO",
-    "valor_liquidado_mi": 3.3946
+    "subfuncao": "VIGILÂNCIA SANITÁRIA",
+    "valor_liquidado_mi": 1.5274
   },
   {
     "codigo_ibge": "3204906",
@@ -382590,10 +382566,34 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "10",
-    "codigo_subfuncao": "10304",
+    "codigo_subfuncao": "10301",
     "funcao": "SAÚDE",
-    "subfuncao": "VIGILÂNCIA SANITÁRIA",
-    "valor_liquidado_mi": 1.5274
+    "subfuncao": "ATENÇÃO BÁSICA",
+    "valor_liquidado_mi": 29.1978
+  },
+  {
+    "codigo_ibge": "3204906",
+    "ente": "São Mateus",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "10",
+    "codigo_subfuncao": "10302",
+    "funcao": "SAÚDE",
+    "subfuncao": "ASSISTÊNCIA HOSPITALAR E AMBULATORIAL",
+    "valor_liquidado_mi": 48.7464
+  },
+  {
+    "codigo_ibge": "3204906",
+    "ente": "São Mateus",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "10",
+    "codigo_subfuncao": "10303",
+    "funcao": "SAÚDE",
+    "subfuncao": "SUPORTE PROFILÁTICO E TERAPÊUTICO",
+    "valor_liquidado_mi": 3.3946
   },
   {
     "codigo_ibge": "3204906",
@@ -382649,54 +382649,6 @@
     "tipo": "Município",
     "ano": 2026,
     "nivel": "funcao_completa",
-    "codigo_funcao": "06",
-    "codigo_subfuncao": "",
-    "funcao": "SEGURANÇA PÚBLICA",
-    "subfuncao": "",
-    "valor_liquidado_mi": 12.8015
-  },
-  {
-    "codigo_ibge": "3204906",
-    "ente": "São Mateus",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "06",
-    "codigo_subfuncao": "06182",
-    "funcao": "SEGURANÇA PÚBLICA",
-    "subfuncao": "DEFESA CIVIL",
-    "valor_liquidado_mi": 3.3909
-  },
-  {
-    "codigo_ibge": "3204906",
-    "ente": "São Mateus",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "06",
-    "codigo_subfuncao": "06181",
-    "funcao": "SEGURANÇA PÚBLICA",
-    "subfuncao": "POLICIAMENTO",
-    "valor_liquidado_mi": 8.9706
-  },
-  {
-    "codigo_ibge": "3204906",
-    "ente": "São Mateus",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "06",
-    "codigo_subfuncao": "06512",
-    "funcao": "SEGURANÇA PÚBLICA",
-    "subfuncao": "SANEAMENTO BÁSICO URBANO",
-    "valor_liquidado_mi": 0.44
-  },
-  {
-    "codigo_ibge": "3204906",
-    "ente": "São Mateus",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "funcao_completa",
     "codigo_funcao": "13",
     "codigo_subfuncao": "",
     "funcao": "CULTURA",
@@ -382733,11 +382685,11 @@
     "tipo": "Município",
     "ano": 2026,
     "nivel": "funcao_completa",
-    "codigo_funcao": "03",
+    "codigo_funcao": "06",
     "codigo_subfuncao": "",
-    "funcao": "ESSENCIAL À JUSTIÇA",
+    "funcao": "SEGURANÇA PÚBLICA",
     "subfuncao": "",
-    "valor_liquidado_mi": 3.087
+    "valor_liquidado_mi": 12.8015
   },
   {
     "codigo_ibge": "3204906",
@@ -382745,11 +382697,35 @@
     "tipo": "Município",
     "ano": 2026,
     "nivel": "subfuncao",
-    "codigo_funcao": "03",
-    "codigo_subfuncao": "03091",
-    "funcao": "ESSENCIAL À JUSTIÇA",
-    "subfuncao": "DEFESA DA ORDEM JURÍDICA",
-    "valor_liquidado_mi": 3.087
+    "codigo_funcao": "06",
+    "codigo_subfuncao": "06182",
+    "funcao": "SEGURANÇA PÚBLICA",
+    "subfuncao": "DEFESA CIVIL",
+    "valor_liquidado_mi": 3.3909
+  },
+  {
+    "codigo_ibge": "3204906",
+    "ente": "São Mateus",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "06",
+    "codigo_subfuncao": "06512",
+    "funcao": "SEGURANÇA PÚBLICA",
+    "subfuncao": "SANEAMENTO BÁSICO URBANO",
+    "valor_liquidado_mi": 0.44
+  },
+  {
+    "codigo_ibge": "3204906",
+    "ente": "São Mateus",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "06",
+    "codigo_subfuncao": "06181",
+    "funcao": "SEGURANÇA PÚBLICA",
+    "subfuncao": "POLICIAMENTO",
+    "valor_liquidado_mi": 8.9706
   },
   {
     "codigo_ibge": "3204906",
@@ -382770,6 +382746,18 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "15",
+    "codigo_subfuncao": "15452",
+    "funcao": "URBANISMO",
+    "subfuncao": "SERVIÇOS URBANOS",
+    "valor_liquidado_mi": 36.0478
+  },
+  {
+    "codigo_ibge": "3204906",
+    "ente": "São Mateus",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "15",
     "codigo_subfuncao": "15451",
     "funcao": "URBANISMO",
     "subfuncao": "INFRA-ESTRUTURA URBANA",
@@ -382780,12 +382768,24 @@
     "ente": "São Mateus",
     "tipo": "Município",
     "ano": 2026,
+    "nivel": "funcao_completa",
+    "codigo_funcao": "03",
+    "codigo_subfuncao": "",
+    "funcao": "ESSENCIAL À JUSTIÇA",
+    "subfuncao": "",
+    "valor_liquidado_mi": 3.087
+  },
+  {
+    "codigo_ibge": "3204906",
+    "ente": "São Mateus",
+    "tipo": "Município",
+    "ano": 2026,
     "nivel": "subfuncao",
-    "codigo_funcao": "15",
-    "codigo_subfuncao": "15452",
-    "funcao": "URBANISMO",
-    "subfuncao": "SERVIÇOS URBANOS",
-    "valor_liquidado_mi": 36.0478
+    "codigo_funcao": "03",
+    "codigo_subfuncao": "03091",
+    "funcao": "ESSENCIAL À JUSTIÇA",
+    "subfuncao": "DEFESA DA ORDEM JURÍDICA",
+    "valor_liquidado_mi": 3.087
   },
   {
     "codigo_ibge": "3204906",
@@ -382830,10 +382830,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "26",
-    "codigo_subfuncao": "26781",
+    "codigo_subfuncao": "26782",
     "funcao": "TRANSPORTE",
-    "subfuncao": "TRANSPORTE AÉREO",
-    "valor_liquidado_mi": 0.0063
+    "subfuncao": "TRANSPORTE RODOVIÁRIO",
+    "valor_liquidado_mi": 0.8971
   },
   {
     "codigo_ibge": "3204906",
@@ -382842,10 +382842,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "26",
-    "codigo_subfuncao": "26782",
+    "codigo_subfuncao": "26781",
     "funcao": "TRANSPORTE",
-    "subfuncao": "TRANSPORTE RODOVIÁRIO",
-    "valor_liquidado_mi": 0.8971
+    "subfuncao": "TRANSPORTE AÉREO",
+    "valor_liquidado_mi": 0.0063
   },
   {
     "codigo_ibge": "3204906",
@@ -382866,10 +382866,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "23",
-    "codigo_subfuncao": "23122",
+    "codigo_subfuncao": "23695",
     "funcao": "COMÉRCIO E SERVIÇOS",
-    "subfuncao": "ADMINISTRAÇÃO GERAL",
-    "valor_liquidado_mi": 0.328
+    "subfuncao": "TURISMO",
+    "valor_liquidado_mi": 17.4523
   },
   {
     "codigo_ibge": "3204906",
@@ -382878,10 +382878,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "23",
-    "codigo_subfuncao": "23695",
+    "codigo_subfuncao": "23122",
     "funcao": "COMÉRCIO E SERVIÇOS",
-    "subfuncao": "TURISMO",
-    "valor_liquidado_mi": 17.4523
+    "subfuncao": "ADMINISTRAÇÃO GERAL",
+    "valor_liquidado_mi": 0.328
   },
   {
     "codigo_ibge": "3204906",
@@ -382902,10 +382902,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "27",
-    "codigo_subfuncao": "27812",
+    "codigo_subfuncao": "27813",
     "funcao": "DESPORTO E LAZER",
-    "subfuncao": "DESPORTO COMUNITÁRIO",
-    "valor_liquidado_mi": 3.374
+    "subfuncao": "LAZER",
+    "valor_liquidado_mi": 0.2368
   },
   {
     "codigo_ibge": "3204906",
@@ -382914,10 +382914,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "27",
-    "codigo_subfuncao": "27813",
+    "codigo_subfuncao": "27812",
     "funcao": "DESPORTO E LAZER",
-    "subfuncao": "LAZER",
-    "valor_liquidado_mi": 0.2368
+    "subfuncao": "DESPORTO COMUNITÁRIO",
+    "valor_liquidado_mi": 3.374
   },
   {
     "codigo_ibge": "3204906",
@@ -382950,10 +382950,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "12",
-    "codigo_subfuncao": "12306",
+    "codigo_subfuncao": "12367",
     "funcao": "EDUCAÇÃO",
-    "subfuncao": "ALIMENTAÇÃO E NUTRIÇÃO",
-    "valor_liquidado_mi": 16.6871
+    "subfuncao": "EDUCAÇÃO ESPECIAL",
+    "valor_liquidado_mi": 0.04
   },
   {
     "codigo_ibge": "3204906",
@@ -382962,10 +382962,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "12",
-    "codigo_subfuncao": "12367",
+    "codigo_subfuncao": "12306",
     "funcao": "EDUCAÇÃO",
-    "subfuncao": "EDUCAÇÃO ESPECIAL",
-    "valor_liquidado_mi": 0.04
+    "subfuncao": "ALIMENTAÇÃO E NUTRIÇÃO",
+    "valor_liquidado_mi": 16.6871
   },
   {
     "codigo_ibge": "3204906",
@@ -387438,18 +387438,6 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "08",
-    "codigo_subfuncao": "08243",
-    "funcao": "ASSISTÊNCIA SOCIAL",
-    "subfuncao": "ASSISTÊNCIA À CRIANÇA E AO ADOLESCENTE",
-    "valor_liquidado_mi": 0.5275
-  },
-  {
-    "codigo_ibge": "3204955",
-    "ente": "São Roque do Canaã",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "08",
     "codigo_subfuncao": "08242",
     "funcao": "ASSISTÊNCIA SOCIAL",
     "subfuncao": "ASSISTÊNCIA À PESSOA COM DEFICIÊNCIA",
@@ -387466,6 +387454,18 @@
     "funcao": "ASSISTÊNCIA SOCIAL",
     "subfuncao": "ASSISTÊNCIA COMUNITÁRIA",
     "valor_liquidado_mi": 1.3122
+  },
+  {
+    "codigo_ibge": "3204955",
+    "ente": "São Roque do Canaã",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "08",
+    "codigo_subfuncao": "08243",
+    "funcao": "ASSISTÊNCIA SOCIAL",
+    "subfuncao": "ASSISTÊNCIA À CRIANÇA E AO ADOLESCENTE",
+    "valor_liquidado_mi": 0.5275
   },
   {
     "codigo_ibge": "3204955",
@@ -387522,18 +387522,6 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "04",
-    "codigo_subfuncao": "04129",
-    "funcao": "ADMINISTRAÇÃO",
-    "subfuncao": "ADMINISTRAÇÃO DE RECEITAS",
-    "valor_liquidado_mi": 0.3181
-  },
-  {
-    "codigo_ibge": "3204955",
-    "ente": "São Roque do Canaã",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "04",
     "codigo_subfuncao": "04123",
     "funcao": "ADMINISTRAÇÃO",
     "subfuncao": "ADMINISTRAÇÃO FINANCEIRA",
@@ -387550,6 +387538,18 @@
     "funcao": "ADMINISTRAÇÃO",
     "subfuncao": "ADMINISTRAÇÃO GERAL",
     "valor_liquidado_mi": 5.4213
+  },
+  {
+    "codigo_ibge": "3204955",
+    "ente": "São Roque do Canaã",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "04",
+    "codigo_subfuncao": "04129",
+    "funcao": "ADMINISTRAÇÃO",
+    "subfuncao": "ADMINISTRAÇÃO DE RECEITAS",
+    "valor_liquidado_mi": 0.3181
   },
   {
     "codigo_ibge": "3204955",
@@ -387582,34 +387582,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "10",
-    "codigo_subfuncao": "10302",
+    "codigo_subfuncao": "10304",
     "funcao": "SAÚDE",
-    "subfuncao": "ASSISTÊNCIA HOSPITALAR E AMBULATORIAL",
-    "valor_liquidado_mi": 8.445
-  },
-  {
-    "codigo_ibge": "3204955",
-    "ente": "São Roque do Canaã",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "10",
-    "codigo_subfuncao": "10301",
-    "funcao": "SAÚDE",
-    "subfuncao": "ATENÇÃO BÁSICA",
-    "valor_liquidado_mi": 9.2917
-  },
-  {
-    "codigo_ibge": "3204955",
-    "ente": "São Roque do Canaã",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "10",
-    "codigo_subfuncao": "10303",
-    "funcao": "SAÚDE",
-    "subfuncao": "SUPORTE PROFILÁTICO E TERAPÊUTICO",
-    "valor_liquidado_mi": 0.3697
+    "subfuncao": "VIGILÂNCIA SANITÁRIA",
+    "valor_liquidado_mi": 0.2896
   },
   {
     "codigo_ibge": "3204955",
@@ -387630,10 +387606,34 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "10",
-    "codigo_subfuncao": "10304",
+    "codigo_subfuncao": "10301",
     "funcao": "SAÚDE",
-    "subfuncao": "VIGILÂNCIA SANITÁRIA",
-    "valor_liquidado_mi": 0.2896
+    "subfuncao": "ATENÇÃO BÁSICA",
+    "valor_liquidado_mi": 9.2917
+  },
+  {
+    "codigo_ibge": "3204955",
+    "ente": "São Roque do Canaã",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "10",
+    "codigo_subfuncao": "10302",
+    "funcao": "SAÚDE",
+    "subfuncao": "ASSISTÊNCIA HOSPITALAR E AMBULATORIAL",
+    "valor_liquidado_mi": 8.445
+  },
+  {
+    "codigo_ibge": "3204955",
+    "ente": "São Roque do Canaã",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "10",
+    "codigo_subfuncao": "10303",
+    "funcao": "SAÚDE",
+    "subfuncao": "SUPORTE PROFILÁTICO E TERAPÊUTICO",
+    "valor_liquidado_mi": 0.3697
   },
   {
     "codigo_ibge": "3204955",
@@ -387665,30 +387665,6 @@
     "tipo": "Município",
     "ano": 2026,
     "nivel": "funcao_completa",
-    "codigo_funcao": "06",
-    "codigo_subfuncao": "",
-    "funcao": "SEGURANÇA PÚBLICA",
-    "subfuncao": "",
-    "valor_liquidado_mi": 0.0089
-  },
-  {
-    "codigo_ibge": "3204955",
-    "ente": "São Roque do Canaã",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "06",
-    "codigo_subfuncao": "06182",
-    "funcao": "SEGURANÇA PÚBLICA",
-    "subfuncao": "DEFESA CIVIL",
-    "valor_liquidado_mi": 0.0089
-  },
-  {
-    "codigo_ibge": "3204955",
-    "ente": "São Roque do Canaã",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "funcao_completa",
     "codigo_funcao": "13",
     "codigo_subfuncao": "",
     "funcao": "CULTURA",
@@ -387713,6 +387689,30 @@
     "tipo": "Município",
     "ano": 2026,
     "nivel": "funcao_completa",
+    "codigo_funcao": "06",
+    "codigo_subfuncao": "",
+    "funcao": "SEGURANÇA PÚBLICA",
+    "subfuncao": "",
+    "valor_liquidado_mi": 0.0089
+  },
+  {
+    "codigo_ibge": "3204955",
+    "ente": "São Roque do Canaã",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "06",
+    "codigo_subfuncao": "06182",
+    "funcao": "SEGURANÇA PÚBLICA",
+    "subfuncao": "DEFESA CIVIL",
+    "valor_liquidado_mi": 0.0089
+  },
+  {
+    "codigo_ibge": "3204955",
+    "ente": "São Roque do Canaã",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "funcao_completa",
     "codigo_funcao": "15",
     "codigo_subfuncao": "",
     "funcao": "URBANISMO",
@@ -387726,10 +387726,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "15",
-    "codigo_subfuncao": "15451",
+    "codigo_subfuncao": "15452",
     "funcao": "URBANISMO",
-    "subfuncao": "INFRA-ESTRUTURA URBANA",
-    "valor_liquidado_mi": 10.1857
+    "subfuncao": "SERVIÇOS URBANOS",
+    "valor_liquidado_mi": 4.8041
   },
   {
     "codigo_ibge": "3204955",
@@ -387738,10 +387738,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "15",
-    "codigo_subfuncao": "15452",
+    "codigo_subfuncao": "15451",
     "funcao": "URBANISMO",
-    "subfuncao": "SERVIÇOS URBANOS",
-    "valor_liquidado_mi": 4.8041
+    "subfuncao": "INFRA-ESTRUTURA URBANA",
+    "valor_liquidado_mi": 10.1857
   },
   {
     "codigo_ibge": "3204955",
@@ -387846,10 +387846,10 @@
     "ano": 2026,
     "nivel": "subfuncao",
     "codigo_funcao": "12",
-    "codigo_subfuncao": "12306",
+    "codigo_subfuncao": "12364",
     "funcao": "EDUCAÇÃO",
-    "subfuncao": "ALIMENTAÇÃO E NUTRIÇÃO",
-    "valor_liquidado_mi": 0.9871
+    "subfuncao": "ENSINO SUPERIOR",
+    "valor_liquidado_mi": 0.1848
   },
   {
     "codigo_ibge": "3204955",
@@ -387862,6 +387862,30 @@
     "funcao": "EDUCAÇÃO",
     "subfuncao": "EDUCAÇÃO ESPECIAL",
     "valor_liquidado_mi": 0.7351
+  },
+  {
+    "codigo_ibge": "3204955",
+    "ente": "São Roque do Canaã",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "12",
+    "codigo_subfuncao": "12782",
+    "funcao": "EDUCAÇÃO",
+    "subfuncao": "TRANSPORTE RODOVIÁRIO",
+    "valor_liquidado_mi": 1.3667
+  },
+  {
+    "codigo_ibge": "3204955",
+    "ente": "São Roque do Canaã",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "12",
+    "codigo_subfuncao": "12306",
+    "funcao": "EDUCAÇÃO",
+    "subfuncao": "ALIMENTAÇÃO E NUTRIÇÃO",
+    "valor_liquidado_mi": 0.9871
   },
   {
     "codigo_ibge": "3204955",
@@ -387886,30 +387910,6 @@
     "funcao": "EDUCAÇÃO",
     "subfuncao": "ENSINO FUNDAMENTAL",
     "valor_liquidado_mi": 16.717
-  },
-  {
-    "codigo_ibge": "3204955",
-    "ente": "São Roque do Canaã",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "12",
-    "codigo_subfuncao": "12364",
-    "funcao": "EDUCAÇÃO",
-    "subfuncao": "ENSINO SUPERIOR",
-    "valor_liquidado_mi": 0.1848
-  },
-  {
-    "codigo_ibge": "3204955",
-    "ente": "São Roque do Canaã",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "12",
-    "codigo_subfuncao": "12782",
-    "funcao": "EDUCAÇÃO",
-    "subfuncao": "TRANSPORTE RODOVIÁRIO",
-    "valor_liquidado_mi": 1.3667
   },
   {
     "codigo_ibge": "3205002",
