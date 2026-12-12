@@ -181377,7 +181377,7 @@
     "codigo_subfuncao": "",
     "funcao": "Educação",
     "subfuncao": "",
-    "valor_liquidado_mi": 54.0648
+    "valor_liquidado_mi": 59.6689
   },
   {
     "codigo_ibge": "3202454",
@@ -181389,7 +181389,7 @@
     "codigo_subfuncao": "",
     "funcao": "Saúde",
     "subfuncao": "",
-    "valor_liquidado_mi": 33.8426
+    "valor_liquidado_mi": 38.2333
   },
   {
     "codigo_ibge": "3202454",
@@ -181401,19 +181401,7 @@
     "codigo_subfuncao": "",
     "funcao": "Administração",
     "subfuncao": "",
-    "valor_liquidado_mi": 10.7705
-  },
-  {
-    "codigo_ibge": "3202454",
-    "ente": "Ibatiba",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "funcao_destaque",
-    "codigo_funcao": "",
-    "codigo_subfuncao": "",
-    "funcao": "Urbanismo",
-    "subfuncao": "",
-    "valor_liquidado_mi": 4.776
+    "valor_liquidado_mi": 11.6595
   },
   {
     "codigo_ibge": "3202454",
@@ -181425,7 +181413,19 @@
     "codigo_subfuncao": "",
     "funcao": "Assistência Social",
     "subfuncao": "",
-    "valor_liquidado_mi": 4.2589
+    "valor_liquidado_mi": 5.5695
+  },
+  {
+    "codigo_ibge": "3202454",
+    "ente": "Ibatiba",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "funcao_destaque",
+    "codigo_funcao": "",
+    "codigo_subfuncao": "",
+    "funcao": "Urbanismo",
+    "subfuncao": "",
+    "valor_liquidado_mi": 5.3807
   },
   {
     "codigo_ibge": "3202454",
@@ -181437,7 +181437,7 @@
     "codigo_subfuncao": "",
     "funcao": "Outras Despesas",
     "subfuncao": "",
-    "valor_liquidado_mi": 16.9283
+    "valor_liquidado_mi": 18.4074
   },
   {
     "codigo_ibge": "3202454",
@@ -181449,7 +181449,7 @@
     "codigo_subfuncao": "",
     "funcao": "DIREITOS DA CIDADANIA",
     "subfuncao": "",
-    "valor_liquidado_mi": 0.2219
+    "valor_liquidado_mi": 0.2431
   },
   {
     "codigo_ibge": "3202454",
@@ -181461,7 +181461,7 @@
     "codigo_subfuncao": "14243",
     "funcao": "DIREITOS DA CIDADANIA",
     "subfuncao": "ASSISTÊNCIA À CRIANÇA E AO ADOLESCENTE",
-    "valor_liquidado_mi": 0.2219
+    "valor_liquidado_mi": 0.2431
   },
   {
     "codigo_ibge": "3202454",
@@ -181473,7 +181473,7 @@
     "codigo_subfuncao": "",
     "funcao": "ASSISTÊNCIA SOCIAL",
     "subfuncao": "",
-    "valor_liquidado_mi": 4.2589
+    "valor_liquidado_mi": 5.5695
   },
   {
     "codigo_ibge": "3202454",
@@ -181485,7 +181485,7 @@
     "codigo_subfuncao": "08122",
     "funcao": "ASSISTÊNCIA SOCIAL",
     "subfuncao": "ADMINISTRAÇÃO GERAL",
-    "valor_liquidado_mi": 0.7175
+    "valor_liquidado_mi": 1.7712
   },
   {
     "codigo_ibge": "3202454",
@@ -181509,7 +181509,7 @@
     "codigo_subfuncao": "08244",
     "funcao": "ASSISTÊNCIA SOCIAL",
     "subfuncao": "ASSISTÊNCIA COMUNITÁRIA",
-    "valor_liquidado_mi": 2.8607
+    "valor_liquidado_mi": 3.1106
   },
   {
     "codigo_ibge": "3202454",
@@ -181521,7 +181521,7 @@
     "codigo_subfuncao": "08243",
     "funcao": "ASSISTÊNCIA SOCIAL",
     "subfuncao": "ASSISTÊNCIA À CRIANÇA E AO ADOLESCENTE",
-    "valor_liquidado_mi": 0.0309
+    "valor_liquidado_mi": 0.0379
   },
   {
     "codigo_ibge": "3202454",
@@ -181533,7 +181533,7 @@
     "codigo_subfuncao": "",
     "funcao": "AGRICULTURA",
     "subfuncao": "",
-    "valor_liquidado_mi": 2.5018
+    "valor_liquidado_mi": 2.7525
   },
   {
     "codigo_ibge": "3202454",
@@ -181545,7 +181545,7 @@
     "codigo_subfuncao": "20605",
     "funcao": "AGRICULTURA",
     "subfuncao": "ABASTECIMENTO",
-    "valor_liquidado_mi": 0.5061
+    "valor_liquidado_mi": 0.5569
   },
   {
     "codigo_ibge": "3202454",
@@ -181557,7 +181557,7 @@
     "codigo_subfuncao": "20608",
     "funcao": "AGRICULTURA",
     "subfuncao": "PROMOÇÃO DA PRODUÇÃO AGROPECUÁRIA",
-    "valor_liquidado_mi": 0.7839
+    "valor_liquidado_mi": 0.9098
   },
   {
     "codigo_ibge": "3202454",
@@ -181569,7 +181569,7 @@
     "codigo_subfuncao": "20122",
     "funcao": "AGRICULTURA",
     "subfuncao": "ADMINISTRAÇÃO GERAL",
-    "valor_liquidado_mi": 1.2118
+    "valor_liquidado_mi": 1.2857
   },
   {
     "codigo_ibge": "3202454",
@@ -181581,7 +181581,7 @@
     "codigo_subfuncao": "",
     "funcao": "JUDICIÁRIA",
     "subfuncao": "",
-    "valor_liquidado_mi": 0.9624
+    "valor_liquidado_mi": 0.9945
   },
   {
     "codigo_ibge": "3202454",
@@ -181593,7 +181593,7 @@
     "codigo_subfuncao": "02061",
     "funcao": "JUDICIÁRIA",
     "subfuncao": "AÇÃO JUDICIÁRIA",
-    "valor_liquidado_mi": 0.9624
+    "valor_liquidado_mi": 0.9945
   },
   {
     "codigo_ibge": "3202454",
@@ -181605,7 +181605,7 @@
     "codigo_subfuncao": "",
     "funcao": "ADMINISTRAÇÃO",
     "subfuncao": "",
-    "valor_liquidado_mi": 10.7705
+    "valor_liquidado_mi": 11.6595
   },
   {
     "codigo_ibge": "3202454",
@@ -181617,7 +181617,7 @@
     "codigo_subfuncao": "04123",
     "funcao": "ADMINISTRAÇÃO",
     "subfuncao": "ADMINISTRAÇÃO FINANCEIRA",
-    "valor_liquidado_mi": 2.9316
+    "valor_liquidado_mi": 2.8444
   },
   {
     "codigo_ibge": "3202454",
@@ -181629,7 +181629,7 @@
     "codigo_subfuncao": "04124",
     "funcao": "ADMINISTRAÇÃO",
     "subfuncao": "CONTROLE INTERNO",
-    "valor_liquidado_mi": 0.3462
+    "valor_liquidado_mi": 0.4283
   },
   {
     "codigo_ibge": "3202454",
@@ -181641,7 +181641,7 @@
     "codigo_subfuncao": "04122",
     "funcao": "ADMINISTRAÇÃO",
     "subfuncao": "ADMINISTRAÇÃO GERAL",
-    "valor_liquidado_mi": 7.0809
+    "valor_liquidado_mi": 7.7474
   },
   {
     "codigo_ibge": "3202454",
@@ -181653,7 +181653,7 @@
     "codigo_subfuncao": "04841",
     "funcao": "ADMINISTRAÇÃO",
     "subfuncao": "REFINANCIAMENTO DA DÍVIDA INTERNA",
-    "valor_liquidado_mi": 0.3166
+    "valor_liquidado_mi": 0.3492
   },
   {
     "codigo_ibge": "3202454",
@@ -181665,7 +181665,7 @@
     "codigo_subfuncao": "04125",
     "funcao": "ADMINISTRAÇÃO",
     "subfuncao": "NORMATIZAÇÃO E FISCALIZAÇÃO",
-    "valor_liquidado_mi": 0.0937
+    "valor_liquidado_mi": 0.2888
   },
   {
     "codigo_ibge": "3202454",
@@ -181689,7 +181689,7 @@
     "codigo_subfuncao": "",
     "funcao": "SAÚDE",
     "subfuncao": "",
-    "valor_liquidado_mi": 33.8426
+    "valor_liquidado_mi": 38.2333
   },
   {
     "codigo_ibge": "3202454",
@@ -181701,7 +181701,7 @@
     "codigo_subfuncao": "10122",
     "funcao": "SAÚDE",
     "subfuncao": "ADMINISTRAÇÃO GERAL",
-    "valor_liquidado_mi": 8.2983
+    "valor_liquidado_mi": 9.1801
   },
   {
     "codigo_ibge": "3202454",
@@ -181713,7 +181713,7 @@
     "codigo_subfuncao": "10304",
     "funcao": "SAÚDE",
     "subfuncao": "VIGILÂNCIA SANITÁRIA",
-    "valor_liquidado_mi": 0.2107
+    "valor_liquidado_mi": 0.2306
   },
   {
     "codigo_ibge": "3202454",
@@ -181725,7 +181725,7 @@
     "codigo_subfuncao": "10305",
     "funcao": "SAÚDE",
     "subfuncao": "VIGILÂNCIA EPIDEMIOLÓGICA",
-    "valor_liquidado_mi": 0.5872
+    "valor_liquidado_mi": 0.6396
   },
   {
     "codigo_ibge": "3202454",
@@ -181737,7 +181737,7 @@
     "codigo_subfuncao": "10301",
     "funcao": "SAÚDE",
     "subfuncao": "ATENÇÃO BÁSICA",
-    "valor_liquidado_mi": 5.2537
+    "valor_liquidado_mi": 5.7675
   },
   {
     "codigo_ibge": "3202454",
@@ -181749,7 +181749,7 @@
     "codigo_subfuncao": "10302",
     "funcao": "SAÚDE",
     "subfuncao": "ASSISTÊNCIA HOSPITALAR E AMBULATORIAL",
-    "valor_liquidado_mi": 17.3554
+    "valor_liquidado_mi": 19.7584
   },
   {
     "codigo_ibge": "3202454",
@@ -181761,7 +181761,7 @@
     "codigo_subfuncao": "10303",
     "funcao": "SAÚDE",
     "subfuncao": "SUPORTE PROFILÁTICO E TERAPÊUTICO",
-    "valor_liquidado_mi": 2.1373
+    "valor_liquidado_mi": 2.657
   },
   {
     "codigo_ibge": "3202454",
@@ -181773,7 +181773,7 @@
     "codigo_subfuncao": "",
     "funcao": "GESTÃO AMBIENTAL",
     "subfuncao": "",
-    "valor_liquidado_mi": 2.1911
+    "valor_liquidado_mi": 2.4527
   },
   {
     "codigo_ibge": "3202454",
@@ -181797,7 +181797,7 @@
     "codigo_subfuncao": "18122",
     "funcao": "GESTÃO AMBIENTAL",
     "subfuncao": "ADMINISTRAÇÃO GERAL",
-    "valor_liquidado_mi": 0.6298
+    "valor_liquidado_mi": 0.6881
   },
   {
     "codigo_ibge": "3202454",
@@ -181809,7 +181809,7 @@
     "codigo_subfuncao": "18542",
     "funcao": "GESTÃO AMBIENTAL",
     "subfuncao": "CONTROLE AMBIENTAL",
-    "valor_liquidado_mi": 1.5526
+    "valor_liquidado_mi": 1.7559
   },
   {
     "codigo_ibge": "3202454",
@@ -181845,7 +181845,7 @@
     "codigo_subfuncao": "",
     "funcao": "CULTURA",
     "subfuncao": "",
-    "valor_liquidado_mi": 2.8635
+    "valor_liquidado_mi": 2.8734
   },
   {
     "codigo_ibge": "3202454",
@@ -181869,7 +181869,7 @@
     "codigo_subfuncao": "13392",
     "funcao": "CULTURA",
     "subfuncao": "DIFUSÃO CULTURAL",
-    "valor_liquidado_mi": 2.8531
+    "valor_liquidado_mi": 2.863
   },
   {
     "codigo_ibge": "3202454",
@@ -181905,7 +181905,7 @@
     "codigo_subfuncao": "",
     "funcao": "URBANISMO",
     "subfuncao": "",
-    "valor_liquidado_mi": 4.776
+    "valor_liquidado_mi": 5.3807
   },
   {
     "codigo_ibge": "3202454",
@@ -181917,7 +181917,7 @@
     "codigo_subfuncao": "15452",
     "funcao": "URBANISMO",
     "subfuncao": "SERVIÇOS URBANOS",
-    "valor_liquidado_mi": 2.8181
+    "valor_liquidado_mi": 3.17
   },
   {
     "codigo_ibge": "3202454",
@@ -181929,7 +181929,7 @@
     "codigo_subfuncao": "15451",
     "funcao": "URBANISMO",
     "subfuncao": "INFRA-ESTRUTURA URBANA",
-    "valor_liquidado_mi": 1.958
+    "valor_liquidado_mi": 2.2107
   },
   {
     "codigo_ibge": "3202454",
@@ -181941,7 +181941,7 @@
     "codigo_subfuncao": "",
     "funcao": "LEGISLATIVA",
     "subfuncao": "",
-    "valor_liquidado_mi": 3.2169
+    "valor_liquidado_mi": 3.6132
   },
   {
     "codigo_ibge": "3202454",
@@ -181953,7 +181953,7 @@
     "codigo_subfuncao": "01031",
     "funcao": "LEGISLATIVA",
     "subfuncao": "AÇÃO LEGISLATIVA",
-    "valor_liquidado_mi": 3.2169
+    "valor_liquidado_mi": 3.6132
   },
   {
     "codigo_ibge": "3202454",
@@ -181965,7 +181965,7 @@
     "codigo_subfuncao": "",
     "funcao": "TRANSPORTE",
     "subfuncao": "",
-    "valor_liquidado_mi": 3.8537
+    "valor_liquidado_mi": 4.2927
   },
   {
     "codigo_ibge": "3202454",
@@ -181977,7 +181977,7 @@
     "codigo_subfuncao": "26782",
     "funcao": "TRANSPORTE",
     "subfuncao": "TRANSPORTE RODOVIÁRIO",
-    "valor_liquidado_mi": 3.0419
+    "valor_liquidado_mi": 3.3973
   },
   {
     "codigo_ibge": "3202454",
@@ -181989,7 +181989,7 @@
     "codigo_subfuncao": "26122",
     "funcao": "TRANSPORTE",
     "subfuncao": "ADMINISTRAÇÃO GERAL",
-    "valor_liquidado_mi": 0.8118
+    "valor_liquidado_mi": 0.8954
   },
   {
     "codigo_ibge": "3202454",
@@ -182025,7 +182025,7 @@
     "codigo_subfuncao": "",
     "funcao": "DESPORTO E LAZER",
     "subfuncao": "",
-    "valor_liquidado_mi": 0.7098
+    "valor_liquidado_mi": 0.7782
   },
   {
     "codigo_ibge": "3202454",
@@ -182037,7 +182037,7 @@
     "codigo_subfuncao": "27122",
     "funcao": "DESPORTO E LAZER",
     "subfuncao": "ADMINISTRAÇÃO GERAL",
-    "valor_liquidado_mi": 0.4977
+    "valor_liquidado_mi": 0.5361
   },
   {
     "codigo_ibge": "3202454",
@@ -182049,7 +182049,7 @@
     "codigo_subfuncao": "27812",
     "funcao": "DESPORTO E LAZER",
     "subfuncao": "DESPORTO COMUNITÁRIO",
-    "valor_liquidado_mi": 0.2121
+    "valor_liquidado_mi": 0.2422
   },
   {
     "codigo_ibge": "3202454",
@@ -182061,7 +182061,7 @@
     "codigo_subfuncao": "",
     "funcao": "EDUCAÇÃO",
     "subfuncao": "",
-    "valor_liquidado_mi": 54.0648
+    "valor_liquidado_mi": 59.6689
   },
   {
     "codigo_ibge": "3202454",
@@ -182073,7 +182073,7 @@
     "codigo_subfuncao": "12122",
     "funcao": "EDUCAÇÃO",
     "subfuncao": "ADMINISTRAÇÃO GERAL",
-    "valor_liquidado_mi": 2.9438
+    "valor_liquidado_mi": 3.1662
   },
   {
     "codigo_ibge": "3202454",
@@ -182085,7 +182085,7 @@
     "codigo_subfuncao": "12364",
     "funcao": "EDUCAÇÃO",
     "subfuncao": "ENSINO SUPERIOR",
-    "valor_liquidado_mi": 0.1037
+    "valor_liquidado_mi": 0.1115
   },
   {
     "codigo_ibge": "3202454",
@@ -182097,7 +182097,7 @@
     "codigo_subfuncao": "12365",
     "funcao": "EDUCAÇÃO",
     "subfuncao": "EDUCAÇÃO INFANTIL",
-    "valor_liquidado_mi": 6.1669
+    "valor_liquidado_mi": 6.6926
   },
   {
     "codigo_ibge": "3202454",
@@ -182109,7 +182109,7 @@
     "codigo_subfuncao": "12361",
     "funcao": "EDUCAÇÃO",
     "subfuncao": "ENSINO FUNDAMENTAL",
-    "valor_liquidado_mi": 44.8504
+    "valor_liquidado_mi": 49.6987
   },
   {
     "codigo_ibge": "3202504",
@@ -290326,534 +290326,6 @@
     "funcao": "Outras Despesas",
     "subfuncao": "",
     "valor_liquidado_mi": 16.5736
-  },
-  {
-    "codigo_ibge": "3203700",
-    "ente": "Muniz Freire",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "funcao_completa",
-    "codigo_funcao": "08",
-    "codigo_subfuncao": "",
-    "funcao": "ASSISTÊNCIA SOCIAL",
-    "subfuncao": "",
-    "valor_liquidado_mi": 3.3472
-  },
-  {
-    "codigo_ibge": "3203700",
-    "ente": "Muniz Freire",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "08",
-    "codigo_subfuncao": "08122",
-    "funcao": "ASSISTÊNCIA SOCIAL",
-    "subfuncao": "ADMINISTRAÇÃO GERAL",
-    "valor_liquidado_mi": 0.9451
-  },
-  {
-    "codigo_ibge": "3203700",
-    "ente": "Muniz Freire",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "08",
-    "codigo_subfuncao": "08244",
-    "funcao": "ASSISTÊNCIA SOCIAL",
-    "subfuncao": "ASSISTÊNCIA COMUNITÁRIA",
-    "valor_liquidado_mi": 2.4021
-  },
-  {
-    "codigo_ibge": "3203700",
-    "ente": "Muniz Freire",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "funcao_completa",
-    "codigo_funcao": "20",
-    "codigo_subfuncao": "",
-    "funcao": "AGRICULTURA",
-    "subfuncao": "",
-    "valor_liquidado_mi": 4.6726
-  },
-  {
-    "codigo_ibge": "3203700",
-    "ente": "Muniz Freire",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "20",
-    "codigo_subfuncao": "20122",
-    "funcao": "AGRICULTURA",
-    "subfuncao": "ADMINISTRAÇÃO GERAL",
-    "valor_liquidado_mi": 2.858
-  },
-  {
-    "codigo_ibge": "3203700",
-    "ente": "Muniz Freire",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "20",
-    "codigo_subfuncao": "20606",
-    "funcao": "AGRICULTURA",
-    "subfuncao": "EXTENSÃO RURAL",
-    "valor_liquidado_mi": 1.8146
-  },
-  {
-    "codigo_ibge": "3203700",
-    "ente": "Muniz Freire",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "funcao_completa",
-    "codigo_funcao": "02",
-    "codigo_subfuncao": "",
-    "funcao": "JUDICIÁRIA",
-    "subfuncao": "",
-    "valor_liquidado_mi": 1.5931
-  },
-  {
-    "codigo_ibge": "3203700",
-    "ente": "Muniz Freire",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "02",
-    "codigo_subfuncao": "02061",
-    "funcao": "JUDICIÁRIA",
-    "subfuncao": "AÇÃO JUDICIÁRIA",
-    "valor_liquidado_mi": 1.5931
-  },
-  {
-    "codigo_ibge": "3203700",
-    "ente": "Muniz Freire",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "funcao_completa",
-    "codigo_funcao": "04",
-    "codigo_subfuncao": "",
-    "funcao": "ADMINISTRAÇÃO",
-    "subfuncao": "",
-    "valor_liquidado_mi": 11.2866
-  },
-  {
-    "codigo_ibge": "3203700",
-    "ente": "Muniz Freire",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "04",
-    "codigo_subfuncao": "04124",
-    "funcao": "ADMINISTRAÇÃO",
-    "subfuncao": "CONTROLE INTERNO",
-    "valor_liquidado_mi": 0.1245
-  },
-  {
-    "codigo_ibge": "3203700",
-    "ente": "Muniz Freire",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "04",
-    "codigo_subfuncao": "04122",
-    "funcao": "ADMINISTRAÇÃO",
-    "subfuncao": "ADMINISTRAÇÃO GERAL",
-    "valor_liquidado_mi": 11.162
-  },
-  {
-    "codigo_ibge": "3203700",
-    "ente": "Muniz Freire",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "funcao_completa",
-    "codigo_funcao": "10",
-    "codigo_subfuncao": "",
-    "funcao": "SAÚDE",
-    "subfuncao": "",
-    "valor_liquidado_mi": 27.4622
-  },
-  {
-    "codigo_ibge": "3203700",
-    "ente": "Muniz Freire",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "10",
-    "codigo_subfuncao": "10122",
-    "funcao": "SAÚDE",
-    "subfuncao": "ADMINISTRAÇÃO GERAL",
-    "valor_liquidado_mi": 3.786
-  },
-  {
-    "codigo_ibge": "3203700",
-    "ente": "Muniz Freire",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "10",
-    "codigo_subfuncao": "10304",
-    "funcao": "SAÚDE",
-    "subfuncao": "VIGILÂNCIA SANITÁRIA",
-    "valor_liquidado_mi": 1.4679
-  },
-  {
-    "codigo_ibge": "3203700",
-    "ente": "Muniz Freire",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "10",
-    "codigo_subfuncao": "10301",
-    "funcao": "SAÚDE",
-    "subfuncao": "ATENÇÃO BÁSICA",
-    "valor_liquidado_mi": 10.2457
-  },
-  {
-    "codigo_ibge": "3203700",
-    "ente": "Muniz Freire",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "10",
-    "codigo_subfuncao": "10302",
-    "funcao": "SAÚDE",
-    "subfuncao": "ASSISTÊNCIA HOSPITALAR E AMBULATORIAL",
-    "valor_liquidado_mi": 11.3622
-  },
-  {
-    "codigo_ibge": "3203700",
-    "ente": "Muniz Freire",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "10",
-    "codigo_subfuncao": "10303",
-    "funcao": "SAÚDE",
-    "subfuncao": "SUPORTE PROFILÁTICO E TERAPÊUTICO",
-    "valor_liquidado_mi": 0.6004
-  },
-  {
-    "codigo_ibge": "3203700",
-    "ente": "Muniz Freire",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "funcao_completa",
-    "codigo_funcao": "18",
-    "codigo_subfuncao": "",
-    "funcao": "GESTÃO AMBIENTAL",
-    "subfuncao": "",
-    "valor_liquidado_mi": 1.4078
-  },
-  {
-    "codigo_ibge": "3203700",
-    "ente": "Muniz Freire",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "18",
-    "codigo_subfuncao": "18541",
-    "funcao": "GESTÃO AMBIENTAL",
-    "subfuncao": "PRESERVAÇÃO E CONSERVAÇÃO AMBIENTAL",
-    "valor_liquidado_mi": 1.4078
-  },
-  {
-    "codigo_ibge": "3203700",
-    "ente": "Muniz Freire",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "funcao_completa",
-    "codigo_funcao": "17",
-    "codigo_subfuncao": "",
-    "funcao": "SANEAMENTO",
-    "subfuncao": "",
-    "valor_liquidado_mi": 0.0105
-  },
-  {
-    "codigo_ibge": "3203700",
-    "ente": "Muniz Freire",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "17",
-    "codigo_subfuncao": "17512",
-    "funcao": "SANEAMENTO",
-    "subfuncao": "SANEAMENTO BÁSICO URBANO",
-    "valor_liquidado_mi": 0.0105
-  },
-  {
-    "codigo_ibge": "3203700",
-    "ente": "Muniz Freire",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "funcao_completa",
-    "codigo_funcao": "13",
-    "codigo_subfuncao": "",
-    "funcao": "CULTURA",
-    "subfuncao": "",
-    "valor_liquidado_mi": 3.4065
-  },
-  {
-    "codigo_ibge": "3203700",
-    "ente": "Muniz Freire",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "13",
-    "codigo_subfuncao": "13392",
-    "funcao": "CULTURA",
-    "subfuncao": "DIFUSÃO CULTURAL",
-    "valor_liquidado_mi": 3.2684
-  },
-  {
-    "codigo_ibge": "3203700",
-    "ente": "Muniz Freire",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "13",
-    "codigo_subfuncao": "13391",
-    "funcao": "CULTURA",
-    "subfuncao": "PATRIMÔNIO HISTÓRICO, ARTÍSTICO E ARQUEOLÓGICO",
-    "valor_liquidado_mi": 0.1381
-  },
-  {
-    "codigo_ibge": "3203700",
-    "ente": "Muniz Freire",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "funcao_completa",
-    "codigo_funcao": "06",
-    "codigo_subfuncao": "",
-    "funcao": "SEGURANÇA PÚBLICA",
-    "subfuncao": "",
-    "valor_liquidado_mi": 0.3649
-  },
-  {
-    "codigo_ibge": "3203700",
-    "ente": "Muniz Freire",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "06",
-    "codigo_subfuncao": "06182",
-    "funcao": "SEGURANÇA PÚBLICA",
-    "subfuncao": "DEFESA CIVIL",
-    "valor_liquidado_mi": 0.3649
-  },
-  {
-    "codigo_ibge": "3203700",
-    "ente": "Muniz Freire",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "funcao_completa",
-    "codigo_funcao": "15",
-    "codigo_subfuncao": "",
-    "funcao": "URBANISMO",
-    "subfuncao": "",
-    "valor_liquidado_mi": 18.2039
-  },
-  {
-    "codigo_ibge": "3203700",
-    "ente": "Muniz Freire",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "15",
-    "codigo_subfuncao": "15122",
-    "funcao": "URBANISMO",
-    "subfuncao": "ADMINISTRAÇÃO GERAL",
-    "valor_liquidado_mi": 4.1079
-  },
-  {
-    "codigo_ibge": "3203700",
-    "ente": "Muniz Freire",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "15",
-    "codigo_subfuncao": "15452",
-    "funcao": "URBANISMO",
-    "subfuncao": "SERVIÇOS URBANOS",
-    "valor_liquidado_mi": 1.9547
-  },
-  {
-    "codigo_ibge": "3203700",
-    "ente": "Muniz Freire",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "15",
-    "codigo_subfuncao": "15451",
-    "funcao": "URBANISMO",
-    "subfuncao": "INFRA-ESTRUTURA URBANA",
-    "valor_liquidado_mi": 12.1413
-  },
-  {
-    "codigo_ibge": "3203700",
-    "ente": "Muniz Freire",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "funcao_completa",
-    "codigo_funcao": "25",
-    "codigo_subfuncao": "",
-    "funcao": "ENERGIA",
-    "subfuncao": "",
-    "valor_liquidado_mi": 0.878
-  },
-  {
-    "codigo_ibge": "3203700",
-    "ente": "Muniz Freire",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "25",
-    "codigo_subfuncao": "25752",
-    "funcao": "ENERGIA",
-    "subfuncao": "ENERGIA ELÉTRICA",
-    "valor_liquidado_mi": 0.878
-  },
-  {
-    "codigo_ibge": "3203700",
-    "ente": "Muniz Freire",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "funcao_completa",
-    "codigo_funcao": "01",
-    "codigo_subfuncao": "",
-    "funcao": "LEGISLATIVA",
-    "subfuncao": "",
-    "valor_liquidado_mi": 3.6334
-  },
-  {
-    "codigo_ibge": "3203700",
-    "ente": "Muniz Freire",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "01",
-    "codigo_subfuncao": "01031",
-    "funcao": "LEGISLATIVA",
-    "subfuncao": "AÇÃO LEGISLATIVA",
-    "valor_liquidado_mi": 3.6334
-  },
-  {
-    "codigo_ibge": "3203700",
-    "ente": "Muniz Freire",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "funcao_completa",
-    "codigo_funcao": "23",
-    "codigo_subfuncao": "",
-    "funcao": "COMÉRCIO E SERVIÇOS",
-    "subfuncao": "",
-    "valor_liquidado_mi": 0.22
-  },
-  {
-    "codigo_ibge": "3203700",
-    "ente": "Muniz Freire",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "23",
-    "codigo_subfuncao": "23695",
-    "funcao": "COMÉRCIO E SERVIÇOS",
-    "subfuncao": "TURISMO",
-    "valor_liquidado_mi": 0.22
-  },
-  {
-    "codigo_ibge": "3203700",
-    "ente": "Muniz Freire",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "funcao_completa",
-    "codigo_funcao": "27",
-    "codigo_subfuncao": "",
-    "funcao": "DESPORTO E LAZER",
-    "subfuncao": "",
-    "valor_liquidado_mi": 1.7122
-  },
-  {
-    "codigo_ibge": "3203700",
-    "ente": "Muniz Freire",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "27",
-    "codigo_subfuncao": "27812",
-    "funcao": "DESPORTO E LAZER",
-    "subfuncao": "DESPORTO COMUNITÁRIO",
-    "valor_liquidado_mi": 1.7122
-  },
-  {
-    "codigo_ibge": "3203700",
-    "ente": "Muniz Freire",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "funcao_completa",
-    "codigo_funcao": "12",
-    "codigo_subfuncao": "",
-    "funcao": "EDUCAÇÃO",
-    "subfuncao": "",
-    "valor_liquidado_mi": 40.207
-  },
-  {
-    "codigo_ibge": "3203700",
-    "ente": "Muniz Freire",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "12",
-    "codigo_subfuncao": "12122",
-    "funcao": "EDUCAÇÃO",
-    "subfuncao": "ADMINISTRAÇÃO GERAL",
-    "valor_liquidado_mi": 4.2345
-  },
-  {
-    "codigo_ibge": "3203700",
-    "ente": "Muniz Freire",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "12",
-    "codigo_subfuncao": "12364",
-    "funcao": "EDUCAÇÃO",
-    "subfuncao": "ENSINO SUPERIOR",
-    "valor_liquidado_mi": 0.0966
-  },
-  {
-    "codigo_ibge": "3203700",
-    "ente": "Muniz Freire",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "12",
-    "codigo_subfuncao": "12306",
-    "funcao": "EDUCAÇÃO",
-    "subfuncao": "ALIMENTAÇÃO E NUTRIÇÃO",
-    "valor_liquidado_mi": 0.7403
-  },
-  {
-    "codigo_ibge": "3203700",
-    "ente": "Muniz Freire",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "12",
-    "codigo_subfuncao": "12365",
-    "funcao": "EDUCAÇÃO",
-    "subfuncao": "EDUCAÇÃO INFANTIL",
-    "valor_liquidado_mi": 8.8847
-  },
-  {
-    "codigo_ibge": "3203700",
-    "ente": "Muniz Freire",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "12",
-    "codigo_subfuncao": "12361",
-    "funcao": "EDUCAÇÃO",
-    "subfuncao": "ENSINO FUNDAMENTAL",
-    "valor_liquidado_mi": 26.2508
   },
   {
     "codigo_ibge": "3203809",

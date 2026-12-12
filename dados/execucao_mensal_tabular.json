@@ -52452,6 +52452,24 @@
     "despesa_capital_mensal_mi": 1.0113
   },
   {
+    "codigo_ibge": "3202454",
+    "ente": "Ibatiba",
+    "tipo": "Município",
+    "ano": 2026,
+    "mes_num": 11,
+    "mes": "Nov",
+    "competencia": "Nov/2026",
+    "receita_prevista_mensal_mi": null,
+    "receita_realizada_mensal_mi": null,
+    "receita_prevista_acumulada_mi": null,
+    "receita_realizada_acumulada_mi": null,
+    "despesa_empenhada_mensal_mi": 9.5168,
+    "despesa_liquidada_mensal_mi": 14.2781,
+    "despesa_paga_mensal_mi": 14.9419,
+    "despesa_corrente_mensal_mi": 13.0415,
+    "despesa_capital_mensal_mi": 1.2366
+  },
+  {
     "codigo_ibge": "3202504",
     "ente": "Ibiraçu",
     "tipo": "Município",

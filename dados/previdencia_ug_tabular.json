@@ -2830,7 +2830,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/aguia-branca/previdencia/resultadoAtuarial/003E0800001",
-    "endpoints_capturados": 10,
+    "endpoints_capturados": 7,
     "resumo_quadros": ""
   },
   {
@@ -6024,7 +6024,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/alegre/previdencia/receitas/004E0800001",
-    "endpoints_capturados": 14,
+    "endpoints_capturados": 10,
     "resumo_quadros": "Receitas próprias do Município em destaque : Servidor : 1,99M : Aporte Atuarial : 0,00 : Compensação Previdenciária : 221,70K : Rendimentos de Aplicações : 7,37M : Patronal : 3,72M : Parcelamentos : 2,43M"
   },
   {
@@ -8657,7 +8657,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/anchieta/previdencia/despesas/007E0800001",
-    "endpoints_capturados": 13,
+    "endpoints_capturados": 12,
     "resumo_quadros": "Receitas próprias do Município em destaque : Aposentadorias : 0,00 : Pensões : 0,00 : Outros benefícios previdenciários : 0,00"
   },
   {
@@ -14736,7 +14736,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/barra-de-sao-francisco/previdencia/despesas/012E0800001",
-    "endpoints_capturados": 13,
+    "endpoints_capturados": 12,
     "resumo_quadros": "Receitas próprias do Município em destaque : Aposentadorias : 18,73M : Pensões : 2,17M : Outros benefícios previdenciários : 0,00"
   },
   {
@@ -21016,7 +21016,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/cachoeiro-de-itapemirim/previdencia/resultadoAtuarial/016E0800001",
-    "endpoints_capturados": 10,
+    "endpoints_capturados": 2,
     "resumo_quadros": ""
   },
   {
@@ -23683,7 +23683,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/cariacica/previdencia/despesas/017E0800001",
-    "endpoints_capturados": 13,
+    "endpoints_capturados": 12,
     "resumo_quadros": "Receitas próprias do Município em destaque : Aposentadorias : 0,00 : Pensões : 0,00 : Outros benefícios previdenciários : 0,00"
   },
   {
@@ -26894,7 +26894,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/castelo/previdencia/despesas/018E0800001",
-    "endpoints_capturados": 13,
+    "endpoints_capturados": 12,
     "resumo_quadros": "Receitas próprias do Município em destaque : Aposentadorias : 1,01M : Pensões : 780,19K : Outros benefícios previdenciários : 0,00"
   },
   {
@@ -27061,7 +27061,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/castelo/previdencia/receitas/018E0800001",
-    "endpoints_capturados": 14,
+    "endpoints_capturados": 9,
     "resumo_quadros": "Receitas próprias do Município em destaque : Servidor : 1,01K : Aporte Atuarial : 0,00 : Compensação Previdenciária : 0,00 : Rendimentos de Aplicações : 347,56 : Patronal : 0,00 : Parcelamentos : 0,00"
   },
   {
@@ -27078,7 +27078,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/castelo/previdencia/resultadoAtuarial/018E0800001",
-    "endpoints_capturados": 6,
+    "endpoints_capturados": 3,
     "resumo_quadros": ""
   },
   {
@@ -32433,7 +32433,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/domingos-martins/previdencia/despesas/023E0800001",
-    "endpoints_capturados": 13,
+    "endpoints_capturados": 12,
     "resumo_quadros": "Receitas próprias do Município em destaque : Aposentadorias : 10,08M : Pensões : 1,22M : Outros benefícios previdenciários : 0,00"
   },
   {
@@ -35481,7 +35481,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/dores-do-rio-preto/previdencia/despesas/024E0800001",
-    "endpoints_capturados": 13,
+    "endpoints_capturados": 12,
     "resumo_quadros": "Receitas próprias do Município em destaque : Aposentadorias : 2,69M : Pensões : 721,73K : Outros benefícios previdenciários : 0,00"
   },
   {
@@ -35665,7 +35665,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/dores-do-rio-preto/previdencia/resultadoAtuarial/024E0800001",
-    "endpoints_capturados": 9,
+    "endpoints_capturados": 4,
     "resumo_quadros": ""
   },
   {
@@ -44434,7 +44434,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/estado/2026/previdencia/receitas/500E0900001",
-    "endpoints_capturados": 13,
+    "endpoints_capturados": 11,
     "resumo_quadros": "Receitas em destaque : Servidor : 101,31M : Inativo e Pensionista : 84,52M : Patronal : 108,62M : Compensação Previdenciária : 129,92M : Demais Restituições : 2,31M : Rendimento de Aplicações : 4,76M : Aporte Atuarial : 0,00 : Parcelamentos : 0,00"
   },
   {
@@ -44451,7 +44451,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/estado/2026/previdencia/resultadoAtuarial/500E0900001",
-    "endpoints_capturados": 12,
+    "endpoints_capturados": 9,
     "resumo_quadros": ""
   },
   {
@@ -44802,7 +44802,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/estado/2026/previdencia/resultadoAtuarial/500E0900002",
-    "endpoints_capturados": 10,
+    "endpoints_capturados": 6,
     "resumo_quadros": ""
   },
   {
@@ -47126,7 +47126,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/fundao/previdencia/despesas/026E0800001",
-    "endpoints_capturados": 13,
+    "endpoints_capturados": 10,
     "resumo_quadros": "Receitas próprias do Município em destaque : Aposentadorias : 4,78M : Pensões : 435,50K : Outros benefícios previdenciários : 0,00"
   },
   {
@@ -47310,7 +47310,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/fundao/previdencia/resultadoAtuarial/026E0800001",
-    "endpoints_capturados": 10,
+    "endpoints_capturados": 8,
     "resumo_quadros": ""
   },
   {
@@ -49746,7 +49746,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/guacui/previdencia/despesas/027E0800001",
-    "endpoints_capturados": 13,
+    "endpoints_capturados": 12,
     "resumo_quadros": "Receitas próprias do Município em destaque : Aposentadorias : 15,24M : Pensões : 3,16M : Outros benefícios previdenciários : 0,00"
   },
   {
@@ -49913,7 +49913,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/guacui/previdencia/receitas/027E0800001",
-    "endpoints_capturados": 14,
+    "endpoints_capturados": 11,
     "resumo_quadros": "Receitas próprias do Município em destaque : Servidor : 2,38M : Aporte Atuarial : 0,00 : Compensação Previdenciária : 637,13K : Rendimentos de Aplicações : 0,00 : Patronal : 4,10M : Parcelamentos : 2,45M"
   },
   {
@@ -58873,7 +58873,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/iconha/previdencia/resultadoAtuarial/032E0800001",
-    "endpoints_capturados": 9,
+    "endpoints_capturados": 6,
     "resumo_quadros": ""
   },
   {
@@ -61904,7 +61904,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/itapemirim/previdencia/resultadoAtuarial/035E0800001",
-    "endpoints_capturados": 10,
+    "endpoints_capturados": 9,
     "resumo_quadros": ""
   },
   {
@@ -64935,7 +64935,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/jeronimo-monteiro/previdencia/receitas/039E0800002",
-    "endpoints_capturados": 14,
+    "endpoints_capturados": 10,
     "resumo_quadros": "Receitas próprias do Município em destaque : Servidor : 0,00 : Aporte Atuarial : 0,00 : Compensação Previdenciária : 9,20K : Rendimentos de Aplicações : 0,00 : Patronal : 0,00 : Parcelamentos : 0,00"
   },
   {
@@ -70847,7 +70847,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/linhares/previdencia/despesas/042E0900001",
-    "endpoints_capturados": 13,
+    "endpoints_capturados": 12,
     "resumo_quadros": "Receitas próprias do Município em destaque : Aposentadorias : 74,42M : Pensões : 10,40M : Outros benefícios previdenciários : 0,00"
   },
   {
@@ -73878,7 +73878,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/mantenopolis/previdencia/despesas/043E0800001",
-    "endpoints_capturados": 13,
+    "endpoints_capturados": 11,
     "resumo_quadros": "Receitas próprias do Município em destaque : Aposentadorias : 5,78M : Pensões : 1,10M : Outros benefícios previdenciários : 0,00"
   },
   {
@@ -74062,7 +74062,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/mantenopolis/previdencia/resultadoAtuarial/043E0800001",
-    "endpoints_capturados": 6,
+    "endpoints_capturados": 10,
     "resumo_quadros": ""
   },
   {
@@ -77106,7 +77106,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/mimoso-do-sul/previdencia/despesas/047E0900001",
-    "endpoints_capturados": 13,
+    "endpoints_capturados": 10,
     "resumo_quadros": "Receitas próprias do Município em destaque : Aposentadorias : 10,74M : Pensões : 2,24M : Outros benefícios previdenciários : 0,00"
   },
   {
@@ -80124,7 +80124,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/pedro-canario/previdencia/receitas/054E0800001",
-    "endpoints_capturados": 14,
+    "endpoints_capturados": 10,
     "resumo_quadros": "Receitas próprias do Município em destaque : Servidor : 1,91M : Aporte Atuarial : 1,70M : Compensação Previdenciária : 330,59K : Rendimentos de Aplicações : 0,00 : Patronal : 2,76M : Parcelamentos : 187,84K"
   },
   {
@@ -80141,7 +80141,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/pedro-canario/previdencia/resultadoAtuarial/054E0800001",
-    "endpoints_capturados": 10,
+    "endpoints_capturados": 6,
     "resumo_quadros": ""
   },
   {
@@ -82831,156 +82831,6 @@
     "ano": 2026,
     "ug": "059E0800001",
     "ug_nome": "Taxa de Administração",
-    "secao": "despesas",
-    "mes_num": 1,
-    "mes": "Jan",
-    "competencia": "Jan/2026",
-    "valor_1_mi": 3.12,
-    "valor_2_mi": 1.2219,
-    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/rio-bananal/previdencia/despesas/059E0800001"
-  },
-  {
-    "codigo_ibge": "3204351",
-    "ente": "Rio Bananal",
-    "tipo": "Município",
-    "ano": 2026,
-    "ug": "059E0800001",
-    "ug_nome": "Taxa de Administração",
-    "secao": "despesas",
-    "mes_num": 2,
-    "mes": "Fev",
-    "competencia": "Fev/2026",
-    "valor_1_mi": 3.349,
-    "valor_2_mi": 1.1283,
-    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/rio-bananal/previdencia/despesas/059E0800001"
-  },
-  {
-    "codigo_ibge": "3204351",
-    "ente": "Rio Bananal",
-    "tipo": "Município",
-    "ano": 2026,
-    "ug": "059E0800001",
-    "ug_nome": "Taxa de Administração",
-    "secao": "despesas",
-    "mes_num": 3,
-    "mes": "Mar",
-    "competencia": "Mar/2026",
-    "valor_1_mi": 2.567,
-    "valor_2_mi": 1.2825,
-    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/rio-bananal/previdencia/despesas/059E0800001"
-  },
-  {
-    "codigo_ibge": "3204351",
-    "ente": "Rio Bananal",
-    "tipo": "Município",
-    "ano": 2026,
-    "ug": "059E0800001",
-    "ug_nome": "Taxa de Administração",
-    "secao": "despesas",
-    "mes_num": 4,
-    "mes": "Abr",
-    "competencia": "Abr/2026",
-    "valor_1_mi": 3.1756,
-    "valor_2_mi": 1.2192,
-    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/rio-bananal/previdencia/despesas/059E0800001"
-  },
-  {
-    "codigo_ibge": "3204351",
-    "ente": "Rio Bananal",
-    "tipo": "Município",
-    "ano": 2026,
-    "ug": "059E0800001",
-    "ug_nome": "Taxa de Administração",
-    "secao": "despesas",
-    "mes_num": 5,
-    "mes": "Mai",
-    "competencia": "Mai/2026",
-    "valor_1_mi": 2.4653,
-    "valor_2_mi": 1.2796,
-    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/rio-bananal/previdencia/despesas/059E0800001"
-  },
-  {
-    "codigo_ibge": "3204351",
-    "ente": "Rio Bananal",
-    "tipo": "Município",
-    "ano": 2026,
-    "ug": "059E0800001",
-    "ug_nome": "Taxa de Administração",
-    "secao": "despesas",
-    "mes_num": 6,
-    "mes": "Jun",
-    "competencia": "Jun/2026",
-    "valor_1_mi": 2.4171,
-    "valor_2_mi": 1.2177,
-    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/rio-bananal/previdencia/despesas/059E0800001"
-  },
-  {
-    "codigo_ibge": "3204351",
-    "ente": "Rio Bananal",
-    "tipo": "Município",
-    "ano": 2026,
-    "ug": "059E0800001",
-    "ug_nome": "Taxa de Administração",
-    "secao": "despesas",
-    "mes_num": 7,
-    "mes": "Jul",
-    "competencia": "Jul/2026",
-    "valor_1_mi": 3.3079,
-    "valor_2_mi": 1.2698,
-    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/rio-bananal/previdencia/despesas/059E0800001"
-  },
-  {
-    "codigo_ibge": "3204351",
-    "ente": "Rio Bananal",
-    "tipo": "Município",
-    "ano": 2026,
-    "ug": "059E0800001",
-    "ug_nome": "Taxa de Administração",
-    "secao": "despesas",
-    "mes_num": 8,
-    "mes": "Ago",
-    "competencia": "Ago/2026",
-    "valor_1_mi": 3.1652,
-    "valor_2_mi": 1.2694,
-    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/rio-bananal/previdencia/despesas/059E0800001"
-  },
-  {
-    "codigo_ibge": "3204351",
-    "ente": "Rio Bananal",
-    "tipo": "Município",
-    "ano": 2026,
-    "ug": "059E0800001",
-    "ug_nome": "Taxa de Administração",
-    "secao": "despesas",
-    "mes_num": 9,
-    "mes": "Set",
-    "competencia": "Set/2026",
-    "valor_1_mi": 4.6679,
-    "valor_2_mi": 1.6038,
-    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/rio-bananal/previdencia/despesas/059E0800001"
-  },
-  {
-    "codigo_ibge": "3204351",
-    "ente": "Rio Bananal",
-    "tipo": "Município",
-    "ano": 2026,
-    "ug": "059E0800001",
-    "ug_nome": "Taxa de Administração",
-    "secao": "despesas",
-    "mes_num": 10,
-    "mes": "Out",
-    "competencia": "Out/2026",
-    "valor_1_mi": 2.1849,
-    "valor_2_mi": 1.2568,
-    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/rio-bananal/previdencia/despesas/059E0800001"
-  },
-  {
-    "codigo_ibge": "3204351",
-    "ente": "Rio Bananal",
-    "tipo": "Município",
-    "ano": 2026,
-    "ug": "059E0800001",
-    "ug_nome": "Taxa de Administração",
     "secao": "despesas_resumo",
     "mes_num": null,
     "mes": "",
@@ -82988,8 +82838,8 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/rio-bananal/previdencia/despesas/059E0800001",
-    "endpoints_capturados": 13,
-    "resumo_quadros": "Receitas próprias do Município em destaque : Aposentadorias : 10,96M : Pensões : 1,10M : Outros benefícios previdenciários : 0,00"
+    "endpoints_capturados": 3,
+    "resumo_quadros": "Receitas próprias do Município em destaque : Obtendo os dados..."
   },
   {
     "codigo_ibge": "3204351",
@@ -86216,7 +86066,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/rio-novo-do-sul/previdencia/despesas/060E0800001",
-    "endpoints_capturados": 13,
+    "endpoints_capturados": 12,
     "resumo_quadros": "Receitas próprias do Município em destaque : Aposentadorias : 0,00 : Pensões : 0,00 : Outros benefícios previdenciários : 0,00"
   },
   {
@@ -86400,7 +86250,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/rio-novo-do-sul/previdencia/resultadoAtuarial/060E0800001",
-    "endpoints_capturados": 10,
+    "endpoints_capturados": 7,
     "resumo_quadros": ""
   },
   {
@@ -89067,7 +88917,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/santa-leopoldina/previdencia/despesas/061E0800001",
-    "endpoints_capturados": 13,
+    "endpoints_capturados": 12,
     "resumo_quadros": "Receitas próprias do Município em destaque : Aposentadorias : 7,13M : Pensões : 1,42M : Outros benefícios previdenciários : 0,00"
   },
   {
@@ -89251,7 +89101,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/santa-leopoldina/previdencia/resultadoAtuarial/061E0800001",
-    "endpoints_capturados": 10,
+    "endpoints_capturados": 7,
     "resumo_quadros": ""
   },
   {
@@ -92295,7 +92145,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/santa-maria-de-jetiba/previdencia/despesas/062E0800001",
-    "endpoints_capturados": 12,
+    "endpoints_capturados": 13,
     "resumo_quadros": "Receitas próprias do Município em destaque : Aposentadorias : 12,85M : Pensões : 1,16M : Outros benefícios previdenciários : 0,00"
   },
   {
@@ -95313,7 +95163,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/sao-gabriel-da-palha/previdencia/receitas/065E0800001",
-    "endpoints_capturados": 13,
+    "endpoints_capturados": 10,
     "resumo_quadros": "Receitas próprias do Município em destaque : Servidor : 4,23M : Aporte Atuarial : 0,00 : Compensação Previdenciária : 1,64M : Rendimentos de Aplicações : 9,32M : Patronal : 0,00 : Parcelamentos : 6,06M"
   },
   {
@@ -97980,7 +97830,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/sao-jose-do-calcado/previdencia/despesas/066E0800001",
-    "endpoints_capturados": 13,
+    "endpoints_capturados": 11,
     "resumo_quadros": "Receitas próprias do Município em destaque : Aposentadorias : 0,00 : Pensões : 0,00 : Outros benefícios previdenciários : 0,00"
   },
   {
@@ -101011,7 +100861,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/sao-mateus/previdencia/despesas/067E0800001",
-    "endpoints_capturados": 13,
+    "endpoints_capturados": 12,
     "resumo_quadros": "Receitas próprias do Município em destaque : Aposentadorias : 3,76M : Pensões : 1,26M : Outros benefícios previdenciários : 0,00"
   },
   {
@@ -107471,7 +107321,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/vargem-alta/previdencia/resultadoAtuarial/071E0800001",
-    "endpoints_capturados": 8,
+    "endpoints_capturados": 10,
     "resumo_quadros": ""
   },
   {
