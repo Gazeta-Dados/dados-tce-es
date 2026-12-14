@@ -17201,6 +17201,52 @@
 3202702,Itaguaçu,Município,2026,funcao_destaque,,,Urbanismo,,5.6602
 3202702,Itaguaçu,Município,2026,funcao_destaque,,,Saneamento,,3.7236
 3202702,Itaguaçu,Município,2026,funcao_destaque,,,Outras Despesas,,13.7479
+3202702,Itaguaçu,Município,2026,funcao_completa,08,,ASSISTÊNCIA SOCIAL,,2.8826
+3202702,Itaguaçu,Município,2026,subfuncao,08,08122,ASSISTÊNCIA SOCIAL,ADMINISTRAÇÃO GERAL,0.4399
+3202702,Itaguaçu,Município,2026,subfuncao,08,08245,ASSISTÊNCIA SOCIAL,SERVIÇOS SOCIOASSISTENCIAIS,2.1474
+3202702,Itaguaçu,Município,2026,subfuncao,08,08244,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA COMUNITÁRIA,0.2952
+3202702,Itaguaçu,Município,2026,funcao_completa,20,,AGRICULTURA,,3.0426
+3202702,Itaguaçu,Município,2026,subfuncao,20,20122,AGRICULTURA,ADMINISTRAÇÃO GERAL,2.3383
+3202702,Itaguaçu,Município,2026,subfuncao,20,20606,AGRICULTURA,EXTENSÃO RURAL,0.7043
+3202702,Itaguaçu,Município,2026,funcao_completa,04,,ADMINISTRAÇÃO,,15.8783
+3202702,Itaguaçu,Município,2026,subfuncao,04,04123,ADMINISTRAÇÃO,ADMINISTRAÇÃO FINANCEIRA,1.6978
+3202702,Itaguaçu,Município,2026,subfuncao,04,04124,ADMINISTRAÇÃO,CONTROLE INTERNO,0.1168
+3202702,Itaguaçu,Município,2026,subfuncao,04,04122,ADMINISTRAÇÃO,ADMINISTRAÇÃO GERAL,14.0345
+3202702,Itaguaçu,Município,2026,subfuncao,04,04542,ADMINISTRAÇÃO,CONTROLE AMBIENTAL,0.0292
+3202702,Itaguaçu,Município,2026,funcao_completa,10,,SAÚDE,,16.6613
+3202702,Itaguaçu,Município,2026,subfuncao,10,10122,SAÚDE,ADMINISTRAÇÃO GERAL,2.4157
+3202702,Itaguaçu,Município,2026,subfuncao,10,10304,SAÚDE,VIGILÂNCIA SANITÁRIA,0.4664
+3202702,Itaguaçu,Município,2026,subfuncao,10,10305,SAÚDE,VIGILÂNCIA EPIDEMIOLÓGICA,0.0131
+3202702,Itaguaçu,Município,2026,subfuncao,10,10301,SAÚDE,ATENÇÃO BÁSICA,6.6619
+3202702,Itaguaçu,Município,2026,subfuncao,10,10302,SAÚDE,ASSISTÊNCIA HOSPITALAR E AMBULATORIAL,6.194
+3202702,Itaguaçu,Município,2026,subfuncao,10,10303,SAÚDE,SUPORTE PROFILÁTICO E TERAPÊUTICO,0.9103
+3202702,Itaguaçu,Município,2026,funcao_completa,18,,GESTÃO AMBIENTAL,,0.563
+3202702,Itaguaçu,Município,2026,subfuncao,18,18544,GESTÃO AMBIENTAL,RECURSOS HÍDRICOS,0.1464
+3202702,Itaguaçu,Município,2026,subfuncao,18,18122,GESTÃO AMBIENTAL,ADMINISTRAÇÃO GERAL,0.4166
+3202702,Itaguaçu,Município,2026,funcao_completa,17,,SANEAMENTO,,3.7236
+3202702,Itaguaçu,Município,2026,subfuncao,17,17122,SANEAMENTO,ADMINISTRAÇÃO GERAL,0.9618
+3202702,Itaguaçu,Município,2026,subfuncao,17,17512,SANEAMENTO,SANEAMENTO BÁSICO URBANO,2.7618
+3202702,Itaguaçu,Município,2026,funcao_completa,13,,CULTURA,,1.3011
+3202702,Itaguaçu,Município,2026,subfuncao,13,13392,CULTURA,DIFUSÃO CULTURAL,1.3011
+3202702,Itaguaçu,Município,2026,funcao_completa,15,,URBANISMO,,5.6602
+3202702,Itaguaçu,Município,2026,subfuncao,15,15452,URBANISMO,SERVIÇOS URBANOS,4.2756
+3202702,Itaguaçu,Município,2026,subfuncao,15,15451,URBANISMO,INFRA-ESTRUTURA URBANA,1.3845
+3202702,Itaguaçu,Município,2026,funcao_completa,25,,ENERGIA,,1.0213
+3202702,Itaguaçu,Município,2026,subfuncao,25,25752,ENERGIA,ENERGIA ELÉTRICA,1.0213
+3202702,Itaguaçu,Município,2026,funcao_completa,01,,LEGISLATIVA,,2.9899
+3202702,Itaguaçu,Município,2026,subfuncao,01,01031,LEGISLATIVA,AÇÃO LEGISLATIVA,2.9899
+3202702,Itaguaçu,Município,2026,funcao_completa,26,,TRANSPORTE,,1.5571
+3202702,Itaguaçu,Município,2026,subfuncao,26,26782,TRANSPORTE,TRANSPORTE RODOVIÁRIO,1.5571
+3202702,Itaguaçu,Município,2026,funcao_completa,27,,DESPORTO E LAZER,,0.3903
+3202702,Itaguaçu,Município,2026,subfuncao,27,27695,DESPORTO E LAZER,TURISMO,0.15
+3202702,Itaguaçu,Município,2026,subfuncao,27,27812,DESPORTO E LAZER,DESPORTO COMUNITÁRIO,0.2403
+3202702,Itaguaçu,Município,2026,funcao_completa,12,,EDUCAÇÃO,,25.7737
+3202702,Itaguaçu,Município,2026,subfuncao,12,12122,EDUCAÇÃO,ADMINISTRAÇÃO GERAL,1.769
+3202702,Itaguaçu,Município,2026,subfuncao,12,12364,EDUCAÇÃO,ENSINO SUPERIOR,0.0856
+3202702,Itaguaçu,Município,2026,subfuncao,12,12367,EDUCAÇÃO,EDUCAÇÃO ESPECIAL,1.2139
+3202702,Itaguaçu,Município,2026,subfuncao,12,12362,EDUCAÇÃO,ENSINO MÉDIO,2.5037
+3202702,Itaguaçu,Município,2026,subfuncao,12,12365,EDUCAÇÃO,EDUCAÇÃO INFANTIL,10.2324
+3202702,Itaguaçu,Município,2026,subfuncao,12,12361,EDUCAÇÃO,ENSINO FUNDAMENTAL,9.9692
 3202801,Itapemirim,Município,2019,funcao_destaque,,,Educação,,110.0645
 3202801,Itapemirim,Município,2019,funcao_destaque,,,Administração,,106.4663
 3202801,Itapemirim,Município,2019,funcao_destaque,,,Saúde,,68.947
@@ -24989,6 +25035,74 @@
 3203908,Nova Venécia,Município,2025,subfuncao,12,12361,EDUCAÇÃO,ENSINO FUNDAMENTAL,53.8637
 3203908,Nova Venécia,Município,2025,subfuncao,12,12366,EDUCAÇÃO,EDUCAÇÃO DE JOVENS E ADULTOS,0.0591
 3203908,Nova Venécia,Município,2025,subfuncao,12,12128,EDUCAÇÃO,FORMAÇÃO DE RECURSOS HUMANOS,0.002
+3203908,Nova Venécia,Município,2026,funcao_destaque,,,Educação,,87.9186
+3203908,Nova Venécia,Município,2026,funcao_destaque,,,Saúde,,74.649
+3203908,Nova Venécia,Município,2026,funcao_destaque,,,Administração,,47.4654
+3203908,Nova Venécia,Município,2026,funcao_destaque,,,Urbanismo,,20.7862
+3203908,Nova Venécia,Município,2026,funcao_destaque,,,Transporte,,10.0411
+3203908,Nova Venécia,Município,2026,funcao_destaque,,,Outras Despesas,,30.3069
+3203908,Nova Venécia,Município,2026,funcao_completa,09,,PREVIDÊNCIA SOCIAL,,0.9405
+3203908,Nova Venécia,Município,2026,subfuncao,09,09271,PREVIDÊNCIA SOCIAL,PREVIDÊNCIA BÁSICA,0.9405
+3203908,Nova Venécia,Município,2026,funcao_completa,08,,ASSISTÊNCIA SOCIAL,,6.7406
+3203908,Nova Venécia,Município,2026,subfuncao,08,08122,ASSISTÊNCIA SOCIAL,ADMINISTRAÇÃO GERAL,1.5224
+3203908,Nova Venécia,Município,2026,subfuncao,08,08241,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA À PESSOA IDOSA,0.7089
+3203908,Nova Venécia,Município,2026,subfuncao,08,08245,ASSISTÊNCIA SOCIAL,SERVIÇOS SOCIOASSISTENCIAIS,2.7435
+3203908,Nova Venécia,Município,2026,subfuncao,08,08242,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA À PESSOA COM DEFICIÊNCIA,0.3972
+3203908,Nova Venécia,Município,2026,subfuncao,08,08244,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA COMUNITÁRIA,0.6733
+3203908,Nova Venécia,Município,2026,subfuncao,08,08243,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA À CRIANÇA E AO ADOLESCENTE,0.6953
+3203908,Nova Venécia,Município,2026,funcao_completa,24,,COMUNICAÇÕES,,0.3094
+3203908,Nova Venécia,Município,2026,subfuncao,24,24722,COMUNICAÇÕES,TELECOMUNICAÇÕES,0.3094
+3203908,Nova Venécia,Município,2026,funcao_completa,16,,HABITAÇÃO,,0.1102
+3203908,Nova Venécia,Município,2026,subfuncao,16,16482,HABITAÇÃO,HABITAÇÃO URBANA,0.1102
+3203908,Nova Venécia,Município,2026,funcao_completa,20,,AGRICULTURA,,0.0025
+3203908,Nova Venécia,Município,2026,subfuncao,20,20608,AGRICULTURA,PROMOÇÃO DA PRODUÇÃO AGROPECUÁRIA,0.0025
+3203908,Nova Venécia,Município,2026,funcao_completa,04,,ADMINISTRAÇÃO,,47.4654
+3203908,Nova Venécia,Município,2026,subfuncao,04,04123,ADMINISTRAÇÃO,ADMINISTRAÇÃO FINANCEIRA,4.8095
+3203908,Nova Venécia,Município,2026,subfuncao,04,04331,ADMINISTRAÇÃO,PROTEÇÃO E BENEFÍCIOS AO TRABALHADOR,3.2049
+3203908,Nova Venécia,Município,2026,subfuncao,04,04122,ADMINISTRAÇÃO,ADMINISTRAÇÃO GERAL,39.451
+3203908,Nova Venécia,Município,2026,funcao_completa,10,,SAÚDE,,74.649
+3203908,Nova Venécia,Município,2026,subfuncao,10,10122,SAÚDE,ADMINISTRAÇÃO GERAL,44.3742
+3203908,Nova Venécia,Município,2026,subfuncao,10,10304,SAÚDE,VIGILÂNCIA SANITÁRIA,1.7195
+3203908,Nova Venécia,Município,2026,subfuncao,10,10305,SAÚDE,VIGILÂNCIA EPIDEMIOLÓGICA,1.3554
+3203908,Nova Venécia,Município,2026,subfuncao,10,10301,SAÚDE,ATENÇÃO BÁSICA,11.9438
+3203908,Nova Venécia,Município,2026,subfuncao,10,10306,SAÚDE,ALIMENTAÇÃO E NUTRIÇÃO,0.0371
+3203908,Nova Venécia,Município,2026,subfuncao,10,10302,SAÚDE,ASSISTÊNCIA HOSPITALAR E AMBULATORIAL,13.7659
+3203908,Nova Venécia,Município,2026,subfuncao,10,10303,SAÚDE,SUPORTE PROFILÁTICO E TERAPÊUTICO,1.4532
+3203908,Nova Venécia,Município,2026,funcao_completa,18,,GESTÃO AMBIENTAL,,2.5802
+3203908,Nova Venécia,Município,2026,subfuncao,18,18541,GESTÃO AMBIENTAL,PRESERVAÇÃO E CONSERVAÇÃO AMBIENTAL,0.5202
+3203908,Nova Venécia,Município,2026,subfuncao,18,18542,GESTÃO AMBIENTAL,CONTROLE AMBIENTAL,2.06
+3203908,Nova Venécia,Município,2026,funcao_completa,17,,SANEAMENTO,,0.1396
+3203908,Nova Venécia,Município,2026,subfuncao,17,17512,SANEAMENTO,SANEAMENTO BÁSICO URBANO,0.1396
+3203908,Nova Venécia,Município,2026,funcao_completa,13,,CULTURA,,5.7235
+3203908,Nova Venécia,Município,2026,subfuncao,13,13392,CULTURA,DIFUSÃO CULTURAL,5.7068
+3203908,Nova Venécia,Município,2026,subfuncao,13,13391,CULTURA,"PATRIMÔNIO HISTÓRICO, ARTÍSTICO E ARQUEOLÓGICO",0.0166
+3203908,Nova Venécia,Município,2026,funcao_completa,06,,SEGURANÇA PÚBLICA,,0.2922
+3203908,Nova Venécia,Município,2026,subfuncao,06,06183,SEGURANÇA PÚBLICA,INFORMAÇÃO E INTELIGÊNCIA,0.095
+3203908,Nova Venécia,Município,2026,subfuncao,06,06182,SEGURANÇA PÚBLICA,DEFESA CIVIL,0.1972
+3203908,Nova Venécia,Município,2026,funcao_completa,19,,CIÊNCIA E TECNOLOGIA,,0.0101
+3203908,Nova Venécia,Município,2026,subfuncao,19,19571,CIÊNCIA E TECNOLOGIA,DESENVOLVIMENTO CIENTÍFICO,0.0101
+3203908,Nova Venécia,Município,2026,funcao_completa,15,,URBANISMO,,20.7862
+3203908,Nova Venécia,Município,2026,subfuncao,15,15452,URBANISMO,SERVIÇOS URBANOS,9.5657
+3203908,Nova Venécia,Município,2026,subfuncao,15,15451,URBANISMO,INFRA-ESTRUTURA URBANA,11.2206
+3203908,Nova Venécia,Município,2026,funcao_completa,01,,LEGISLATIVA,,7.5644
+3203908,Nova Venécia,Município,2026,subfuncao,01,01031,LEGISLATIVA,AÇÃO LEGISLATIVA,7.1234
+3203908,Nova Venécia,Município,2026,subfuncao,01,01122,LEGISLATIVA,ADMINISTRAÇÃO GERAL,0.4409
+3203908,Nova Venécia,Município,2026,funcao_completa,26,,TRANSPORTE,,10.0411
+3203908,Nova Venécia,Município,2026,subfuncao,26,26782,TRANSPORTE,TRANSPORTE RODOVIÁRIO,10.0411
+3203908,Nova Venécia,Município,2026,funcao_completa,23,,COMÉRCIO E SERVIÇOS,,5.1865
+3203908,Nova Venécia,Município,2026,subfuncao,23,23691,COMÉRCIO E SERVIÇOS,PROMOÇÃO COMERCIAL,3.1772
+3203908,Nova Venécia,Município,2026,subfuncao,23,23692,COMÉRCIO E SERVIÇOS,COMERCIALIZAÇÃO,2.0093
+3203908,Nova Venécia,Município,2026,funcao_completa,27,,DESPORTO E LAZER,,0.7071
+3203908,Nova Venécia,Município,2026,subfuncao,27,27813,DESPORTO E LAZER,LAZER,0.568
+3203908,Nova Venécia,Município,2026,subfuncao,27,27812,DESPORTO E LAZER,DESPORTO COMUNITÁRIO,0.1391
+3203908,Nova Venécia,Município,2026,funcao_completa,12,,EDUCAÇÃO,,87.9186
+3203908,Nova Venécia,Município,2026,subfuncao,12,12122,EDUCAÇÃO,ADMINISTRAÇÃO GERAL,7.216
+3203908,Nova Venécia,Município,2026,subfuncao,12,12367,EDUCAÇÃO,EDUCAÇÃO ESPECIAL,6.6809
+3203908,Nova Venécia,Município,2026,subfuncao,12,12306,EDUCAÇÃO,ALIMENTAÇÃO E NUTRIÇÃO,4.0013
+3203908,Nova Venécia,Município,2026,subfuncao,12,12365,EDUCAÇÃO,EDUCAÇÃO INFANTIL,22.9365
+3203908,Nova Venécia,Município,2026,subfuncao,12,12361,EDUCAÇÃO,ENSINO FUNDAMENTAL,47.0765
+3203908,Nova Venécia,Município,2026,subfuncao,12,12366,EDUCAÇÃO,EDUCAÇÃO DE JOVENS E ADULTOS,0.0004
+3203908,Nova Venécia,Município,2026,subfuncao,12,12128,EDUCAÇÃO,FORMAÇÃO DE RECURSOS HUMANOS,0.007
 3204005,Pancas,Município,2019,funcao_destaque,,,Educação,,18.0111
 3204005,Pancas,Município,2019,funcao_destaque,,,Administração,,14.7523
 3204005,Pancas,Município,2019,funcao_destaque,,,Saúde,,14.3807
@@ -32167,6 +32281,50 @@
 3204955,São Roque do Canaã,Município,2026,funcao_destaque,,,Administração,,6.7014
 3204955,São Roque do Canaã,Município,2026,funcao_destaque,,,Comércio E Serviços,,6.5075
 3204955,São Roque do Canaã,Município,2026,funcao_destaque,,,Outras Despesas,,19.2788
+3204955,São Roque do Canaã,Município,2026,funcao_completa,28,,ENCARGOS ESPECIAIS,,4.2911
+3204955,São Roque do Canaã,Município,2026,subfuncao,28,28843,ENCARGOS ESPECIAIS,SERVIÇO DA DÍVIDA INTERNA,4.2911
+3204955,São Roque do Canaã,Município,2026,funcao_completa,08,,ASSISTÊNCIA SOCIAL,,3.2955
+3204955,São Roque do Canaã,Município,2026,subfuncao,08,08122,ASSISTÊNCIA SOCIAL,ADMINISTRAÇÃO GERAL,1.0585
+3204955,São Roque do Canaã,Município,2026,subfuncao,08,08242,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA À PESSOA COM DEFICIÊNCIA,0.3973
+3204955,São Roque do Canaã,Município,2026,subfuncao,08,08244,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA COMUNITÁRIA,1.3122
+3204955,São Roque do Canaã,Município,2026,subfuncao,08,08243,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA À CRIANÇA E AO ADOLESCENTE,0.5275
+3204955,São Roque do Canaã,Município,2026,funcao_completa,20,,AGRICULTURA,,6.0681
+3204955,São Roque do Canaã,Município,2026,subfuncao,20,20608,AGRICULTURA,PROMOÇÃO DA PRODUÇÃO AGROPECUÁRIA,5.823
+3204955,São Roque do Canaã,Município,2026,subfuncao,20,20544,AGRICULTURA,RECURSOS HÍDRICOS,0.2451
+3204955,São Roque do Canaã,Município,2026,funcao_completa,04,,ADMINISTRAÇÃO,,6.7014
+3204955,São Roque do Canaã,Município,2026,subfuncao,04,04123,ADMINISTRAÇÃO,ADMINISTRAÇÃO FINANCEIRA,0.962
+3204955,São Roque do Canaã,Município,2026,subfuncao,04,04122,ADMINISTRAÇÃO,ADMINISTRAÇÃO GERAL,5.4213
+3204955,São Roque do Canaã,Município,2026,subfuncao,04,04129,ADMINISTRAÇÃO,ADMINISTRAÇÃO DE RECEITAS,0.3181
+3204955,São Roque do Canaã,Município,2026,funcao_completa,10,,SAÚDE,,22.4964
+3204955,São Roque do Canaã,Município,2026,subfuncao,10,10122,SAÚDE,ADMINISTRAÇÃO GERAL,3.8238
+3204955,São Roque do Canaã,Município,2026,subfuncao,10,10304,SAÚDE,VIGILÂNCIA SANITÁRIA,0.2896
+3204955,São Roque do Canaã,Município,2026,subfuncao,10,10305,SAÚDE,VIGILÂNCIA EPIDEMIOLÓGICA,0.2766
+3204955,São Roque do Canaã,Município,2026,subfuncao,10,10301,SAÚDE,ATENÇÃO BÁSICA,9.2917
+3204955,São Roque do Canaã,Município,2026,subfuncao,10,10302,SAÚDE,ASSISTÊNCIA HOSPITALAR E AMBULATORIAL,8.445
+3204955,São Roque do Canaã,Município,2026,subfuncao,10,10303,SAÚDE,SUPORTE PROFILÁTICO E TERAPÊUTICO,0.3697
+3204955,São Roque do Canaã,Município,2026,funcao_completa,18,,GESTÃO AMBIENTAL,,0.4887
+3204955,São Roque do Canaã,Município,2026,subfuncao,18,18541,GESTÃO AMBIENTAL,PRESERVAÇÃO E CONSERVAÇÃO AMBIENTAL,0.4887
+3204955,São Roque do Canaã,Município,2026,funcao_completa,13,,CULTURA,,1.508
+3204955,São Roque do Canaã,Município,2026,subfuncao,13,13392,CULTURA,DIFUSÃO CULTURAL,1.508
+3204955,São Roque do Canaã,Município,2026,funcao_completa,06,,SEGURANÇA PÚBLICA,,0.0089
+3204955,São Roque do Canaã,Município,2026,subfuncao,06,06182,SEGURANÇA PÚBLICA,DEFESA CIVIL,0.0089
+3204955,São Roque do Canaã,Município,2026,funcao_completa,15,,URBANISMO,,14.9898
+3204955,São Roque do Canaã,Município,2026,subfuncao,15,15452,URBANISMO,SERVIÇOS URBANOS,4.8041
+3204955,São Roque do Canaã,Município,2026,subfuncao,15,15451,URBANISMO,INFRA-ESTRUTURA URBANA,10.1857
+3204955,São Roque do Canaã,Município,2026,funcao_completa,01,,LEGISLATIVA,,1.9219
+3204955,São Roque do Canaã,Município,2026,subfuncao,01,01031,LEGISLATIVA,AÇÃO LEGISLATIVA,1.9219
+3204955,São Roque do Canaã,Município,2026,funcao_completa,23,,COMÉRCIO E SERVIÇOS,,6.5075
+3204955,São Roque do Canaã,Município,2026,subfuncao,23,23695,COMÉRCIO E SERVIÇOS,TURISMO,6.5075
+3204955,São Roque do Canaã,Município,2026,funcao_completa,27,,DESPORTO E LAZER,,1.6966
+3204955,São Roque do Canaã,Município,2026,subfuncao,27,27812,DESPORTO E LAZER,DESPORTO COMUNITÁRIO,1.6966
+3204955,São Roque do Canaã,Município,2026,funcao_completa,12,,EDUCAÇÃO,,26.0188
+3204955,São Roque do Canaã,Município,2026,subfuncao,12,12122,EDUCAÇÃO,ADMINISTRAÇÃO GERAL,1.7912
+3204955,São Roque do Canaã,Município,2026,subfuncao,12,12364,EDUCAÇÃO,ENSINO SUPERIOR,0.1848
+3204955,São Roque do Canaã,Município,2026,subfuncao,12,12367,EDUCAÇÃO,EDUCAÇÃO ESPECIAL,0.7351
+3204955,São Roque do Canaã,Município,2026,subfuncao,12,12782,EDUCAÇÃO,TRANSPORTE RODOVIÁRIO,1.3667
+3204955,São Roque do Canaã,Município,2026,subfuncao,12,12306,EDUCAÇÃO,ALIMENTAÇÃO E NUTRIÇÃO,0.9871
+3204955,São Roque do Canaã,Município,2026,subfuncao,12,12365,EDUCAÇÃO,EDUCAÇÃO INFANTIL,4.2369
+3204955,São Roque do Canaã,Município,2026,subfuncao,12,12361,EDUCAÇÃO,ENSINO FUNDAMENTAL,16.717
 3205002,Serra,Município,2019,funcao_destaque,,,Educação,,419.0764
 3205002,Serra,Município,2019,funcao_destaque,,,Saúde,,267.4305
 3205002,Serra,Município,2019,funcao_destaque,,,Urbanismo,,230.5309
