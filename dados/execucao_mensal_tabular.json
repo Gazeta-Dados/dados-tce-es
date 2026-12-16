@@ -1692,6 +1692,24 @@
     "despesa_capital_mensal_mi": 1.4188
   },
   {
+    "codigo_ibge": "3200102",
+    "ente": "Afonso Cláudio",
+    "tipo": "Município",
+    "ano": 2026,
+    "mes_num": 11,
+    "mes": "Nov",
+    "competencia": "Nov/2026",
+    "receita_prevista_mensal_mi": null,
+    "receita_realizada_mensal_mi": null,
+    "receita_prevista_acumulada_mi": null,
+    "receita_realizada_acumulada_mi": null,
+    "despesa_empenhada_mensal_mi": 13.1458,
+    "despesa_liquidada_mensal_mi": 17.201,
+    "despesa_paga_mensal_mi": 16.7889,
+    "despesa_corrente_mensal_mi": 13.4038,
+    "despesa_capital_mensal_mi": 3.7972
+  },
+  {
     "codigo_ibge": "3200169",
     "ente": "Água Doce do Norte",
     "tipo": "Município",
@@ -40608,6 +40626,24 @@
     "despesa_capital_mensal_mi": 0.4755
   },
   {
+    "codigo_ibge": "3202009",
+    "ente": "Dores do Rio Preto",
+    "tipo": "Município",
+    "ano": 2026,
+    "mes_num": 11,
+    "mes": "Nov",
+    "competencia": "Nov/2026",
+    "receita_prevista_mensal_mi": null,
+    "receita_realizada_mensal_mi": null,
+    "receita_prevista_acumulada_mi": null,
+    "receita_realizada_acumulada_mi": null,
+    "despesa_empenhada_mensal_mi": 4.3225,
+    "despesa_liquidada_mensal_mi": 7.2273,
+    "despesa_paga_mensal_mi": 7.364,
+    "despesa_corrente_mensal_mi": 5.2773,
+    "despesa_capital_mensal_mi": 1.95
+  },
+  {
     "codigo_ibge": "3202108",
     "ente": "Ecoporanga",
     "tipo": "Município",
@@ -55852,6 +55888,24 @@
     "despesa_paga_mensal_mi": 9.0753,
     "despesa_corrente_mensal_mi": 7.4063,
     "despesa_capital_mensal_mi": 1.6548
+  },
+  {
+    "codigo_ibge": "3202553",
+    "ente": "Ibitirama",
+    "tipo": "Município",
+    "ano": 2026,
+    "mes_num": 11,
+    "mes": "Nov",
+    "competencia": "Nov/2026",
+    "receita_prevista_mensal_mi": null,
+    "receita_realizada_mensal_mi": null,
+    "receita_prevista_acumulada_mi": null,
+    "receita_realizada_acumulada_mi": null,
+    "despesa_empenhada_mensal_mi": 7.4786,
+    "despesa_liquidada_mensal_mi": 8.5722,
+    "despesa_paga_mensal_mi": 8.5001,
+    "despesa_corrente_mensal_mi": 8.1441,
+    "despesa_capital_mensal_mi": 0.428
   },
   {
     "codigo_ibge": "3202603",
@@ -77850,6 +77904,24 @@
     "despesa_capital_mensal_mi": 5.4601
   },
   {
+    "codigo_ibge": "3203320",
+    "ente": "Marataízes",
+    "tipo": "Município",
+    "ano": 2026,
+    "mes_num": 11,
+    "mes": "Nov",
+    "competencia": "Nov/2026",
+    "receita_prevista_mensal_mi": null,
+    "receita_realizada_mensal_mi": null,
+    "receita_prevista_acumulada_mi": null,
+    "receita_realizada_acumulada_mi": null,
+    "despesa_empenhada_mensal_mi": 33.6806,
+    "despesa_liquidada_mensal_mi": 49.942,
+    "despesa_paga_mensal_mi": 46.4495,
+    "despesa_corrente_mensal_mi": 45.0614,
+    "despesa_capital_mensal_mi": 4.8806
+  },
+  {
     "codigo_ibge": "3203346",
     "ente": "Marechal Floriano",
     "tipo": "Município",
@@ -96462,6 +96534,24 @@
     "despesa_capital_mensal_mi": 2.1749
   },
   {
+    "codigo_ibge": "3204104",
+    "ente": "Pinheiros",
+    "tipo": "Município",
+    "ano": 2026,
+    "mes_num": 11,
+    "mes": "Nov",
+    "competencia": "Nov/2026",
+    "receita_prevista_mensal_mi": null,
+    "receita_realizada_mensal_mi": null,
+    "receita_prevista_acumulada_mi": null,
+    "receita_realizada_acumulada_mi": null,
+    "despesa_empenhada_mensal_mi": 12.7495,
+    "despesa_liquidada_mensal_mi": 15.2531,
+    "despesa_paga_mensal_mi": 14.9357,
+    "despesa_corrente_mensal_mi": 12.4729,
+    "despesa_capital_mensal_mi": 2.7802
+  },
+  {
     "codigo_ibge": "3204203",
     "ente": "Piúma",
     "tipo": "Município",
@@ -99844,6 +99934,24 @@
     "despesa_paga_mensal_mi": 4.7396,
     "despesa_corrente_mensal_mi": 4.3564,
     "despesa_capital_mensal_mi": 0.5334
+  },
+  {
+    "codigo_ibge": "3204252",
+    "ente": "Ponto Belo",
+    "tipo": "Município",
+    "ano": 2026,
+    "mes_num": 11,
+    "mes": "Nov",
+    "competencia": "Nov/2026",
+    "receita_prevista_mensal_mi": null,
+    "receita_realizada_mensal_mi": null,
+    "receita_prevista_acumulada_mi": null,
+    "receita_realizada_acumulada_mi": null,
+    "despesa_empenhada_mensal_mi": 5.8092,
+    "despesa_liquidada_mensal_mi": 5.8253,
+    "despesa_paga_mensal_mi": 6.0526,
+    "despesa_corrente_mensal_mi": 5.2339,
+    "despesa_capital_mensal_mi": 0.5913
   },
   {
     "codigo_ibge": "3204302",
@@ -125224,6 +125332,24 @@
     "despesa_paga_mensal_mi": 15.6977,
     "despesa_corrente_mensal_mi": 12.1732,
     "despesa_capital_mensal_mi": 3.9364
+  },
+  {
+    "codigo_ibge": "3205069",
+    "ente": "Venda Nova do Imigrante",
+    "tipo": "Município",
+    "ano": 2026,
+    "mes_num": 11,
+    "mes": "Nov",
+    "competencia": "Nov/2026",
+    "receita_prevista_mensal_mi": null,
+    "receita_realizada_mensal_mi": null,
+    "receita_prevista_acumulada_mi": null,
+    "receita_realizada_acumulada_mi": null,
+    "despesa_empenhada_mensal_mi": 20.4282,
+    "despesa_liquidada_mensal_mi": 21.4021,
+    "despesa_paga_mensal_mi": 21.9221,
+    "despesa_corrente_mensal_mi": 12.8966,
+    "despesa_capital_mensal_mi": 8.5055
   },
   {
     "codigo_ibge": "3205101",

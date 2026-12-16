@@ -4917,7 +4917,7 @@
     "codigo_subfuncao": "",
     "funcao": "Educação",
     "subfuncao": "",
-    "valor_liquidado_mi": 55.0196
+    "valor_liquidado_mi": 61.2758
   },
   {
     "codigo_ibge": "3200102",
@@ -4929,7 +4929,7 @@
     "codigo_subfuncao": "",
     "funcao": "Saúde",
     "subfuncao": "",
-    "valor_liquidado_mi": 40.3127
+    "valor_liquidado_mi": 44.0405
   },
   {
     "codigo_ibge": "3200102",
@@ -4941,7 +4941,7 @@
     "codigo_subfuncao": "",
     "funcao": "Urbanismo",
     "subfuncao": "",
-    "valor_liquidado_mi": 17.1808
+    "valor_liquidado_mi": 20.3695
   },
   {
     "codigo_ibge": "3200102",
@@ -4953,7 +4953,7 @@
     "codigo_subfuncao": "",
     "funcao": "Administração",
     "subfuncao": "",
-    "valor_liquidado_mi": 16.3013
+    "valor_liquidado_mi": 18.1616
   },
   {
     "codigo_ibge": "3200102",
@@ -4965,7 +4965,7 @@
     "codigo_subfuncao": "",
     "funcao": "Assistência Social",
     "subfuncao": "",
-    "valor_liquidado_mi": 8.338
+    "valor_liquidado_mi": 9.3682
   },
   {
     "codigo_ibge": "3200102",
@@ -4977,7 +4977,7 @@
     "codigo_subfuncao": "",
     "funcao": "Outras Despesas",
     "subfuncao": "",
-    "valor_liquidado_mi": 12.7915
+    "valor_liquidado_mi": 13.9294
   },
   {
     "codigo_ibge": "3200102",
@@ -4989,7 +4989,7 @@
     "codigo_subfuncao": "",
     "funcao": "ENCARGOS ESPECIAIS",
     "subfuncao": "",
-    "valor_liquidado_mi": 1.7014
+    "valor_liquidado_mi": 1.8564
   },
   {
     "codigo_ibge": "3200102",
@@ -5001,7 +5001,7 @@
     "codigo_subfuncao": "28846",
     "funcao": "ENCARGOS ESPECIAIS",
     "subfuncao": "OUTROS ENCARGOS ESPECIAIS",
-    "valor_liquidado_mi": 1.7014
+    "valor_liquidado_mi": 1.8564
   },
   {
     "codigo_ibge": "3200102",
@@ -5013,7 +5013,7 @@
     "codigo_subfuncao": "",
     "funcao": "ASSISTÊNCIA SOCIAL",
     "subfuncao": "",
-    "valor_liquidado_mi": 8.338
+    "valor_liquidado_mi": 9.3682
   },
   {
     "codigo_ibge": "3200102",
@@ -5025,7 +5025,7 @@
     "codigo_subfuncao": "08246",
     "funcao": "ASSISTÊNCIA SOCIAL",
     "subfuncao": "SEGURANÇA DE RENDA",
-    "valor_liquidado_mi": 0.0181
+    "valor_liquidado_mi": 0.0262
   },
   {
     "codigo_ibge": "3200102",
@@ -5037,7 +5037,7 @@
     "codigo_subfuncao": "08245",
     "funcao": "ASSISTÊNCIA SOCIAL",
     "subfuncao": "SERVIÇOS SOCIOASSISTENCIAIS",
-    "valor_liquidado_mi": 1.7636
+    "valor_liquidado_mi": 2.1033
   },
   {
     "codigo_ibge": "3200102",
@@ -5049,7 +5049,7 @@
     "codigo_subfuncao": "08244",
     "funcao": "ASSISTÊNCIA SOCIAL",
     "subfuncao": "ASSISTÊNCIA COMUNITÁRIA",
-    "valor_liquidado_mi": 6.2151
+    "valor_liquidado_mi": 6.8826
   },
   {
     "codigo_ibge": "3200102",
@@ -5061,7 +5061,7 @@
     "codigo_subfuncao": "08243",
     "funcao": "ASSISTÊNCIA SOCIAL",
     "subfuncao": "ASSISTÊNCIA À CRIANÇA E AO ADOLESCENTE",
-    "valor_liquidado_mi": 0.1713
+    "valor_liquidado_mi": 0.1861
   },
   {
     "codigo_ibge": "3200102",
@@ -5085,7 +5085,7 @@
     "codigo_subfuncao": "",
     "funcao": "AGRICULTURA",
     "subfuncao": "",
-    "valor_liquidado_mi": 2.0816
+    "valor_liquidado_mi": 2.2167
   },
   {
     "codigo_ibge": "3200102",
@@ -5097,7 +5097,7 @@
     "codigo_subfuncao": "20605",
     "funcao": "AGRICULTURA",
     "subfuncao": "ABASTECIMENTO",
-    "valor_liquidado_mi": 0.005
+    "valor_liquidado_mi": 0.041
   },
   {
     "codigo_ibge": "3200102",
@@ -5109,7 +5109,7 @@
     "codigo_subfuncao": "20122",
     "funcao": "AGRICULTURA",
     "subfuncao": "ADMINISTRAÇÃO GERAL",
-    "valor_liquidado_mi": 2.0766
+    "valor_liquidado_mi": 2.1757
   },
   {
     "codigo_ibge": "3200102",
@@ -5145,7 +5145,7 @@
     "codigo_subfuncao": "",
     "funcao": "ADMINISTRAÇÃO",
     "subfuncao": "",
-    "valor_liquidado_mi": 16.3013
+    "valor_liquidado_mi": 18.1616
   },
   {
     "codigo_ibge": "3200102",
@@ -5157,7 +5157,7 @@
     "codigo_subfuncao": "04123",
     "funcao": "ADMINISTRAÇÃO",
     "subfuncao": "ADMINISTRAÇÃO FINANCEIRA",
-    "valor_liquidado_mi": 2.5091
+    "valor_liquidado_mi": 2.7459
   },
   {
     "codigo_ibge": "3200102",
@@ -5169,7 +5169,7 @@
     "codigo_subfuncao": "04126",
     "funcao": "ADMINISTRAÇÃO",
     "subfuncao": "TECNOLOGIA DA INFORMAÇÃO",
-    "valor_liquidado_mi": 0.452
+    "valor_liquidado_mi": 0.5091
   },
   {
     "codigo_ibge": "3200102",
@@ -5181,7 +5181,7 @@
     "codigo_subfuncao": "04124",
     "funcao": "ADMINISTRAÇÃO",
     "subfuncao": "CONTROLE INTERNO",
-    "valor_liquidado_mi": 0.4389
+    "valor_liquidado_mi": 0.4881
   },
   {
     "codigo_ibge": "3200102",
@@ -5193,7 +5193,7 @@
     "codigo_subfuncao": "04122",
     "funcao": "ADMINISTRAÇÃO",
     "subfuncao": "ADMINISTRAÇÃO GERAL",
-    "valor_liquidado_mi": 12.5699
+    "valor_liquidado_mi": 14.0872
   },
   {
     "codigo_ibge": "3200102",
@@ -5217,7 +5217,7 @@
     "codigo_subfuncao": "",
     "funcao": "SAÚDE",
     "subfuncao": "",
-    "valor_liquidado_mi": 40.3127
+    "valor_liquidado_mi": 44.0405
   },
   {
     "codigo_ibge": "3200102",
@@ -5229,7 +5229,7 @@
     "codigo_subfuncao": "10122",
     "funcao": "SAÚDE",
     "subfuncao": "ADMINISTRAÇÃO GERAL",
-    "valor_liquidado_mi": 8.7207
+    "valor_liquidado_mi": 9.2229
   },
   {
     "codigo_ibge": "3200102",
@@ -5241,7 +5241,7 @@
     "codigo_subfuncao": "10304",
     "funcao": "SAÚDE",
     "subfuncao": "VIGILÂNCIA SANITÁRIA",
-    "valor_liquidado_mi": 0.5189
+    "valor_liquidado_mi": 0.5709
   },
   {
     "codigo_ibge": "3200102",
@@ -5253,7 +5253,7 @@
     "codigo_subfuncao": "10305",
     "funcao": "SAÚDE",
     "subfuncao": "VIGILÂNCIA EPIDEMIOLÓGICA",
-    "valor_liquidado_mi": 1.0421
+    "valor_liquidado_mi": 1.1471
   },
   {
     "codigo_ibge": "3200102",
@@ -5265,7 +5265,7 @@
     "codigo_subfuncao": "10301",
     "funcao": "SAÚDE",
     "subfuncao": "ATENÇÃO BÁSICA",
-    "valor_liquidado_mi": 13.5208
+    "valor_liquidado_mi": 14.9385
   },
   {
     "codigo_ibge": "3200102",
@@ -5277,7 +5277,7 @@
     "codigo_subfuncao": "10302",
     "funcao": "SAÚDE",
     "subfuncao": "ASSISTÊNCIA HOSPITALAR E AMBULATORIAL",
-    "valor_liquidado_mi": 15.9637
+    "valor_liquidado_mi": 17.5414
   },
   {
     "codigo_ibge": "3200102",
@@ -5289,7 +5289,7 @@
     "codigo_subfuncao": "10303",
     "funcao": "SAÚDE",
     "subfuncao": "SUPORTE PROFILÁTICO E TERAPÊUTICO",
-    "valor_liquidado_mi": 0.5465
+    "valor_liquidado_mi": 0.6197
   },
   {
     "codigo_ibge": "3200102",
@@ -5301,7 +5301,7 @@
     "codigo_subfuncao": "",
     "funcao": "GESTÃO AMBIENTAL",
     "subfuncao": "",
-    "valor_liquidado_mi": 0.9464
+    "valor_liquidado_mi": 1.0501
   },
   {
     "codigo_ibge": "3200102",
@@ -5313,7 +5313,7 @@
     "codigo_subfuncao": "18541",
     "funcao": "GESTÃO AMBIENTAL",
     "subfuncao": "PRESERVAÇÃO E CONSERVAÇÃO AMBIENTAL",
-    "valor_liquidado_mi": 0.9464
+    "valor_liquidado_mi": 1.0501
   },
   {
     "codigo_ibge": "3200102",
@@ -5325,7 +5325,7 @@
     "codigo_subfuncao": "",
     "funcao": "SANEAMENTO",
     "subfuncao": "",
-    "valor_liquidado_mi": 0.2581
+    "valor_liquidado_mi": 0.3533
   },
   {
     "codigo_ibge": "3200102",
@@ -5337,7 +5337,7 @@
     "codigo_subfuncao": "17512",
     "funcao": "SANEAMENTO",
     "subfuncao": "SANEAMENTO BÁSICO URBANO",
-    "valor_liquidado_mi": 0.2581
+    "valor_liquidado_mi": 0.3533
   },
   {
     "codigo_ibge": "3200102",
@@ -5349,7 +5349,7 @@
     "codigo_subfuncao": "",
     "funcao": "SEGURANÇA PÚBLICA",
     "subfuncao": "",
-    "valor_liquidado_mi": 0.07
+    "valor_liquidado_mi": 0.076
   },
   {
     "codigo_ibge": "3200102",
@@ -5361,7 +5361,7 @@
     "codigo_subfuncao": "06182",
     "funcao": "SEGURANÇA PÚBLICA",
     "subfuncao": "DEFESA CIVIL",
-    "valor_liquidado_mi": 0.07
+    "valor_liquidado_mi": 0.076
   },
   {
     "codigo_ibge": "3200102",
@@ -5397,7 +5397,7 @@
     "codigo_subfuncao": "",
     "funcao": "URBANISMO",
     "subfuncao": "",
-    "valor_liquidado_mi": 17.1808
+    "valor_liquidado_mi": 20.3695
   },
   {
     "codigo_ibge": "3200102",
@@ -5409,7 +5409,7 @@
     "codigo_subfuncao": "15122",
     "funcao": "URBANISMO",
     "subfuncao": "ADMINISTRAÇÃO GERAL",
-    "valor_liquidado_mi": 11.7438
+    "valor_liquidado_mi": 12.6225
   },
   {
     "codigo_ibge": "3200102",
@@ -5421,7 +5421,7 @@
     "codigo_subfuncao": "15451",
     "funcao": "URBANISMO",
     "subfuncao": "INFRA-ESTRUTURA URBANA",
-    "valor_liquidado_mi": 5.437
+    "valor_liquidado_mi": 7.747
   },
   {
     "codigo_ibge": "3200102",
@@ -5433,7 +5433,7 @@
     "codigo_subfuncao": "",
     "funcao": "LEGISLATIVA",
     "subfuncao": "",
-    "valor_liquidado_mi": 6.09
+    "valor_liquidado_mi": 6.5922
   },
   {
     "codigo_ibge": "3200102",
@@ -5445,7 +5445,7 @@
     "codigo_subfuncao": "01031",
     "funcao": "LEGISLATIVA",
     "subfuncao": "AÇÃO LEGISLATIVA",
-    "valor_liquidado_mi": 6.09
+    "valor_liquidado_mi": 6.5922
   },
   {
     "codigo_ibge": "3200102",
@@ -5457,7 +5457,7 @@
     "codigo_subfuncao": "",
     "funcao": "DESPORTO E LAZER",
     "subfuncao": "",
-    "valor_liquidado_mi": 1.2175
+    "valor_liquidado_mi": 1.3581
   },
   {
     "codigo_ibge": "3200102",
@@ -5469,7 +5469,7 @@
     "codigo_subfuncao": "27122",
     "funcao": "DESPORTO E LAZER",
     "subfuncao": "ADMINISTRAÇÃO GERAL",
-    "valor_liquidado_mi": 0.6597
+    "valor_liquidado_mi": 0.723
   },
   {
     "codigo_ibge": "3200102",
@@ -5481,7 +5481,7 @@
     "codigo_subfuncao": "27812",
     "funcao": "DESPORTO E LAZER",
     "subfuncao": "DESPORTO COMUNITÁRIO",
-    "valor_liquidado_mi": 0.5578
+    "valor_liquidado_mi": 0.6351
   },
   {
     "codigo_ibge": "3200102",
@@ -5493,7 +5493,7 @@
     "codigo_subfuncao": "",
     "funcao": "EDUCAÇÃO",
     "subfuncao": "",
-    "valor_liquidado_mi": 55.0196
+    "valor_liquidado_mi": 61.2758
   },
   {
     "codigo_ibge": "3200102",
@@ -5505,7 +5505,7 @@
     "codigo_subfuncao": "12122",
     "funcao": "EDUCAÇÃO",
     "subfuncao": "ADMINISTRAÇÃO GERAL",
-    "valor_liquidado_mi": 4.5222
+    "valor_liquidado_mi": 4.9391
   },
   {
     "codigo_ibge": "3200102",
@@ -5517,7 +5517,7 @@
     "codigo_subfuncao": "12364",
     "funcao": "EDUCAÇÃO",
     "subfuncao": "ENSINO SUPERIOR",
-    "valor_liquidado_mi": 0.1003
+    "valor_liquidado_mi": 0.1091
   },
   {
     "codigo_ibge": "3200102",
@@ -5529,7 +5529,7 @@
     "codigo_subfuncao": "12367",
     "funcao": "EDUCAÇÃO",
     "subfuncao": "EDUCAÇÃO ESPECIAL",
-    "valor_liquidado_mi": 0.1205
+    "valor_liquidado_mi": 0.1976
   },
   {
     "codigo_ibge": "3200102",
@@ -5541,7 +5541,7 @@
     "codigo_subfuncao": "12362",
     "funcao": "EDUCAÇÃO",
     "subfuncao": "ENSINO MÉDIO",
-    "valor_liquidado_mi": 1.2389
+    "valor_liquidado_mi": 1.394
   },
   {
     "codigo_ibge": "3200102",
@@ -5553,7 +5553,7 @@
     "codigo_subfuncao": "12365",
     "funcao": "EDUCAÇÃO",
     "subfuncao": "EDUCAÇÃO INFANTIL",
-    "valor_liquidado_mi": 18.6147
+    "valor_liquidado_mi": 20.6517
   },
   {
     "codigo_ibge": "3200102",
@@ -5565,7 +5565,7 @@
     "codigo_subfuncao": "12361",
     "funcao": "EDUCAÇÃO",
     "subfuncao": "ENSINO FUNDAMENTAL",
-    "valor_liquidado_mi": 30.423
+    "valor_liquidado_mi": 33.9843
   },
   {
     "codigo_ibge": "3200169",
@@ -132861,7 +132861,7 @@
     "codigo_subfuncao": "",
     "funcao": "Educação",
     "subfuncao": "",
-    "valor_liquidado_mi": 17.0399
+    "valor_liquidado_mi": 18.5134
   },
   {
     "codigo_ibge": "3202009",
@@ -132873,7 +132873,7 @@
     "codigo_subfuncao": "",
     "funcao": "Saúde",
     "subfuncao": "",
-    "valor_liquidado_mi": 12.9172
+    "valor_liquidado_mi": 14.4709
   },
   {
     "codigo_ibge": "3202009",
@@ -132885,7 +132885,7 @@
     "codigo_subfuncao": "",
     "funcao": "Urbanismo",
     "subfuncao": "",
-    "valor_liquidado_mi": 7.5566
+    "valor_liquidado_mi": 8.6827
   },
   {
     "codigo_ibge": "3202009",
@@ -132897,7 +132897,7 @@
     "codigo_subfuncao": "",
     "funcao": "Administração",
     "subfuncao": "",
-    "valor_liquidado_mi": 5.572
+    "valor_liquidado_mi": 6.088
   },
   {
     "codigo_ibge": "3202009",
@@ -132909,7 +132909,7 @@
     "codigo_subfuncao": "",
     "funcao": "Cultura",
     "subfuncao": "",
-    "valor_liquidado_mi": 4.7733
+    "valor_liquidado_mi": 5.0408
   },
   {
     "codigo_ibge": "3202009",
@@ -132921,7 +132921,7 @@
     "codigo_subfuncao": "",
     "funcao": "Outras Despesas",
     "subfuncao": "",
-    "valor_liquidado_mi": 14.3156
+    "valor_liquidado_mi": 16.6062
   },
   {
     "codigo_ibge": "3202009",
@@ -132933,7 +132933,7 @@
     "codigo_subfuncao": "",
     "funcao": "PREVIDÊNCIA SOCIAL",
     "subfuncao": "",
-    "valor_liquidado_mi": 3.5494
+    "valor_liquidado_mi": 3.9071
   },
   {
     "codigo_ibge": "3202009",
@@ -132945,7 +132945,7 @@
     "codigo_subfuncao": "09272",
     "funcao": "PREVIDÊNCIA SOCIAL",
     "subfuncao": "PREVIDÊNCIA DO REGIME ESTATUTÁRIO",
-    "valor_liquidado_mi": 3.5494
+    "valor_liquidado_mi": 3.9071
   },
   {
     "codigo_ibge": "3202009",
@@ -132957,7 +132957,7 @@
     "codigo_subfuncao": "",
     "funcao": "ASSISTÊNCIA SOCIAL",
     "subfuncao": "",
-    "valor_liquidado_mi": 3.6281
+    "valor_liquidado_mi": 3.9763
   },
   {
     "codigo_ibge": "3202009",
@@ -132969,7 +132969,7 @@
     "codigo_subfuncao": "08244",
     "funcao": "ASSISTÊNCIA SOCIAL",
     "subfuncao": "ASSISTÊNCIA COMUNITÁRIA",
-    "valor_liquidado_mi": 3.6089
+    "valor_liquidado_mi": 3.9555
   },
   {
     "codigo_ibge": "3202009",
@@ -132981,7 +132981,7 @@
     "codigo_subfuncao": "08243",
     "funcao": "ASSISTÊNCIA SOCIAL",
     "subfuncao": "ASSISTÊNCIA À CRIANÇA E AO ADOLESCENTE",
-    "valor_liquidado_mi": 0.0193
+    "valor_liquidado_mi": 0.0209
   },
   {
     "codigo_ibge": "3202009",
@@ -132993,7 +132993,7 @@
     "codigo_subfuncao": "",
     "funcao": "AGRICULTURA",
     "subfuncao": "",
-    "valor_liquidado_mi": 3.5815
+    "valor_liquidado_mi": 4.7106
   },
   {
     "codigo_ibge": "3202009",
@@ -133005,7 +133005,7 @@
     "codigo_subfuncao": "20606",
     "funcao": "AGRICULTURA",
     "subfuncao": "EXTENSÃO RURAL",
-    "valor_liquidado_mi": 3.5815
+    "valor_liquidado_mi": 4.7106
   },
   {
     "codigo_ibge": "3202009",
@@ -133017,7 +133017,7 @@
     "codigo_subfuncao": "",
     "funcao": "JUDICIÁRIA",
     "subfuncao": "",
-    "valor_liquidado_mi": 0.5503
+    "valor_liquidado_mi": 0.6351
   },
   {
     "codigo_ibge": "3202009",
@@ -133029,7 +133029,7 @@
     "codigo_subfuncao": "02062",
     "funcao": "JUDICIÁRIA",
     "subfuncao": "DEFESA DO INTERESSE PÚBLICO NO PROCESSO  JUDICIÁRIO",
-    "valor_liquidado_mi": 0.5503
+    "valor_liquidado_mi": 0.6351
   },
   {
     "codigo_ibge": "3202009",
@@ -133041,7 +133041,7 @@
     "codigo_subfuncao": "",
     "funcao": "SAÚDE",
     "subfuncao": "",
-    "valor_liquidado_mi": 12.9172
+    "valor_liquidado_mi": 14.4709
   },
   {
     "codigo_ibge": "3202009",
@@ -133053,7 +133053,7 @@
     "codigo_subfuncao": "10304",
     "funcao": "SAÚDE",
     "subfuncao": "VIGILÂNCIA SANITÁRIA",
-    "valor_liquidado_mi": 0.134
+    "valor_liquidado_mi": 0.1473
   },
   {
     "codigo_ibge": "3202009",
@@ -133065,7 +133065,7 @@
     "codigo_subfuncao": "10305",
     "funcao": "SAÚDE",
     "subfuncao": "VIGILÂNCIA EPIDEMIOLÓGICA",
-    "valor_liquidado_mi": 0.2266
+    "valor_liquidado_mi": 0.2476
   },
   {
     "codigo_ibge": "3202009",
@@ -133077,7 +133077,7 @@
     "codigo_subfuncao": "10301",
     "funcao": "SAÚDE",
     "subfuncao": "ATENÇÃO BÁSICA",
-    "valor_liquidado_mi": 11.1867
+    "valor_liquidado_mi": 12.2794
   },
   {
     "codigo_ibge": "3202009",
@@ -133089,7 +133089,7 @@
     "codigo_subfuncao": "10302",
     "funcao": "SAÚDE",
     "subfuncao": "ASSISTÊNCIA HOSPITALAR E AMBULATORIAL",
-    "valor_liquidado_mi": 1.3698
+    "valor_liquidado_mi": 1.7966
   },
   {
     "codigo_ibge": "3202009",
@@ -133101,7 +133101,7 @@
     "codigo_subfuncao": "",
     "funcao": "ADMINISTRAÇÃO",
     "subfuncao": "",
-    "valor_liquidado_mi": 5.572
+    "valor_liquidado_mi": 6.088
   },
   {
     "codigo_ibge": "3202009",
@@ -133113,7 +133113,7 @@
     "codigo_subfuncao": "04121",
     "funcao": "ADMINISTRAÇÃO",
     "subfuncao": "PLANEJAMENTO E ORÇAMENTO",
-    "valor_liquidado_mi": 0.1811
+    "valor_liquidado_mi": 0.1986
   },
   {
     "codigo_ibge": "3202009",
@@ -133125,7 +133125,7 @@
     "codigo_subfuncao": "04124",
     "funcao": "ADMINISTRAÇÃO",
     "subfuncao": "CONTROLE INTERNO",
-    "valor_liquidado_mi": 0.2465
+    "valor_liquidado_mi": 0.2657
   },
   {
     "codigo_ibge": "3202009",
@@ -133137,7 +133137,7 @@
     "codigo_subfuncao": "04122",
     "funcao": "ADMINISTRAÇÃO",
     "subfuncao": "ADMINISTRAÇÃO GERAL",
-    "valor_liquidado_mi": 5.1444
+    "valor_liquidado_mi": 5.6236
   },
   {
     "codigo_ibge": "3202009",
@@ -133149,7 +133149,7 @@
     "codigo_subfuncao": "",
     "funcao": "GESTÃO AMBIENTAL",
     "subfuncao": "",
-    "valor_liquidado_mi": 0.4864
+    "valor_liquidado_mi": 0.5465
   },
   {
     "codigo_ibge": "3202009",
@@ -133161,7 +133161,7 @@
     "codigo_subfuncao": "18541",
     "funcao": "GESTÃO AMBIENTAL",
     "subfuncao": "PRESERVAÇÃO E CONSERVAÇÃO AMBIENTAL",
-    "valor_liquidado_mi": 0.4864
+    "valor_liquidado_mi": 0.5465
   },
   {
     "codigo_ibge": "3202009",
@@ -133173,7 +133173,7 @@
     "codigo_subfuncao": "",
     "funcao": "CULTURA",
     "subfuncao": "",
-    "valor_liquidado_mi": 4.7733
+    "valor_liquidado_mi": 5.0408
   },
   {
     "codigo_ibge": "3202009",
@@ -133185,7 +133185,7 @@
     "codigo_subfuncao": "13122",
     "funcao": "CULTURA",
     "subfuncao": "ADMINISTRAÇÃO GERAL",
-    "valor_liquidado_mi": 0.6548
+    "valor_liquidado_mi": 0.7023
   },
   {
     "codigo_ibge": "3202009",
@@ -133197,7 +133197,7 @@
     "codigo_subfuncao": "13392",
     "funcao": "CULTURA",
     "subfuncao": "DIFUSÃO CULTURAL",
-    "valor_liquidado_mi": 4.1184
+    "valor_liquidado_mi": 4.3385
   },
   {
     "codigo_ibge": "3202009",
@@ -133209,7 +133209,7 @@
     "codigo_subfuncao": "",
     "funcao": "URBANISMO",
     "subfuncao": "",
-    "valor_liquidado_mi": 7.5566
+    "valor_liquidado_mi": 8.6827
   },
   {
     "codigo_ibge": "3202009",
@@ -133221,7 +133221,7 @@
     "codigo_subfuncao": "15452",
     "funcao": "URBANISMO",
     "subfuncao": "SERVIÇOS URBANOS",
-    "valor_liquidado_mi": 1.6741
+    "valor_liquidado_mi": 1.8487
   },
   {
     "codigo_ibge": "3202009",
@@ -133233,7 +133233,7 @@
     "codigo_subfuncao": "15451",
     "funcao": "URBANISMO",
     "subfuncao": "INFRA-ESTRUTURA URBANA",
-    "valor_liquidado_mi": 5.8826
+    "valor_liquidado_mi": 6.834
   },
   {
     "codigo_ibge": "3202009",
@@ -133245,7 +133245,7 @@
     "codigo_subfuncao": "",
     "funcao": "ENERGIA",
     "subfuncao": "",
-    "valor_liquidado_mi": 0.4476
+    "valor_liquidado_mi": 0.4954
   },
   {
     "codigo_ibge": "3202009",
@@ -133257,7 +133257,7 @@
     "codigo_subfuncao": "25752",
     "funcao": "ENERGIA",
     "subfuncao": "ENERGIA ELÉTRICA",
-    "valor_liquidado_mi": 0.4476
+    "valor_liquidado_mi": 0.4954
   },
   {
     "codigo_ibge": "3202009",
@@ -133269,7 +133269,7 @@
     "codigo_subfuncao": "",
     "funcao": "LEGISLATIVA",
     "subfuncao": "",
-    "valor_liquidado_mi": 1.459
+    "valor_liquidado_mi": 1.624
   },
   {
     "codigo_ibge": "3202009",
@@ -133281,7 +133281,7 @@
     "codigo_subfuncao": "01031",
     "funcao": "LEGISLATIVA",
     "subfuncao": "AÇÃO LEGISLATIVA",
-    "valor_liquidado_mi": 1.459
+    "valor_liquidado_mi": 1.624
   },
   {
     "codigo_ibge": "3202009",
@@ -133293,7 +133293,7 @@
     "codigo_subfuncao": "",
     "funcao": "DESPORTO E LAZER",
     "subfuncao": "",
-    "valor_liquidado_mi": 0.6132
+    "valor_liquidado_mi": 0.7111
   },
   {
     "codigo_ibge": "3202009",
@@ -133305,7 +133305,7 @@
     "codigo_subfuncao": "27122",
     "funcao": "DESPORTO E LAZER",
     "subfuncao": "ADMINISTRAÇÃO GERAL",
-    "valor_liquidado_mi": 0.6132
+    "valor_liquidado_mi": 0.7111
   },
   {
     "codigo_ibge": "3202009",
@@ -133317,7 +133317,7 @@
     "codigo_subfuncao": "",
     "funcao": "EDUCAÇÃO",
     "subfuncao": "",
-    "valor_liquidado_mi": 17.0399
+    "valor_liquidado_mi": 18.5134
   },
   {
     "codigo_ibge": "3202009",
@@ -133329,7 +133329,7 @@
     "codigo_subfuncao": "12122",
     "funcao": "EDUCAÇÃO",
     "subfuncao": "ADMINISTRAÇÃO GERAL",
-    "valor_liquidado_mi": 1.3678
+    "valor_liquidado_mi": 0.83
   },
   {
     "codigo_ibge": "3202009",
@@ -133341,7 +133341,7 @@
     "codigo_subfuncao": "12306",
     "funcao": "EDUCAÇÃO",
     "subfuncao": "ALIMENTAÇÃO E NUTRIÇÃO",
-    "valor_liquidado_mi": 0.2238
+    "valor_liquidado_mi": 0.249
   },
   {
     "codigo_ibge": "3202009",
@@ -133353,7 +133353,7 @@
     "codigo_subfuncao": "12365",
     "funcao": "EDUCAÇÃO",
     "subfuncao": "EDUCAÇÃO INFANTIL",
-    "valor_liquidado_mi": 1.8136
+    "valor_liquidado_mi": 2.5914
   },
   {
     "codigo_ibge": "3202009",
@@ -133365,7 +133365,7 @@
     "codigo_subfuncao": "12361",
     "funcao": "EDUCAÇÃO",
     "subfuncao": "ENSINO FUNDAMENTAL",
-    "valor_liquidado_mi": 13.6346
+    "valor_liquidado_mi": 14.8429
   },
   {
     "codigo_ibge": "3202108",
@@ -191445,7 +191445,7 @@
     "codigo_subfuncao": "",
     "funcao": "Educação",
     "subfuncao": "",
-    "valor_liquidado_mi": 29.0512
+    "valor_liquidado_mi": 33.4778
   },
   {
     "codigo_ibge": "3202553",
@@ -191457,7 +191457,7 @@
     "codigo_subfuncao": "",
     "funcao": "Saúde",
     "subfuncao": "",
-    "valor_liquidado_mi": 12.7191
+    "valor_liquidado_mi": 14.4437
   },
   {
     "codigo_ibge": "3202553",
@@ -191469,7 +191469,7 @@
     "codigo_subfuncao": "",
     "funcao": "Administração",
     "subfuncao": "",
-    "valor_liquidado_mi": 11.2687
+    "valor_liquidado_mi": 12.5326
   },
   {
     "codigo_ibge": "3202553",
@@ -191481,7 +191481,7 @@
     "codigo_subfuncao": "",
     "funcao": "Urbanismo",
     "subfuncao": "",
-    "valor_liquidado_mi": 10.6356
+    "valor_liquidado_mi": 10.7856
   },
   {
     "codigo_ibge": "3202553",
@@ -191493,7 +191493,7 @@
     "codigo_subfuncao": "",
     "funcao": "Assistência Social",
     "subfuncao": "",
-    "valor_liquidado_mi": 2.7889
+    "valor_liquidado_mi": 3.1437
   },
   {
     "codigo_ibge": "3202553",
@@ -191505,7 +191505,7 @@
     "codigo_subfuncao": "",
     "funcao": "Outras Despesas",
     "subfuncao": "",
-    "valor_liquidado_mi": 6.6196
+    "valor_liquidado_mi": 7.272
   },
   {
     "codigo_ibge": "3202553",
@@ -191517,7 +191517,7 @@
     "codigo_subfuncao": "",
     "funcao": "ASSISTÊNCIA SOCIAL",
     "subfuncao": "",
-    "valor_liquidado_mi": 2.7889
+    "valor_liquidado_mi": 3.1437
   },
   {
     "codigo_ibge": "3202553",
@@ -191529,7 +191529,7 @@
     "codigo_subfuncao": "08122",
     "funcao": "ASSISTÊNCIA SOCIAL",
     "subfuncao": "ADMINISTRAÇÃO GERAL",
-    "valor_liquidado_mi": 0.8313
+    "valor_liquidado_mi": 0.9473
   },
   {
     "codigo_ibge": "3202553",
@@ -191541,7 +191541,7 @@
     "codigo_subfuncao": "08241",
     "funcao": "ASSISTÊNCIA SOCIAL",
     "subfuncao": "ASSISTÊNCIA À PESSOA IDOSA",
-    "valor_liquidado_mi": 0.0412
+    "valor_liquidado_mi": 0.0413
   },
   {
     "codigo_ibge": "3202553",
@@ -191553,7 +191553,7 @@
     "codigo_subfuncao": "08244",
     "funcao": "ASSISTÊNCIA SOCIAL",
     "subfuncao": "ASSISTÊNCIA COMUNITÁRIA",
-    "valor_liquidado_mi": 1.6963
+    "valor_liquidado_mi": 1.9016
   },
   {
     "codigo_ibge": "3202553",
@@ -191565,7 +191565,7 @@
     "codigo_subfuncao": "08243",
     "funcao": "ASSISTÊNCIA SOCIAL",
     "subfuncao": "ASSISTÊNCIA À CRIANÇA E AO ADOLESCENTE",
-    "valor_liquidado_mi": 0.2202
+    "valor_liquidado_mi": 0.2534
   },
   {
     "codigo_ibge": "3202553",
@@ -191649,7 +191649,7 @@
     "codigo_subfuncao": "",
     "funcao": "JUDICIÁRIA",
     "subfuncao": "",
-    "valor_liquidado_mi": 0.3291
+    "valor_liquidado_mi": 0.3739
   },
   {
     "codigo_ibge": "3202553",
@@ -191661,7 +191661,7 @@
     "codigo_subfuncao": "02061",
     "funcao": "JUDICIÁRIA",
     "subfuncao": "AÇÃO JUDICIÁRIA",
-    "valor_liquidado_mi": 0.3291
+    "valor_liquidado_mi": 0.3739
   },
   {
     "codigo_ibge": "3202553",
@@ -191673,7 +191673,7 @@
     "codigo_subfuncao": "",
     "funcao": "ADMINISTRAÇÃO",
     "subfuncao": "",
-    "valor_liquidado_mi": 11.2687
+    "valor_liquidado_mi": 12.5326
   },
   {
     "codigo_ibge": "3202553",
@@ -191685,7 +191685,7 @@
     "codigo_subfuncao": "04123",
     "funcao": "ADMINISTRAÇÃO",
     "subfuncao": "ADMINISTRAÇÃO FINANCEIRA",
-    "valor_liquidado_mi": 1.7563
+    "valor_liquidado_mi": 1.9248
   },
   {
     "codigo_ibge": "3202553",
@@ -191697,7 +191697,7 @@
     "codigo_subfuncao": "04124",
     "funcao": "ADMINISTRAÇÃO",
     "subfuncao": "CONTROLE INTERNO",
-    "valor_liquidado_mi": 0.1953
+    "valor_liquidado_mi": 0.2159
   },
   {
     "codigo_ibge": "3202553",
@@ -191709,7 +191709,7 @@
     "codigo_subfuncao": "04122",
     "funcao": "ADMINISTRAÇÃO",
     "subfuncao": "ADMINISTRAÇÃO GERAL",
-    "valor_liquidado_mi": 9.2816
+    "valor_liquidado_mi": 10.3564
   },
   {
     "codigo_ibge": "3202553",
@@ -191733,7 +191733,7 @@
     "codigo_subfuncao": "",
     "funcao": "SAÚDE",
     "subfuncao": "",
-    "valor_liquidado_mi": 12.7191
+    "valor_liquidado_mi": 14.4437
   },
   {
     "codigo_ibge": "3202553",
@@ -191745,7 +191745,7 @@
     "codigo_subfuncao": "10122",
     "funcao": "SAÚDE",
     "subfuncao": "ADMINISTRAÇÃO GERAL",
-    "valor_liquidado_mi": 3.2787
+    "valor_liquidado_mi": 3.9134
   },
   {
     "codigo_ibge": "3202553",
@@ -191757,7 +191757,7 @@
     "codigo_subfuncao": "10304",
     "funcao": "SAÚDE",
     "subfuncao": "VIGILÂNCIA SANITÁRIA",
-    "valor_liquidado_mi": 0.1621
+    "valor_liquidado_mi": 0.1874
   },
   {
     "codigo_ibge": "3202553",
@@ -191769,7 +191769,7 @@
     "codigo_subfuncao": "10305",
     "funcao": "SAÚDE",
     "subfuncao": "VIGILÂNCIA EPIDEMIOLÓGICA",
-    "valor_liquidado_mi": 0.182
+    "valor_liquidado_mi": 0.2049
   },
   {
     "codigo_ibge": "3202553",
@@ -191781,7 +191781,7 @@
     "codigo_subfuncao": "10301",
     "funcao": "SAÚDE",
     "subfuncao": "ATENÇÃO BÁSICA",
-    "valor_liquidado_mi": 2.5923
+    "valor_liquidado_mi": 2.9331
   },
   {
     "codigo_ibge": "3202553",
@@ -191793,7 +191793,7 @@
     "codigo_subfuncao": "10302",
     "funcao": "SAÚDE",
     "subfuncao": "ASSISTÊNCIA HOSPITALAR E AMBULATORIAL",
-    "valor_liquidado_mi": 6.2545
+    "valor_liquidado_mi": 6.9218
   },
   {
     "codigo_ibge": "3202553",
@@ -191805,7 +191805,7 @@
     "codigo_subfuncao": "10303",
     "funcao": "SAÚDE",
     "subfuncao": "SUPORTE PROFILÁTICO E TERAPÊUTICO",
-    "valor_liquidado_mi": 0.2496
+    "valor_liquidado_mi": 0.283
   },
   {
     "codigo_ibge": "3202553",
@@ -191817,7 +191817,7 @@
     "codigo_subfuncao": "",
     "funcao": "GESTÃO AMBIENTAL",
     "subfuncao": "",
-    "valor_liquidado_mi": 0.2851
+    "valor_liquidado_mi": 0.3034
   },
   {
     "codigo_ibge": "3202553",
@@ -191829,7 +191829,7 @@
     "codigo_subfuncao": "18541",
     "funcao": "GESTÃO AMBIENTAL",
     "subfuncao": "PRESERVAÇÃO E CONSERVAÇÃO AMBIENTAL",
-    "valor_liquidado_mi": 0.2851
+    "valor_liquidado_mi": 0.3034
   },
   {
     "codigo_ibge": "3202553",
@@ -191841,7 +191841,7 @@
     "codigo_subfuncao": "",
     "funcao": "SANEAMENTO",
     "subfuncao": "",
-    "valor_liquidado_mi": 1.274
+    "valor_liquidado_mi": 1.3852
   },
   {
     "codigo_ibge": "3202553",
@@ -191853,7 +191853,7 @@
     "codigo_subfuncao": "17122",
     "funcao": "SANEAMENTO",
     "subfuncao": "ADMINISTRAÇÃO GERAL",
-    "valor_liquidado_mi": 0.8661
+    "valor_liquidado_mi": 0.9672
   },
   {
     "codigo_ibge": "3202553",
@@ -191865,7 +191865,7 @@
     "codigo_subfuncao": "17512",
     "funcao": "SANEAMENTO",
     "subfuncao": "SANEAMENTO BÁSICO URBANO",
-    "valor_liquidado_mi": 0.4079
+    "valor_liquidado_mi": 0.418
   },
   {
     "codigo_ibge": "3202553",
@@ -191877,7 +191877,7 @@
     "codigo_subfuncao": "",
     "funcao": "SEGURANÇA PÚBLICA",
     "subfuncao": "",
-    "valor_liquidado_mi": 0.0666
+    "valor_liquidado_mi": 0.0751
   },
   {
     "codigo_ibge": "3202553",
@@ -191889,7 +191889,7 @@
     "codigo_subfuncao": "06182",
     "funcao": "SEGURANÇA PÚBLICA",
     "subfuncao": "DEFESA CIVIL",
-    "valor_liquidado_mi": 0.0666
+    "valor_liquidado_mi": 0.0751
   },
   {
     "codigo_ibge": "3202553",
@@ -191901,7 +191901,7 @@
     "codigo_subfuncao": "",
     "funcao": "CULTURA",
     "subfuncao": "",
-    "valor_liquidado_mi": 0.0668
+    "valor_liquidado_mi": 0.0725
   },
   {
     "codigo_ibge": "3202553",
@@ -191913,7 +191913,7 @@
     "codigo_subfuncao": "13392",
     "funcao": "CULTURA",
     "subfuncao": "DIFUSÃO CULTURAL",
-    "valor_liquidado_mi": 0.0668
+    "valor_liquidado_mi": 0.0725
   },
   {
     "codigo_ibge": "3202553",
@@ -191925,7 +191925,7 @@
     "codigo_subfuncao": "",
     "funcao": "ENERGIA",
     "subfuncao": "",
-    "valor_liquidado_mi": 0.74
+    "valor_liquidado_mi": 0.7594
   },
   {
     "codigo_ibge": "3202553",
@@ -191937,7 +191937,7 @@
     "codigo_subfuncao": "25752",
     "funcao": "ENERGIA",
     "subfuncao": "ENERGIA ELÉTRICA",
-    "valor_liquidado_mi": 0.74
+    "valor_liquidado_mi": 0.7594
   },
   {
     "codigo_ibge": "3202553",
@@ -191949,7 +191949,7 @@
     "codigo_subfuncao": "",
     "funcao": "URBANISMO",
     "subfuncao": "",
-    "valor_liquidado_mi": 10.6356
+    "valor_liquidado_mi": 10.7856
   },
   {
     "codigo_ibge": "3202553",
@@ -191961,7 +191961,7 @@
     "codigo_subfuncao": "15452",
     "funcao": "URBANISMO",
     "subfuncao": "SERVIÇOS URBANOS",
-    "valor_liquidado_mi": 1.8541
+    "valor_liquidado_mi": 1.9626
   },
   {
     "codigo_ibge": "3202553",
@@ -191973,7 +191973,7 @@
     "codigo_subfuncao": "15451",
     "funcao": "URBANISMO",
     "subfuncao": "INFRA-ESTRUTURA URBANA",
-    "valor_liquidado_mi": 8.7815
+    "valor_liquidado_mi": 8.823
   },
   {
     "codigo_ibge": "3202553",
@@ -191985,7 +191985,7 @@
     "codigo_subfuncao": "",
     "funcao": "LEGISLATIVA",
     "subfuncao": "",
-    "valor_liquidado_mi": 1.3097
+    "valor_liquidado_mi": 1.449
   },
   {
     "codigo_ibge": "3202553",
@@ -191997,7 +191997,7 @@
     "codigo_subfuncao": "01031",
     "funcao": "LEGISLATIVA",
     "subfuncao": "AÇÃO LEGISLATIVA",
-    "valor_liquidado_mi": 1.3097
+    "valor_liquidado_mi": 1.449
   },
   {
     "codigo_ibge": "3202553",
@@ -192009,7 +192009,7 @@
     "codigo_subfuncao": "",
     "funcao": "COMÉRCIO E SERVIÇOS",
     "subfuncao": "",
-    "valor_liquidado_mi": 1.2642
+    "valor_liquidado_mi": 1.5659
   },
   {
     "codigo_ibge": "3202553",
@@ -192021,7 +192021,7 @@
     "codigo_subfuncao": "23695",
     "funcao": "COMÉRCIO E SERVIÇOS",
     "subfuncao": "TURISMO",
-    "valor_liquidado_mi": 1.2642
+    "valor_liquidado_mi": 1.5659
   },
   {
     "codigo_ibge": "3202553",
@@ -192033,7 +192033,7 @@
     "codigo_subfuncao": "",
     "funcao": "DESPORTO E LAZER",
     "subfuncao": "",
-    "valor_liquidado_mi": 0.158
+    "valor_liquidado_mi": 0.1614
   },
   {
     "codigo_ibge": "3202553",
@@ -192045,7 +192045,7 @@
     "codigo_subfuncao": "27812",
     "funcao": "DESPORTO E LAZER",
     "subfuncao": "DESPORTO COMUNITÁRIO",
-    "valor_liquidado_mi": 0.158
+    "valor_liquidado_mi": 0.1614
   },
   {
     "codigo_ibge": "3202553",
@@ -192057,7 +192057,7 @@
     "codigo_subfuncao": "",
     "funcao": "EDUCAÇÃO",
     "subfuncao": "",
-    "valor_liquidado_mi": 29.0512
+    "valor_liquidado_mi": 33.4778
   },
   {
     "codigo_ibge": "3202553",
@@ -192069,7 +192069,7 @@
     "codigo_subfuncao": "12122",
     "funcao": "EDUCAÇÃO",
     "subfuncao": "ADMINISTRAÇÃO GERAL",
-    "valor_liquidado_mi": 1.6342
+    "valor_liquidado_mi": 1.8166
   },
   {
     "codigo_ibge": "3202553",
@@ -192081,7 +192081,7 @@
     "codigo_subfuncao": "12365",
     "funcao": "EDUCAÇÃO",
     "subfuncao": "EDUCAÇÃO INFANTIL",
-    "valor_liquidado_mi": 11.912
+    "valor_liquidado_mi": 13.7766
   },
   {
     "codigo_ibge": "3202553",
@@ -192093,7 +192093,7 @@
     "codigo_subfuncao": "12361",
     "funcao": "EDUCAÇÃO",
     "subfuncao": "ENSINO FUNDAMENTAL",
-    "valor_liquidado_mi": 15.505
+    "valor_liquidado_mi": 17.8847
   },
   {
     "codigo_ibge": "3202603",
@@ -260349,7 +260349,7 @@
     "codigo_subfuncao": "",
     "funcao": "Educação",
     "subfuncao": "",
-    "valor_liquidado_mi": 125.4993
+    "valor_liquidado_mi": 139.8923
   },
   {
     "codigo_ibge": "3203320",
@@ -260361,7 +260361,7 @@
     "codigo_subfuncao": "",
     "funcao": "Saúde",
     "subfuncao": "",
-    "valor_liquidado_mi": 78.3998
+    "valor_liquidado_mi": 93.3968
   },
   {
     "codigo_ibge": "3203320",
@@ -260373,7 +260373,7 @@
     "codigo_subfuncao": "",
     "funcao": "Administração",
     "subfuncao": "",
-    "valor_liquidado_mi": 59.0821
+    "valor_liquidado_mi": 65.4653
   },
   {
     "codigo_ibge": "3203320",
@@ -260385,7 +260385,7 @@
     "codigo_subfuncao": "",
     "funcao": "Urbanismo",
     "subfuncao": "",
-    "valor_liquidado_mi": 45.0582
+    "valor_liquidado_mi": 50.086
   },
   {
     "codigo_ibge": "3203320",
@@ -260397,7 +260397,7 @@
     "codigo_subfuncao": "",
     "funcao": "Segurança Pública",
     "subfuncao": "",
-    "valor_liquidado_mi": 16.9956
+    "valor_liquidado_mi": 19.2509
   },
   {
     "codigo_ibge": "3203320",
@@ -260409,7 +260409,7 @@
     "codigo_subfuncao": "",
     "funcao": "Outras Despesas",
     "subfuncao": "",
-    "valor_liquidado_mi": 38.6695
+    "valor_liquidado_mi": 45.5554
   },
   {
     "codigo_ibge": "3203320",
@@ -260421,7 +260421,7 @@
     "codigo_subfuncao": "",
     "funcao": "ENCARGOS ESPECIAIS",
     "subfuncao": "",
-    "valor_liquidado_mi": 4.8295
+    "valor_liquidado_mi": 5.6385
   },
   {
     "codigo_ibge": "3203320",
@@ -260433,7 +260433,7 @@
     "codigo_subfuncao": "28846",
     "funcao": "ENCARGOS ESPECIAIS",
     "subfuncao": "OUTROS ENCARGOS ESPECIAIS",
-    "valor_liquidado_mi": 4.8295
+    "valor_liquidado_mi": 5.6385
   },
   {
     "codigo_ibge": "3203320",
@@ -260445,7 +260445,7 @@
     "codigo_subfuncao": "",
     "funcao": "DIREITOS DA CIDADANIA",
     "subfuncao": "",
-    "valor_liquidado_mi": 0.0692
+    "valor_liquidado_mi": 0.0785
   },
   {
     "codigo_ibge": "3203320",
@@ -260457,7 +260457,7 @@
     "codigo_subfuncao": "14422",
     "funcao": "DIREITOS DA CIDADANIA",
     "subfuncao": "DIREITOS INDIVIDUAIS, COLETIVOS E DIFUSOS",
-    "valor_liquidado_mi": 0.0692
+    "valor_liquidado_mi": 0.0785
   },
   {
     "codigo_ibge": "3203320",
@@ -260469,7 +260469,7 @@
     "codigo_subfuncao": "",
     "funcao": "ASSISTÊNCIA SOCIAL",
     "subfuncao": "",
-    "valor_liquidado_mi": 10.3978
+    "valor_liquidado_mi": 11.5718
   },
   {
     "codigo_ibge": "3203320",
@@ -260481,7 +260481,7 @@
     "codigo_subfuncao": "08122",
     "funcao": "ASSISTÊNCIA SOCIAL",
     "subfuncao": "ADMINISTRAÇÃO GERAL",
-    "valor_liquidado_mi": 6.6725
+    "valor_liquidado_mi": 7.3289
   },
   {
     "codigo_ibge": "3203320",
@@ -260493,7 +260493,7 @@
     "codigo_subfuncao": "08241",
     "funcao": "ASSISTÊNCIA SOCIAL",
     "subfuncao": "ASSISTÊNCIA À PESSOA IDOSA",
-    "valor_liquidado_mi": 1.3567
+    "valor_liquidado_mi": 1.5295
   },
   {
     "codigo_ibge": "3203320",
@@ -260505,7 +260505,7 @@
     "codigo_subfuncao": "08244",
     "funcao": "ASSISTÊNCIA SOCIAL",
     "subfuncao": "ASSISTÊNCIA COMUNITÁRIA",
-    "valor_liquidado_mi": 2.1562
+    "valor_liquidado_mi": 2.4755
   },
   {
     "codigo_ibge": "3203320",
@@ -260517,7 +260517,7 @@
     "codigo_subfuncao": "08243",
     "funcao": "ASSISTÊNCIA SOCIAL",
     "subfuncao": "ASSISTÊNCIA À CRIANÇA E AO ADOLESCENTE",
-    "valor_liquidado_mi": 0.1315
+    "valor_liquidado_mi": 0.1457
   },
   {
     "codigo_ibge": "3203320",
@@ -260529,7 +260529,7 @@
     "codigo_subfuncao": "08482",
     "funcao": "ASSISTÊNCIA SOCIAL",
     "subfuncao": "HABITAÇÃO URBANA",
-    "valor_liquidado_mi": 0.0809
+    "valor_liquidado_mi": 0.0923
   },
   {
     "codigo_ibge": "3203320",
@@ -260541,7 +260541,7 @@
     "codigo_subfuncao": "",
     "funcao": "COMUNICAÇÕES",
     "subfuncao": "",
-    "valor_liquidado_mi": 1.437
+    "valor_liquidado_mi": 1.6888
   },
   {
     "codigo_ibge": "3203320",
@@ -260553,7 +260553,7 @@
     "codigo_subfuncao": "24131",
     "funcao": "COMUNICAÇÕES",
     "subfuncao": "COMUNICAÇÃO SOCIAL",
-    "valor_liquidado_mi": 1.437
+    "valor_liquidado_mi": 1.6888
   },
   {
     "codigo_ibge": "3203320",
@@ -260565,7 +260565,7 @@
     "codigo_subfuncao": "",
     "funcao": "AGRICULTURA",
     "subfuncao": "",
-    "valor_liquidado_mi": 0.9405
+    "valor_liquidado_mi": 0.9609
   },
   {
     "codigo_ibge": "3203320",
@@ -260577,7 +260577,7 @@
     "codigo_subfuncao": "20605",
     "funcao": "AGRICULTURA",
     "subfuncao": "ABASTECIMENTO",
-    "valor_liquidado_mi": 0.4789
+    "valor_liquidado_mi": 0.4993
   },
   {
     "codigo_ibge": "3203320",
@@ -260601,7 +260601,7 @@
     "codigo_subfuncao": "",
     "funcao": "JUDICIÁRIA",
     "subfuncao": "",
-    "valor_liquidado_mi": 1.7755
+    "valor_liquidado_mi": 4.0612
   },
   {
     "codigo_ibge": "3203320",
@@ -260613,7 +260613,7 @@
     "codigo_subfuncao": "02062",
     "funcao": "JUDICIÁRIA",
     "subfuncao": "DEFESA DO INTERESSE PÚBLICO NO PROCESSO  JUDICIÁRIO",
-    "valor_liquidado_mi": 1.577
+    "valor_liquidado_mi": 3.7103
   },
   {
     "codigo_ibge": "3203320",
@@ -260625,7 +260625,7 @@
     "codigo_subfuncao": "02061",
     "funcao": "JUDICIÁRIA",
     "subfuncao": "AÇÃO JUDICIÁRIA",
-    "valor_liquidado_mi": 0.1985
+    "valor_liquidado_mi": 0.3508
   },
   {
     "codigo_ibge": "3203320",
@@ -260637,7 +260637,7 @@
     "codigo_subfuncao": "",
     "funcao": "ADMINISTRAÇÃO",
     "subfuncao": "",
-    "valor_liquidado_mi": 59.0821
+    "valor_liquidado_mi": 65.4653
   },
   {
     "codigo_ibge": "3203320",
@@ -260649,7 +260649,7 @@
     "codigo_subfuncao": "04123",
     "funcao": "ADMINISTRAÇÃO",
     "subfuncao": "ADMINISTRAÇÃO FINANCEIRA",
-    "valor_liquidado_mi": 10.4998
+    "valor_liquidado_mi": 11.5443
   },
   {
     "codigo_ibge": "3203320",
@@ -260661,7 +260661,7 @@
     "codigo_subfuncao": "04126",
     "funcao": "ADMINISTRAÇÃO",
     "subfuncao": "TECNOLOGIA DA INFORMAÇÃO",
-    "valor_liquidado_mi": 0.4735
+    "valor_liquidado_mi": 0.5467
   },
   {
     "codigo_ibge": "3203320",
@@ -260673,7 +260673,7 @@
     "codigo_subfuncao": "04331",
     "funcao": "ADMINISTRAÇÃO",
     "subfuncao": "PROTEÇÃO E BENEFÍCIOS AO TRABALHADOR",
-    "valor_liquidado_mi": 9.5025
+    "valor_liquidado_mi": 10.499
   },
   {
     "codigo_ibge": "3203320",
@@ -260685,7 +260685,7 @@
     "codigo_subfuncao": "04121",
     "funcao": "ADMINISTRAÇÃO",
     "subfuncao": "PLANEJAMENTO E ORÇAMENTO",
-    "valor_liquidado_mi": 0.9337
+    "valor_liquidado_mi": 1.0282
   },
   {
     "codigo_ibge": "3203320",
@@ -260697,7 +260697,7 @@
     "codigo_subfuncao": "04124",
     "funcao": "ADMINISTRAÇÃO",
     "subfuncao": "CONTROLE INTERNO",
-    "valor_liquidado_mi": 0.3826
+    "valor_liquidado_mi": 0.4171
   },
   {
     "codigo_ibge": "3203320",
@@ -260709,7 +260709,7 @@
     "codigo_subfuncao": "04122",
     "funcao": "ADMINISTRAÇÃO",
     "subfuncao": "ADMINISTRAÇÃO GERAL",
-    "valor_liquidado_mi": 37.29
+    "valor_liquidado_mi": 41.4299
   },
   {
     "codigo_ibge": "3203320",
@@ -260721,7 +260721,7 @@
     "codigo_subfuncao": "",
     "funcao": "SAÚDE",
     "subfuncao": "",
-    "valor_liquidado_mi": 78.3998
+    "valor_liquidado_mi": 93.3968
   },
   {
     "codigo_ibge": "3203320",
@@ -260733,7 +260733,19 @@
     "codigo_subfuncao": "10122",
     "funcao": "SAÚDE",
     "subfuncao": "ADMINISTRAÇÃO GERAL",
-    "valor_liquidado_mi": 8.7364
+    "valor_liquidado_mi": 9.4708
+  },
+  {
+    "codigo_ibge": "3203320",
+    "ente": "Marataízes",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "10",
+    "codigo_subfuncao": "10331",
+    "funcao": "SAÚDE",
+    "subfuncao": "PROTEÇÃO E BENEFÍCIOS AO TRABALHADOR",
+    "valor_liquidado_mi": 0.0063
   },
   {
     "codigo_ibge": "3203320",
@@ -260745,7 +260757,7 @@
     "codigo_subfuncao": "10304",
     "funcao": "SAÚDE",
     "subfuncao": "VIGILÂNCIA SANITÁRIA",
-    "valor_liquidado_mi": 0.4861
+    "valor_liquidado_mi": 0.5277
   },
   {
     "codigo_ibge": "3203320",
@@ -260757,7 +260769,7 @@
     "codigo_subfuncao": "10305",
     "funcao": "SAÚDE",
     "subfuncao": "VIGILÂNCIA EPIDEMIOLÓGICA",
-    "valor_liquidado_mi": 3.834
+    "valor_liquidado_mi": 4.1984
   },
   {
     "codigo_ibge": "3203320",
@@ -260769,7 +260781,7 @@
     "codigo_subfuncao": "10301",
     "funcao": "SAÚDE",
     "subfuncao": "ATENÇÃO BÁSICA",
-    "valor_liquidado_mi": 17.4136
+    "valor_liquidado_mi": 18.9991
   },
   {
     "codigo_ibge": "3203320",
@@ -260793,7 +260805,7 @@
     "codigo_subfuncao": "10302",
     "funcao": "SAÚDE",
     "subfuncao": "ASSISTÊNCIA HOSPITALAR E AMBULATORIAL",
-    "valor_liquidado_mi": 44.8498
+    "valor_liquidado_mi": 56.9665
   },
   {
     "codigo_ibge": "3203320",
@@ -260805,7 +260817,7 @@
     "codigo_subfuncao": "10303",
     "funcao": "SAÚDE",
     "subfuncao": "SUPORTE PROFILÁTICO E TERAPÊUTICO",
-    "valor_liquidado_mi": 3.0761
+    "valor_liquidado_mi": 3.2242
   },
   {
     "codigo_ibge": "3203320",
@@ -260817,7 +260829,7 @@
     "codigo_subfuncao": "",
     "funcao": "GESTÃO AMBIENTAL",
     "subfuncao": "",
-    "valor_liquidado_mi": 0.3437
+    "valor_liquidado_mi": 0.5307
   },
   {
     "codigo_ibge": "3203320",
@@ -260829,7 +260841,7 @@
     "codigo_subfuncao": "18541",
     "funcao": "GESTÃO AMBIENTAL",
     "subfuncao": "PRESERVAÇÃO E CONSERVAÇÃO AMBIENTAL",
-    "valor_liquidado_mi": 0.3437
+    "valor_liquidado_mi": 0.5307
   },
   {
     "codigo_ibge": "3203320",
@@ -260841,7 +260853,7 @@
     "codigo_subfuncao": "",
     "funcao": "SEGURANÇA PÚBLICA",
     "subfuncao": "",
-    "valor_liquidado_mi": 16.9956
+    "valor_liquidado_mi": 19.2509
   },
   {
     "codigo_ibge": "3203320",
@@ -260853,7 +260865,7 @@
     "codigo_subfuncao": "06181",
     "funcao": "SEGURANÇA PÚBLICA",
     "subfuncao": "POLICIAMENTO",
-    "valor_liquidado_mi": 0.3414
+    "valor_liquidado_mi": 0.3779
   },
   {
     "codigo_ibge": "3203320",
@@ -260865,7 +260877,7 @@
     "codigo_subfuncao": "06153",
     "funcao": "SEGURANÇA PÚBLICA",
     "subfuncao": "DEFESA TERRESTRE",
-    "valor_liquidado_mi": 16.6542
+    "valor_liquidado_mi": 18.873
   },
   {
     "codigo_ibge": "3203320",
@@ -260901,7 +260913,7 @@
     "codigo_subfuncao": "",
     "funcao": "URBANISMO",
     "subfuncao": "",
-    "valor_liquidado_mi": 45.0582
+    "valor_liquidado_mi": 50.086
   },
   {
     "codigo_ibge": "3203320",
@@ -260913,7 +260925,7 @@
     "codigo_subfuncao": "15452",
     "funcao": "URBANISMO",
     "subfuncao": "SERVIÇOS URBANOS",
-    "valor_liquidado_mi": 16.0608
+    "valor_liquidado_mi": 17.7757
   },
   {
     "codigo_ibge": "3203320",
@@ -260925,7 +260937,7 @@
     "codigo_subfuncao": "15752",
     "funcao": "URBANISMO",
     "subfuncao": "ENERGIA ELÉTRICA",
-    "valor_liquidado_mi": 6.9523
+    "valor_liquidado_mi": 7.6373
   },
   {
     "codigo_ibge": "3203320",
@@ -260937,7 +260949,7 @@
     "codigo_subfuncao": "15451",
     "funcao": "URBANISMO",
     "subfuncao": "INFRA-ESTRUTURA URBANA",
-    "valor_liquidado_mi": 22.0451
+    "valor_liquidado_mi": 24.673
   },
   {
     "codigo_ibge": "3203320",
@@ -260949,7 +260961,7 @@
     "codigo_subfuncao": "",
     "funcao": "LEGISLATIVA",
     "subfuncao": "",
-    "valor_liquidado_mi": 6.537
+    "valor_liquidado_mi": 7.2159
   },
   {
     "codigo_ibge": "3203320",
@@ -260961,7 +260973,7 @@
     "codigo_subfuncao": "01031",
     "funcao": "LEGISLATIVA",
     "subfuncao": "AÇÃO LEGISLATIVA",
-    "valor_liquidado_mi": 6.537
+    "valor_liquidado_mi": 7.2159
   },
   {
     "codigo_ibge": "3203320",
@@ -260973,7 +260985,7 @@
     "codigo_subfuncao": "",
     "funcao": "TRANSPORTE",
     "subfuncao": "",
-    "valor_liquidado_mi": 8.6909
+    "valor_liquidado_mi": 9.6113
   },
   {
     "codigo_ibge": "3203320",
@@ -260985,7 +260997,7 @@
     "codigo_subfuncao": "26782",
     "funcao": "TRANSPORTE",
     "subfuncao": "TRANSPORTE RODOVIÁRIO",
-    "valor_liquidado_mi": 8.6909
+    "valor_liquidado_mi": 9.6113
   },
   {
     "codigo_ibge": "3203320",
@@ -260997,7 +261009,7 @@
     "codigo_subfuncao": "",
     "funcao": "COMÉRCIO E SERVIÇOS",
     "subfuncao": "",
-    "valor_liquidado_mi": 2.6822
+    "valor_liquidado_mi": 3.2303
   },
   {
     "codigo_ibge": "3203320",
@@ -261009,7 +261021,7 @@
     "codigo_subfuncao": "23695",
     "funcao": "COMÉRCIO E SERVIÇOS",
     "subfuncao": "TURISMO",
-    "valor_liquidado_mi": 2.6822
+    "valor_liquidado_mi": 3.2303
   },
   {
     "codigo_ibge": "3203320",
@@ -261021,7 +261033,7 @@
     "codigo_subfuncao": "",
     "funcao": "DESPORTO E LAZER",
     "subfuncao": "",
-    "valor_liquidado_mi": 0.2342
+    "valor_liquidado_mi": 0.2354
   },
   {
     "codigo_ibge": "3203320",
@@ -261033,7 +261045,7 @@
     "codigo_subfuncao": "27812",
     "funcao": "DESPORTO E LAZER",
     "subfuncao": "DESPORTO COMUNITÁRIO",
-    "valor_liquidado_mi": 0.2342
+    "valor_liquidado_mi": 0.2354
   },
   {
     "codigo_ibge": "3203320",
@@ -261045,7 +261057,7 @@
     "codigo_subfuncao": "",
     "funcao": "EDUCAÇÃO",
     "subfuncao": "",
-    "valor_liquidado_mi": 125.4993
+    "valor_liquidado_mi": 139.8923
   },
   {
     "codigo_ibge": "3203320",
@@ -261057,7 +261069,7 @@
     "codigo_subfuncao": "12122",
     "funcao": "EDUCAÇÃO",
     "subfuncao": "ADMINISTRAÇÃO GERAL",
-    "valor_liquidado_mi": 10.1925
+    "valor_liquidado_mi": 11.2829
   },
   {
     "codigo_ibge": "3203320",
@@ -261069,7 +261081,7 @@
     "codigo_subfuncao": "12367",
     "funcao": "EDUCAÇÃO",
     "subfuncao": "EDUCAÇÃO ESPECIAL",
-    "valor_liquidado_mi": 1.5803
+    "valor_liquidado_mi": 1.8968
   },
   {
     "codigo_ibge": "3203320",
@@ -261081,7 +261093,19 @@
     "codigo_subfuncao": "12782",
     "funcao": "EDUCAÇÃO",
     "subfuncao": "TRANSPORTE RODOVIÁRIO",
-    "valor_liquidado_mi": 9.951
+    "valor_liquidado_mi": 11.1525
+  },
+  {
+    "codigo_ibge": "3203320",
+    "ente": "Marataízes",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "12",
+    "codigo_subfuncao": "12243",
+    "funcao": "EDUCAÇÃO",
+    "subfuncao": "ASSISTÊNCIA À CRIANÇA E AO ADOLESCENTE",
+    "valor_liquidado_mi": 0.4824
   },
   {
     "codigo_ibge": "3203320",
@@ -261093,7 +261117,7 @@
     "codigo_subfuncao": "12306",
     "funcao": "EDUCAÇÃO",
     "subfuncao": "ALIMENTAÇÃO E NUTRIÇÃO",
-    "valor_liquidado_mi": 2.7611
+    "valor_liquidado_mi": 3.1546
   },
   {
     "codigo_ibge": "3203320",
@@ -261105,7 +261129,7 @@
     "codigo_subfuncao": "12365",
     "funcao": "EDUCAÇÃO",
     "subfuncao": "EDUCAÇÃO INFANTIL",
-    "valor_liquidado_mi": 33.0017
+    "valor_liquidado_mi": 36.8166
   },
   {
     "codigo_ibge": "3203320",
@@ -261117,7 +261141,7 @@
     "codigo_subfuncao": "12361",
     "funcao": "EDUCAÇÃO",
     "subfuncao": "ENSINO FUNDAMENTAL",
-    "valor_liquidado_mi": 67.1799
+    "valor_liquidado_mi": 74.1837
   },
   {
     "codigo_ibge": "3203320",
@@ -261129,7 +261153,7 @@
     "codigo_subfuncao": "12366",
     "funcao": "EDUCAÇÃO",
     "subfuncao": "EDUCAÇÃO DE JOVENS E ADULTOS",
-    "valor_liquidado_mi": 0.4683
+    "valor_liquidado_mi": 0.5172
   },
   {
     "codigo_ibge": "3203320",
@@ -261141,7 +261165,7 @@
     "codigo_subfuncao": "12331",
     "funcao": "EDUCAÇÃO",
     "subfuncao": "PROTEÇÃO E BENEFÍCIOS AO TRABALHADOR",
-    "valor_liquidado_mi": 0.3645
+    "valor_liquidado_mi": 0.4055
   },
   {
     "codigo_ibge": "3203346",
@@ -270994,6 +271018,714 @@
     "funcao": "Outras Despesas",
     "subfuncao": "",
     "valor_liquidado_mi": 18.6259
+  },
+  {
+    "codigo_ibge": "3203353",
+    "ente": "Marilândia",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "funcao_completa",
+    "codigo_funcao": "09",
+    "codigo_subfuncao": "",
+    "funcao": "PREVIDÊNCIA SOCIAL",
+    "subfuncao": "",
+    "valor_liquidado_mi": 0.0388
+  },
+  {
+    "codigo_ibge": "3203353",
+    "ente": "Marilândia",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "09",
+    "codigo_subfuncao": "09122",
+    "funcao": "PREVIDÊNCIA SOCIAL",
+    "subfuncao": "ADMINISTRAÇÃO GERAL",
+    "valor_liquidado_mi": 0.0388
+  },
+  {
+    "codigo_ibge": "3203353",
+    "ente": "Marilândia",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "funcao_completa",
+    "codigo_funcao": "28",
+    "codigo_subfuncao": "",
+    "funcao": "ENCARGOS ESPECIAIS",
+    "subfuncao": "",
+    "valor_liquidado_mi": 0.8541
+  },
+  {
+    "codigo_ibge": "3203353",
+    "ente": "Marilândia",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "28",
+    "codigo_subfuncao": "28846",
+    "funcao": "ENCARGOS ESPECIAIS",
+    "subfuncao": "OUTROS ENCARGOS ESPECIAIS",
+    "valor_liquidado_mi": 0.5966
+  },
+  {
+    "codigo_ibge": "3203353",
+    "ente": "Marilândia",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "28",
+    "codigo_subfuncao": "28843",
+    "funcao": "ENCARGOS ESPECIAIS",
+    "subfuncao": "SERVIÇO DA DÍVIDA INTERNA",
+    "valor_liquidado_mi": 0.2575
+  },
+  {
+    "codigo_ibge": "3203353",
+    "ente": "Marilândia",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "funcao_completa",
+    "codigo_funcao": "08",
+    "codigo_subfuncao": "",
+    "funcao": "ASSISTÊNCIA SOCIAL",
+    "subfuncao": "",
+    "valor_liquidado_mi": 3.7266
+  },
+  {
+    "codigo_ibge": "3203353",
+    "ente": "Marilândia",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "08",
+    "codigo_subfuncao": "08122",
+    "funcao": "ASSISTÊNCIA SOCIAL",
+    "subfuncao": "ADMINISTRAÇÃO GERAL",
+    "valor_liquidado_mi": 1.5329
+  },
+  {
+    "codigo_ibge": "3203353",
+    "ente": "Marilândia",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "08",
+    "codigo_subfuncao": "08245",
+    "funcao": "ASSISTÊNCIA SOCIAL",
+    "subfuncao": "SERVIÇOS SOCIOASSISTENCIAIS",
+    "valor_liquidado_mi": 0.5812
+  },
+  {
+    "codigo_ibge": "3203353",
+    "ente": "Marilândia",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "08",
+    "codigo_subfuncao": "08241",
+    "funcao": "ASSISTÊNCIA SOCIAL",
+    "subfuncao": "ASSISTÊNCIA À PESSOA IDOSA",
+    "valor_liquidado_mi": 0.1219
+  },
+  {
+    "codigo_ibge": "3203353",
+    "ente": "Marilândia",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "08",
+    "codigo_subfuncao": "08244",
+    "funcao": "ASSISTÊNCIA SOCIAL",
+    "subfuncao": "ASSISTÊNCIA COMUNITÁRIA",
+    "valor_liquidado_mi": 1.0384
+  },
+  {
+    "codigo_ibge": "3203353",
+    "ente": "Marilândia",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "08",
+    "codigo_subfuncao": "08243",
+    "funcao": "ASSISTÊNCIA SOCIAL",
+    "subfuncao": "ASSISTÊNCIA À CRIANÇA E AO ADOLESCENTE",
+    "valor_liquidado_mi": 0.4521
+  },
+  {
+    "codigo_ibge": "3203353",
+    "ente": "Marilândia",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "funcao_completa",
+    "codigo_funcao": "24",
+    "codigo_subfuncao": "",
+    "funcao": "COMUNICAÇÕES",
+    "subfuncao": "",
+    "valor_liquidado_mi": 0.0061
+  },
+  {
+    "codigo_ibge": "3203353",
+    "ente": "Marilândia",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "24",
+    "codigo_subfuncao": "24722",
+    "funcao": "COMUNICAÇÕES",
+    "subfuncao": "TELECOMUNICAÇÕES",
+    "valor_liquidado_mi": 0.0061
+  },
+  {
+    "codigo_ibge": "3203353",
+    "ente": "Marilândia",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "funcao_completa",
+    "codigo_funcao": "20",
+    "codigo_subfuncao": "",
+    "funcao": "AGRICULTURA",
+    "subfuncao": "",
+    "valor_liquidado_mi": 5.5579
+  },
+  {
+    "codigo_ibge": "3203353",
+    "ente": "Marilândia",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "20",
+    "codigo_subfuncao": "20122",
+    "funcao": "AGRICULTURA",
+    "subfuncao": "ADMINISTRAÇÃO GERAL",
+    "valor_liquidado_mi": 3.0945
+  },
+  {
+    "codigo_ibge": "3203353",
+    "ente": "Marilândia",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "20",
+    "codigo_subfuncao": "20606",
+    "funcao": "AGRICULTURA",
+    "subfuncao": "EXTENSÃO RURAL",
+    "valor_liquidado_mi": 2.4634
+  },
+  {
+    "codigo_ibge": "3203353",
+    "ente": "Marilândia",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "funcao_completa",
+    "codigo_funcao": "04",
+    "codigo_subfuncao": "",
+    "funcao": "ADMINISTRAÇÃO",
+    "subfuncao": "",
+    "valor_liquidado_mi": 6.0054
+  },
+  {
+    "codigo_ibge": "3203353",
+    "ente": "Marilândia",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "04",
+    "codigo_subfuncao": "04123",
+    "funcao": "ADMINISTRAÇÃO",
+    "subfuncao": "ADMINISTRAÇÃO FINANCEIRA",
+    "valor_liquidado_mi": 0.8937
+  },
+  {
+    "codigo_ibge": "3203353",
+    "ente": "Marilândia",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "04",
+    "codigo_subfuncao": "04126",
+    "funcao": "ADMINISTRAÇÃO",
+    "subfuncao": "TECNOLOGIA DA INFORMAÇÃO",
+    "valor_liquidado_mi": 0.5926
+  },
+  {
+    "codigo_ibge": "3203353",
+    "ente": "Marilândia",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "04",
+    "codigo_subfuncao": "04121",
+    "funcao": "ADMINISTRAÇÃO",
+    "subfuncao": "PLANEJAMENTO E ORÇAMENTO",
+    "valor_liquidado_mi": 0.4993
+  },
+  {
+    "codigo_ibge": "3203353",
+    "ente": "Marilândia",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "04",
+    "codigo_subfuncao": "04124",
+    "funcao": "ADMINISTRAÇÃO",
+    "subfuncao": "CONTROLE INTERNO",
+    "valor_liquidado_mi": 0.1589
+  },
+  {
+    "codigo_ibge": "3203353",
+    "ente": "Marilândia",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "04",
+    "codigo_subfuncao": "04122",
+    "funcao": "ADMINISTRAÇÃO",
+    "subfuncao": "ADMINISTRAÇÃO GERAL",
+    "valor_liquidado_mi": 3.861
+  },
+  {
+    "codigo_ibge": "3203353",
+    "ente": "Marilândia",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "funcao_completa",
+    "codigo_funcao": "10",
+    "codigo_subfuncao": "",
+    "funcao": "SAÚDE",
+    "subfuncao": "",
+    "valor_liquidado_mi": 21.9627
+  },
+  {
+    "codigo_ibge": "3203353",
+    "ente": "Marilândia",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "10",
+    "codigo_subfuncao": "10122",
+    "funcao": "SAÚDE",
+    "subfuncao": "ADMINISTRAÇÃO GERAL",
+    "valor_liquidado_mi": 3.0105
+  },
+  {
+    "codigo_ibge": "3203353",
+    "ente": "Marilândia",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "10",
+    "codigo_subfuncao": "10305",
+    "funcao": "SAÚDE",
+    "subfuncao": "VIGILÂNCIA EPIDEMIOLÓGICA",
+    "valor_liquidado_mi": 0.547
+  },
+  {
+    "codigo_ibge": "3203353",
+    "ente": "Marilândia",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "10",
+    "codigo_subfuncao": "10301",
+    "funcao": "SAÚDE",
+    "subfuncao": "ATENÇÃO BÁSICA",
+    "valor_liquidado_mi": 11.5612
+  },
+  {
+    "codigo_ibge": "3203353",
+    "ente": "Marilândia",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "10",
+    "codigo_subfuncao": "10302",
+    "funcao": "SAÚDE",
+    "subfuncao": "ASSISTÊNCIA HOSPITALAR E AMBULATORIAL",
+    "valor_liquidado_mi": 6.0531
+  },
+  {
+    "codigo_ibge": "3203353",
+    "ente": "Marilândia",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "10",
+    "codigo_subfuncao": "10303",
+    "funcao": "SAÚDE",
+    "subfuncao": "SUPORTE PROFILÁTICO E TERAPÊUTICO",
+    "valor_liquidado_mi": 0.791
+  },
+  {
+    "codigo_ibge": "3203353",
+    "ente": "Marilândia",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "funcao_completa",
+    "codigo_funcao": "18",
+    "codigo_subfuncao": "",
+    "funcao": "GESTÃO AMBIENTAL",
+    "subfuncao": "",
+    "valor_liquidado_mi": 0.371
+  },
+  {
+    "codigo_ibge": "3203353",
+    "ente": "Marilândia",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "18",
+    "codigo_subfuncao": "18541",
+    "funcao": "GESTÃO AMBIENTAL",
+    "subfuncao": "PRESERVAÇÃO E CONSERVAÇÃO AMBIENTAL",
+    "valor_liquidado_mi": 0.09
+  },
+  {
+    "codigo_ibge": "3203353",
+    "ente": "Marilândia",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "18",
+    "codigo_subfuncao": "18122",
+    "funcao": "GESTÃO AMBIENTAL",
+    "subfuncao": "ADMINISTRAÇÃO GERAL",
+    "valor_liquidado_mi": 0.2096
+  },
+  {
+    "codigo_ibge": "3203353",
+    "ente": "Marilândia",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "18",
+    "codigo_subfuncao": "18542",
+    "funcao": "GESTÃO AMBIENTAL",
+    "subfuncao": "CONTROLE AMBIENTAL",
+    "valor_liquidado_mi": 0.0714
+  },
+  {
+    "codigo_ibge": "3203353",
+    "ente": "Marilândia",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "funcao_completa",
+    "codigo_funcao": "17",
+    "codigo_subfuncao": "",
+    "funcao": "SANEAMENTO",
+    "subfuncao": "",
+    "valor_liquidado_mi": 2.5909
+  },
+  {
+    "codigo_ibge": "3203353",
+    "ente": "Marilândia",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "17",
+    "codigo_subfuncao": "17122",
+    "funcao": "SANEAMENTO",
+    "subfuncao": "ADMINISTRAÇÃO GERAL",
+    "valor_liquidado_mi": 0.6055
+  },
+  {
+    "codigo_ibge": "3203353",
+    "ente": "Marilândia",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "17",
+    "codigo_subfuncao": "17512",
+    "funcao": "SANEAMENTO",
+    "subfuncao": "SANEAMENTO BÁSICO URBANO",
+    "valor_liquidado_mi": 1.9651
+  },
+  {
+    "codigo_ibge": "3203353",
+    "ente": "Marilândia",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "17",
+    "codigo_subfuncao": "17331",
+    "funcao": "SANEAMENTO",
+    "subfuncao": "PROTEÇÃO E BENEFÍCIOS AO TRABALHADOR",
+    "valor_liquidado_mi": 0.0203
+  },
+  {
+    "codigo_ibge": "3203353",
+    "ente": "Marilândia",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "funcao_completa",
+    "codigo_funcao": "11",
+    "codigo_subfuncao": "",
+    "funcao": "TRABALHO",
+    "subfuncao": "",
+    "valor_liquidado_mi": 0.904
+  },
+  {
+    "codigo_ibge": "3203353",
+    "ente": "Marilândia",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "11",
+    "codigo_subfuncao": "11331",
+    "funcao": "TRABALHO",
+    "subfuncao": "PROTEÇÃO E BENEFÍCIOS AO TRABALHADOR",
+    "valor_liquidado_mi": 0.904
+  },
+  {
+    "codigo_ibge": "3203353",
+    "ente": "Marilândia",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "funcao_completa",
+    "codigo_funcao": "13",
+    "codigo_subfuncao": "",
+    "funcao": "CULTURA",
+    "subfuncao": "",
+    "valor_liquidado_mi": 1.8945
+  },
+  {
+    "codigo_ibge": "3203353",
+    "ente": "Marilândia",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "13",
+    "codigo_subfuncao": "13392",
+    "funcao": "CULTURA",
+    "subfuncao": "DIFUSÃO CULTURAL",
+    "valor_liquidado_mi": 1.8945
+  },
+  {
+    "codigo_ibge": "3203353",
+    "ente": "Marilândia",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "funcao_completa",
+    "codigo_funcao": "06",
+    "codigo_subfuncao": "",
+    "funcao": "SEGURANÇA PÚBLICA",
+    "subfuncao": "",
+    "valor_liquidado_mi": 0.018
+  },
+  {
+    "codigo_ibge": "3203353",
+    "ente": "Marilândia",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "06",
+    "codigo_subfuncao": "06182",
+    "funcao": "SEGURANÇA PÚBLICA",
+    "subfuncao": "DEFESA CIVIL",
+    "valor_liquidado_mi": 0.018
+  },
+  {
+    "codigo_ibge": "3203353",
+    "ente": "Marilândia",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "funcao_completa",
+    "codigo_funcao": "03",
+    "codigo_subfuncao": "",
+    "funcao": "ESSENCIAL À JUSTIÇA",
+    "subfuncao": "",
+    "valor_liquidado_mi": 0.4575
+  },
+  {
+    "codigo_ibge": "3203353",
+    "ente": "Marilândia",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "03",
+    "codigo_subfuncao": "03092",
+    "funcao": "ESSENCIAL À JUSTIÇA",
+    "subfuncao": "REPRESENTAÇÃO JUDICIAL E EXTRAJUDICIAL",
+    "valor_liquidado_mi": 0.4575
+  },
+  {
+    "codigo_ibge": "3203353",
+    "ente": "Marilândia",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "funcao_completa",
+    "codigo_funcao": "15",
+    "codigo_subfuncao": "",
+    "funcao": "URBANISMO",
+    "subfuncao": "",
+    "valor_liquidado_mi": 15.1625
+  },
+  {
+    "codigo_ibge": "3203353",
+    "ente": "Marilândia",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "15",
+    "codigo_subfuncao": "15512",
+    "funcao": "URBANISMO",
+    "subfuncao": "SANEAMENTO BÁSICO URBANO",
+    "valor_liquidado_mi": 2.813
+  },
+  {
+    "codigo_ibge": "3203353",
+    "ente": "Marilândia",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "15",
+    "codigo_subfuncao": "15122",
+    "funcao": "URBANISMO",
+    "subfuncao": "ADMINISTRAÇÃO GERAL",
+    "valor_liquidado_mi": 3.9396
+  },
+  {
+    "codigo_ibge": "3203353",
+    "ente": "Marilândia",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "15",
+    "codigo_subfuncao": "15452",
+    "funcao": "URBANISMO",
+    "subfuncao": "SERVIÇOS URBANOS",
+    "valor_liquidado_mi": 1.0005
+  },
+  {
+    "codigo_ibge": "3203353",
+    "ente": "Marilândia",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "15",
+    "codigo_subfuncao": "15451",
+    "funcao": "URBANISMO",
+    "subfuncao": "INFRA-ESTRUTURA URBANA",
+    "valor_liquidado_mi": 7.4093
+  },
+  {
+    "codigo_ibge": "3203353",
+    "ente": "Marilândia",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "funcao_completa",
+    "codigo_funcao": "01",
+    "codigo_subfuncao": "",
+    "funcao": "LEGISLATIVA",
+    "subfuncao": "",
+    "valor_liquidado_mi": 2.2066
+  },
+  {
+    "codigo_ibge": "3203353",
+    "ente": "Marilândia",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "01",
+    "codigo_subfuncao": "01031",
+    "funcao": "LEGISLATIVA",
+    "subfuncao": "AÇÃO LEGISLATIVA",
+    "valor_liquidado_mi": 2.2066
+  },
+  {
+    "codigo_ibge": "3203353",
+    "ente": "Marilândia",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "funcao_completa",
+    "codigo_funcao": "27",
+    "codigo_subfuncao": "",
+    "funcao": "DESPORTO E LAZER",
+    "subfuncao": "",
+    "valor_liquidado_mi": 8.943
+  },
+  {
+    "codigo_ibge": "3203353",
+    "ente": "Marilândia",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "27",
+    "codigo_subfuncao": "27813",
+    "funcao": "DESPORTO E LAZER",
+    "subfuncao": "LAZER",
+    "valor_liquidado_mi": 7.3101
+  },
+  {
+    "codigo_ibge": "3203353",
+    "ente": "Marilândia",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "27",
+    "codigo_subfuncao": "27812",
+    "funcao": "DESPORTO E LAZER",
+    "subfuncao": "DESPORTO COMUNITÁRIO",
+    "valor_liquidado_mi": 1.6329
+  },
+  {
+    "codigo_ibge": "3203353",
+    "ente": "Marilândia",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "funcao_completa",
+    "codigo_funcao": "12",
+    "codigo_subfuncao": "",
+    "funcao": "EDUCAÇÃO",
+    "subfuncao": "",
+    "valor_liquidado_mi": 32.4325
+  },
+  {
+    "codigo_ibge": "3203353",
+    "ente": "Marilândia",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "12",
+    "codigo_subfuncao": "12122",
+    "funcao": "EDUCAÇÃO",
+    "subfuncao": "ADMINISTRAÇÃO GERAL",
+    "valor_liquidado_mi": 2.107
+  },
+  {
+    "codigo_ibge": "3203353",
+    "ente": "Marilândia",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "12",
+    "codigo_subfuncao": "12362",
+    "funcao": "EDUCAÇÃO",
+    "subfuncao": "ENSINO MÉDIO",
+    "valor_liquidado_mi": 0.196
+  },
+  {
+    "codigo_ibge": "3203353",
+    "ente": "Marilândia",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "12",
+    "codigo_subfuncao": "12365",
+    "funcao": "EDUCAÇÃO",
+    "subfuncao": "EDUCAÇÃO INFANTIL",
+    "valor_liquidado_mi": 7.6855
+  },
+  {
+    "codigo_ibge": "3203353",
+    "ente": "Marilândia",
+    "tipo": "Município",
+    "ano": 2026,
+    "nivel": "subfuncao",
+    "codigo_funcao": "12",
+    "codigo_subfuncao": "12361",
+    "funcao": "EDUCAÇÃO",
+    "subfuncao": "ENSINO FUNDAMENTAL",
+    "valor_liquidado_mi": 22.4441
   },
   {
     "codigo_ibge": "3203403",
@@ -299796,750 +300528,6 @@
     "valor_liquidado_mi": 30.3069
   },
   {
-    "codigo_ibge": "3203908",
-    "ente": "Nova Venécia",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "funcao_completa",
-    "codigo_funcao": "09",
-    "codigo_subfuncao": "",
-    "funcao": "PREVIDÊNCIA SOCIAL",
-    "subfuncao": "",
-    "valor_liquidado_mi": 0.9405
-  },
-  {
-    "codigo_ibge": "3203908",
-    "ente": "Nova Venécia",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "09",
-    "codigo_subfuncao": "09271",
-    "funcao": "PREVIDÊNCIA SOCIAL",
-    "subfuncao": "PREVIDÊNCIA BÁSICA",
-    "valor_liquidado_mi": 0.9405
-  },
-  {
-    "codigo_ibge": "3203908",
-    "ente": "Nova Venécia",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "funcao_completa",
-    "codigo_funcao": "08",
-    "codigo_subfuncao": "",
-    "funcao": "ASSISTÊNCIA SOCIAL",
-    "subfuncao": "",
-    "valor_liquidado_mi": 6.7406
-  },
-  {
-    "codigo_ibge": "3203908",
-    "ente": "Nova Venécia",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "08",
-    "codigo_subfuncao": "08245",
-    "funcao": "ASSISTÊNCIA SOCIAL",
-    "subfuncao": "SERVIÇOS SOCIOASSISTENCIAIS",
-    "valor_liquidado_mi": 2.7435
-  },
-  {
-    "codigo_ibge": "3203908",
-    "ente": "Nova Venécia",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "08",
-    "codigo_subfuncao": "08122",
-    "funcao": "ASSISTÊNCIA SOCIAL",
-    "subfuncao": "ADMINISTRAÇÃO GERAL",
-    "valor_liquidado_mi": 1.5224
-  },
-  {
-    "codigo_ibge": "3203908",
-    "ente": "Nova Venécia",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "08",
-    "codigo_subfuncao": "08241",
-    "funcao": "ASSISTÊNCIA SOCIAL",
-    "subfuncao": "ASSISTÊNCIA À PESSOA IDOSA",
-    "valor_liquidado_mi": 0.7089
-  },
-  {
-    "codigo_ibge": "3203908",
-    "ente": "Nova Venécia",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "08",
-    "codigo_subfuncao": "08242",
-    "funcao": "ASSISTÊNCIA SOCIAL",
-    "subfuncao": "ASSISTÊNCIA À PESSOA COM DEFICIÊNCIA",
-    "valor_liquidado_mi": 0.3972
-  },
-  {
-    "codigo_ibge": "3203908",
-    "ente": "Nova Venécia",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "08",
-    "codigo_subfuncao": "08244",
-    "funcao": "ASSISTÊNCIA SOCIAL",
-    "subfuncao": "ASSISTÊNCIA COMUNITÁRIA",
-    "valor_liquidado_mi": 0.6733
-  },
-  {
-    "codigo_ibge": "3203908",
-    "ente": "Nova Venécia",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "08",
-    "codigo_subfuncao": "08243",
-    "funcao": "ASSISTÊNCIA SOCIAL",
-    "subfuncao": "ASSISTÊNCIA À CRIANÇA E AO ADOLESCENTE",
-    "valor_liquidado_mi": 0.6953
-  },
-  {
-    "codigo_ibge": "3203908",
-    "ente": "Nova Venécia",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "funcao_completa",
-    "codigo_funcao": "24",
-    "codigo_subfuncao": "",
-    "funcao": "COMUNICAÇÕES",
-    "subfuncao": "",
-    "valor_liquidado_mi": 0.3094
-  },
-  {
-    "codigo_ibge": "3203908",
-    "ente": "Nova Venécia",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "24",
-    "codigo_subfuncao": "24722",
-    "funcao": "COMUNICAÇÕES",
-    "subfuncao": "TELECOMUNICAÇÕES",
-    "valor_liquidado_mi": 0.3094
-  },
-  {
-    "codigo_ibge": "3203908",
-    "ente": "Nova Venécia",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "funcao_completa",
-    "codigo_funcao": "20",
-    "codigo_subfuncao": "",
-    "funcao": "AGRICULTURA",
-    "subfuncao": "",
-    "valor_liquidado_mi": 0.0025
-  },
-  {
-    "codigo_ibge": "3203908",
-    "ente": "Nova Venécia",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "20",
-    "codigo_subfuncao": "20608",
-    "funcao": "AGRICULTURA",
-    "subfuncao": "PROMOÇÃO DA PRODUÇÃO AGROPECUÁRIA",
-    "valor_liquidado_mi": 0.0025
-  },
-  {
-    "codigo_ibge": "3203908",
-    "ente": "Nova Venécia",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "funcao_completa",
-    "codigo_funcao": "16",
-    "codigo_subfuncao": "",
-    "funcao": "HABITAÇÃO",
-    "subfuncao": "",
-    "valor_liquidado_mi": 0.1102
-  },
-  {
-    "codigo_ibge": "3203908",
-    "ente": "Nova Venécia",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "16",
-    "codigo_subfuncao": "16482",
-    "funcao": "HABITAÇÃO",
-    "subfuncao": "HABITAÇÃO URBANA",
-    "valor_liquidado_mi": 0.1102
-  },
-  {
-    "codigo_ibge": "3203908",
-    "ente": "Nova Venécia",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "funcao_completa",
-    "codigo_funcao": "10",
-    "codigo_subfuncao": "",
-    "funcao": "SAÚDE",
-    "subfuncao": "",
-    "valor_liquidado_mi": 74.649
-  },
-  {
-    "codigo_ibge": "3203908",
-    "ente": "Nova Venécia",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "10",
-    "codigo_subfuncao": "10122",
-    "funcao": "SAÚDE",
-    "subfuncao": "ADMINISTRAÇÃO GERAL",
-    "valor_liquidado_mi": 44.3742
-  },
-  {
-    "codigo_ibge": "3203908",
-    "ente": "Nova Venécia",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "10",
-    "codigo_subfuncao": "10304",
-    "funcao": "SAÚDE",
-    "subfuncao": "VIGILÂNCIA SANITÁRIA",
-    "valor_liquidado_mi": 1.7195
-  },
-  {
-    "codigo_ibge": "3203908",
-    "ente": "Nova Venécia",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "10",
-    "codigo_subfuncao": "10305",
-    "funcao": "SAÚDE",
-    "subfuncao": "VIGILÂNCIA EPIDEMIOLÓGICA",
-    "valor_liquidado_mi": 1.3554
-  },
-  {
-    "codigo_ibge": "3203908",
-    "ente": "Nova Venécia",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "10",
-    "codigo_subfuncao": "10301",
-    "funcao": "SAÚDE",
-    "subfuncao": "ATENÇÃO BÁSICA",
-    "valor_liquidado_mi": 11.9438
-  },
-  {
-    "codigo_ibge": "3203908",
-    "ente": "Nova Venécia",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "10",
-    "codigo_subfuncao": "10306",
-    "funcao": "SAÚDE",
-    "subfuncao": "ALIMENTAÇÃO E NUTRIÇÃO",
-    "valor_liquidado_mi": 0.0371
-  },
-  {
-    "codigo_ibge": "3203908",
-    "ente": "Nova Venécia",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "10",
-    "codigo_subfuncao": "10302",
-    "funcao": "SAÚDE",
-    "subfuncao": "ASSISTÊNCIA HOSPITALAR E AMBULATORIAL",
-    "valor_liquidado_mi": 13.7659
-  },
-  {
-    "codigo_ibge": "3203908",
-    "ente": "Nova Venécia",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "10",
-    "codigo_subfuncao": "10303",
-    "funcao": "SAÚDE",
-    "subfuncao": "SUPORTE PROFILÁTICO E TERAPÊUTICO",
-    "valor_liquidado_mi": 1.4532
-  },
-  {
-    "codigo_ibge": "3203908",
-    "ente": "Nova Venécia",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "funcao_completa",
-    "codigo_funcao": "04",
-    "codigo_subfuncao": "",
-    "funcao": "ADMINISTRAÇÃO",
-    "subfuncao": "",
-    "valor_liquidado_mi": 47.4654
-  },
-  {
-    "codigo_ibge": "3203908",
-    "ente": "Nova Venécia",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "04",
-    "codigo_subfuncao": "04123",
-    "funcao": "ADMINISTRAÇÃO",
-    "subfuncao": "ADMINISTRAÇÃO FINANCEIRA",
-    "valor_liquidado_mi": 4.8095
-  },
-  {
-    "codigo_ibge": "3203908",
-    "ente": "Nova Venécia",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "04",
-    "codigo_subfuncao": "04331",
-    "funcao": "ADMINISTRAÇÃO",
-    "subfuncao": "PROTEÇÃO E BENEFÍCIOS AO TRABALHADOR",
-    "valor_liquidado_mi": 3.2049
-  },
-  {
-    "codigo_ibge": "3203908",
-    "ente": "Nova Venécia",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "04",
-    "codigo_subfuncao": "04122",
-    "funcao": "ADMINISTRAÇÃO",
-    "subfuncao": "ADMINISTRAÇÃO GERAL",
-    "valor_liquidado_mi": 39.451
-  },
-  {
-    "codigo_ibge": "3203908",
-    "ente": "Nova Venécia",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "funcao_completa",
-    "codigo_funcao": "18",
-    "codigo_subfuncao": "",
-    "funcao": "GESTÃO AMBIENTAL",
-    "subfuncao": "",
-    "valor_liquidado_mi": 2.5802
-  },
-  {
-    "codigo_ibge": "3203908",
-    "ente": "Nova Venécia",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "18",
-    "codigo_subfuncao": "18541",
-    "funcao": "GESTÃO AMBIENTAL",
-    "subfuncao": "PRESERVAÇÃO E CONSERVAÇÃO AMBIENTAL",
-    "valor_liquidado_mi": 0.5202
-  },
-  {
-    "codigo_ibge": "3203908",
-    "ente": "Nova Venécia",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "18",
-    "codigo_subfuncao": "18542",
-    "funcao": "GESTÃO AMBIENTAL",
-    "subfuncao": "CONTROLE AMBIENTAL",
-    "valor_liquidado_mi": 2.06
-  },
-  {
-    "codigo_ibge": "3203908",
-    "ente": "Nova Venécia",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "funcao_completa",
-    "codigo_funcao": "17",
-    "codigo_subfuncao": "",
-    "funcao": "SANEAMENTO",
-    "subfuncao": "",
-    "valor_liquidado_mi": 0.1396
-  },
-  {
-    "codigo_ibge": "3203908",
-    "ente": "Nova Venécia",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "17",
-    "codigo_subfuncao": "17512",
-    "funcao": "SANEAMENTO",
-    "subfuncao": "SANEAMENTO BÁSICO URBANO",
-    "valor_liquidado_mi": 0.1396
-  },
-  {
-    "codigo_ibge": "3203908",
-    "ente": "Nova Venécia",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "funcao_completa",
-    "codigo_funcao": "13",
-    "codigo_subfuncao": "",
-    "funcao": "CULTURA",
-    "subfuncao": "",
-    "valor_liquidado_mi": 5.7235
-  },
-  {
-    "codigo_ibge": "3203908",
-    "ente": "Nova Venécia",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "13",
-    "codigo_subfuncao": "13392",
-    "funcao": "CULTURA",
-    "subfuncao": "DIFUSÃO CULTURAL",
-    "valor_liquidado_mi": 5.7068
-  },
-  {
-    "codigo_ibge": "3203908",
-    "ente": "Nova Venécia",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "13",
-    "codigo_subfuncao": "13391",
-    "funcao": "CULTURA",
-    "subfuncao": "PATRIMÔNIO HISTÓRICO, ARTÍSTICO E ARQUEOLÓGICO",
-    "valor_liquidado_mi": 0.0166
-  },
-  {
-    "codigo_ibge": "3203908",
-    "ente": "Nova Venécia",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "funcao_completa",
-    "codigo_funcao": "19",
-    "codigo_subfuncao": "",
-    "funcao": "CIÊNCIA E TECNOLOGIA",
-    "subfuncao": "",
-    "valor_liquidado_mi": 0.0101
-  },
-  {
-    "codigo_ibge": "3203908",
-    "ente": "Nova Venécia",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "19",
-    "codigo_subfuncao": "19571",
-    "funcao": "CIÊNCIA E TECNOLOGIA",
-    "subfuncao": "DESENVOLVIMENTO CIENTÍFICO",
-    "valor_liquidado_mi": 0.0101
-  },
-  {
-    "codigo_ibge": "3203908",
-    "ente": "Nova Venécia",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "funcao_completa",
-    "codigo_funcao": "06",
-    "codigo_subfuncao": "",
-    "funcao": "SEGURANÇA PÚBLICA",
-    "subfuncao": "",
-    "valor_liquidado_mi": 0.2922
-  },
-  {
-    "codigo_ibge": "3203908",
-    "ente": "Nova Venécia",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "06",
-    "codigo_subfuncao": "06183",
-    "funcao": "SEGURANÇA PÚBLICA",
-    "subfuncao": "INFORMAÇÃO E INTELIGÊNCIA",
-    "valor_liquidado_mi": 0.095
-  },
-  {
-    "codigo_ibge": "3203908",
-    "ente": "Nova Venécia",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "06",
-    "codigo_subfuncao": "06182",
-    "funcao": "SEGURANÇA PÚBLICA",
-    "subfuncao": "DEFESA CIVIL",
-    "valor_liquidado_mi": 0.1972
-  },
-  {
-    "codigo_ibge": "3203908",
-    "ente": "Nova Venécia",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "funcao_completa",
-    "codigo_funcao": "15",
-    "codigo_subfuncao": "",
-    "funcao": "URBANISMO",
-    "subfuncao": "",
-    "valor_liquidado_mi": 20.7862
-  },
-  {
-    "codigo_ibge": "3203908",
-    "ente": "Nova Venécia",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "15",
-    "codigo_subfuncao": "15452",
-    "funcao": "URBANISMO",
-    "subfuncao": "SERVIÇOS URBANOS",
-    "valor_liquidado_mi": 9.5657
-  },
-  {
-    "codigo_ibge": "3203908",
-    "ente": "Nova Venécia",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "15",
-    "codigo_subfuncao": "15451",
-    "funcao": "URBANISMO",
-    "subfuncao": "INFRA-ESTRUTURA URBANA",
-    "valor_liquidado_mi": 11.2206
-  },
-  {
-    "codigo_ibge": "3203908",
-    "ente": "Nova Venécia",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "funcao_completa",
-    "codigo_funcao": "01",
-    "codigo_subfuncao": "",
-    "funcao": "LEGISLATIVA",
-    "subfuncao": "",
-    "valor_liquidado_mi": 7.5644
-  },
-  {
-    "codigo_ibge": "3203908",
-    "ente": "Nova Venécia",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "01",
-    "codigo_subfuncao": "01031",
-    "funcao": "LEGISLATIVA",
-    "subfuncao": "AÇÃO LEGISLATIVA",
-    "valor_liquidado_mi": 7.1234
-  },
-  {
-    "codigo_ibge": "3203908",
-    "ente": "Nova Venécia",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "01",
-    "codigo_subfuncao": "01122",
-    "funcao": "LEGISLATIVA",
-    "subfuncao": "ADMINISTRAÇÃO GERAL",
-    "valor_liquidado_mi": 0.4409
-  },
-  {
-    "codigo_ibge": "3203908",
-    "ente": "Nova Venécia",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "funcao_completa",
-    "codigo_funcao": "26",
-    "codigo_subfuncao": "",
-    "funcao": "TRANSPORTE",
-    "subfuncao": "",
-    "valor_liquidado_mi": 10.0411
-  },
-  {
-    "codigo_ibge": "3203908",
-    "ente": "Nova Venécia",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "26",
-    "codigo_subfuncao": "26782",
-    "funcao": "TRANSPORTE",
-    "subfuncao": "TRANSPORTE RODOVIÁRIO",
-    "valor_liquidado_mi": 10.0411
-  },
-  {
-    "codigo_ibge": "3203908",
-    "ente": "Nova Venécia",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "funcao_completa",
-    "codigo_funcao": "23",
-    "codigo_subfuncao": "",
-    "funcao": "COMÉRCIO E SERVIÇOS",
-    "subfuncao": "",
-    "valor_liquidado_mi": 5.1865
-  },
-  {
-    "codigo_ibge": "3203908",
-    "ente": "Nova Venécia",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "23",
-    "codigo_subfuncao": "23691",
-    "funcao": "COMÉRCIO E SERVIÇOS",
-    "subfuncao": "PROMOÇÃO COMERCIAL",
-    "valor_liquidado_mi": 3.1772
-  },
-  {
-    "codigo_ibge": "3203908",
-    "ente": "Nova Venécia",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "23",
-    "codigo_subfuncao": "23692",
-    "funcao": "COMÉRCIO E SERVIÇOS",
-    "subfuncao": "COMERCIALIZAÇÃO",
-    "valor_liquidado_mi": 2.0093
-  },
-  {
-    "codigo_ibge": "3203908",
-    "ente": "Nova Venécia",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "funcao_completa",
-    "codigo_funcao": "27",
-    "codigo_subfuncao": "",
-    "funcao": "DESPORTO E LAZER",
-    "subfuncao": "",
-    "valor_liquidado_mi": 0.7071
-  },
-  {
-    "codigo_ibge": "3203908",
-    "ente": "Nova Venécia",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "27",
-    "codigo_subfuncao": "27813",
-    "funcao": "DESPORTO E LAZER",
-    "subfuncao": "LAZER",
-    "valor_liquidado_mi": 0.568
-  },
-  {
-    "codigo_ibge": "3203908",
-    "ente": "Nova Venécia",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "27",
-    "codigo_subfuncao": "27812",
-    "funcao": "DESPORTO E LAZER",
-    "subfuncao": "DESPORTO COMUNITÁRIO",
-    "valor_liquidado_mi": 0.1391
-  },
-  {
-    "codigo_ibge": "3203908",
-    "ente": "Nova Venécia",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "funcao_completa",
-    "codigo_funcao": "12",
-    "codigo_subfuncao": "",
-    "funcao": "EDUCAÇÃO",
-    "subfuncao": "",
-    "valor_liquidado_mi": 87.9186
-  },
-  {
-    "codigo_ibge": "3203908",
-    "ente": "Nova Venécia",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "12",
-    "codigo_subfuncao": "12367",
-    "funcao": "EDUCAÇÃO",
-    "subfuncao": "EDUCAÇÃO ESPECIAL",
-    "valor_liquidado_mi": 6.6809
-  },
-  {
-    "codigo_ibge": "3203908",
-    "ente": "Nova Venécia",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "12",
-    "codigo_subfuncao": "12122",
-    "funcao": "EDUCAÇÃO",
-    "subfuncao": "ADMINISTRAÇÃO GERAL",
-    "valor_liquidado_mi": 7.216
-  },
-  {
-    "codigo_ibge": "3203908",
-    "ente": "Nova Venécia",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "12",
-    "codigo_subfuncao": "12306",
-    "funcao": "EDUCAÇÃO",
-    "subfuncao": "ALIMENTAÇÃO E NUTRIÇÃO",
-    "valor_liquidado_mi": 4.0013
-  },
-  {
-    "codigo_ibge": "3203908",
-    "ente": "Nova Venécia",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "12",
-    "codigo_subfuncao": "12365",
-    "funcao": "EDUCAÇÃO",
-    "subfuncao": "EDUCAÇÃO INFANTIL",
-    "valor_liquidado_mi": 22.9365
-  },
-  {
-    "codigo_ibge": "3203908",
-    "ente": "Nova Venécia",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "12",
-    "codigo_subfuncao": "12361",
-    "funcao": "EDUCAÇÃO",
-    "subfuncao": "ENSINO FUNDAMENTAL",
-    "valor_liquidado_mi": 47.0765
-  },
-  {
-    "codigo_ibge": "3203908",
-    "ente": "Nova Venécia",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "12",
-    "codigo_subfuncao": "12366",
-    "funcao": "EDUCAÇÃO",
-    "subfuncao": "EDUCAÇÃO DE JOVENS E ADULTOS",
-    "valor_liquidado_mi": 0.0004
-  },
-  {
-    "codigo_ibge": "3203908",
-    "ente": "Nova Venécia",
-    "tipo": "Município",
-    "ano": 2026,
-    "nivel": "subfuncao",
-    "codigo_funcao": "12",
-    "codigo_subfuncao": "12128",
-    "funcao": "EDUCAÇÃO",
-    "subfuncao": "FORMAÇÃO DE RECURSOS HUMANOS",
-    "valor_liquidado_mi": 0.007
-  },
-  {
     "codigo_ibge": "3204005",
     "ente": "Pancas",
     "tipo": "Município",
@@ -314133,7 +314121,7 @@
     "codigo_subfuncao": "",
     "funcao": "Educação",
     "subfuncao": "",
-    "valor_liquidado_mi": 59.9645
+    "valor_liquidado_mi": 65.3782
   },
   {
     "codigo_ibge": "3204104",
@@ -314145,7 +314133,7 @@
     "codigo_subfuncao": "",
     "funcao": "Saúde",
     "subfuncao": "",
-    "valor_liquidado_mi": 37.5368
+    "valor_liquidado_mi": 40.9908
   },
   {
     "codigo_ibge": "3204104",
@@ -314157,7 +314145,7 @@
     "codigo_subfuncao": "",
     "funcao": "Administração",
     "subfuncao": "",
-    "valor_liquidado_mi": 27.7175
+    "valor_liquidado_mi": 30.6377
   },
   {
     "codigo_ibge": "3204104",
@@ -314169,7 +314157,7 @@
     "codigo_subfuncao": "",
     "funcao": "Urbanismo",
     "subfuncao": "",
-    "valor_liquidado_mi": 20.8986
+    "valor_liquidado_mi": 22.4361
   },
   {
     "codigo_ibge": "3204104",
@@ -314181,7 +314169,7 @@
     "codigo_subfuncao": "",
     "funcao": "Assistência Social",
     "subfuncao": "",
-    "valor_liquidado_mi": 6.2145
+    "valor_liquidado_mi": 7.011
   },
   {
     "codigo_ibge": "3204104",
@@ -314193,7 +314181,7 @@
     "codigo_subfuncao": "",
     "funcao": "Outras Despesas",
     "subfuncao": "",
-    "valor_liquidado_mi": 16.1073
+    "valor_liquidado_mi": 17.2384
   },
   {
     "codigo_ibge": "3204104",
@@ -314205,7 +314193,7 @@
     "codigo_subfuncao": "",
     "funcao": "ASSISTÊNCIA SOCIAL",
     "subfuncao": "",
-    "valor_liquidado_mi": 6.2145
+    "valor_liquidado_mi": 7.011
   },
   {
     "codigo_ibge": "3204104",
@@ -314217,7 +314205,7 @@
     "codigo_subfuncao": "08122",
     "funcao": "ASSISTÊNCIA SOCIAL",
     "subfuncao": "ADMINISTRAÇÃO GERAL",
-    "valor_liquidado_mi": 1.516
+    "valor_liquidado_mi": 1.7279
   },
   {
     "codigo_ibge": "3204104",
@@ -314229,7 +314217,7 @@
     "codigo_subfuncao": "08241",
     "funcao": "ASSISTÊNCIA SOCIAL",
     "subfuncao": "ASSISTÊNCIA À PESSOA IDOSA",
-    "valor_liquidado_mi": 1.2601
+    "valor_liquidado_mi": 1.3851
   },
   {
     "codigo_ibge": "3204104",
@@ -314253,7 +314241,7 @@
     "codigo_subfuncao": "08244",
     "funcao": "ASSISTÊNCIA SOCIAL",
     "subfuncao": "ASSISTÊNCIA COMUNITÁRIA",
-    "valor_liquidado_mi": 2.2817
+    "valor_liquidado_mi": 2.6626
   },
   {
     "codigo_ibge": "3204104",
@@ -314265,7 +314253,7 @@
     "codigo_subfuncao": "08243",
     "funcao": "ASSISTÊNCIA SOCIAL",
     "subfuncao": "ASSISTÊNCIA À CRIANÇA E AO ADOLESCENTE",
-    "valor_liquidado_mi": 1.0935
+    "valor_liquidado_mi": 1.1722
   },
   {
     "codigo_ibge": "3204104",
@@ -314277,7 +314265,7 @@
     "codigo_subfuncao": "",
     "funcao": "AGRICULTURA",
     "subfuncao": "",
-    "valor_liquidado_mi": 5.2886
+    "valor_liquidado_mi": 5.5854
   },
   {
     "codigo_ibge": "3204104",
@@ -314289,7 +314277,7 @@
     "codigo_subfuncao": "20605",
     "funcao": "AGRICULTURA",
     "subfuncao": "ABASTECIMENTO",
-    "valor_liquidado_mi": 5.0664
+    "valor_liquidado_mi": 5.3632
   },
   {
     "codigo_ibge": "3204104",
@@ -314313,7 +314301,7 @@
     "codigo_subfuncao": "",
     "funcao": "SAÚDE",
     "subfuncao": "",
-    "valor_liquidado_mi": 37.5368
+    "valor_liquidado_mi": 40.9908
   },
   {
     "codigo_ibge": "3204104",
@@ -314325,7 +314313,7 @@
     "codigo_subfuncao": "10122",
     "funcao": "SAÚDE",
     "subfuncao": "ADMINISTRAÇÃO GERAL",
-    "valor_liquidado_mi": 14.277
+    "valor_liquidado_mi": 15.6022
   },
   {
     "codigo_ibge": "3204104",
@@ -314337,7 +314325,7 @@
     "codigo_subfuncao": "10304",
     "funcao": "SAÚDE",
     "subfuncao": "VIGILÂNCIA SANITÁRIA",
-    "valor_liquidado_mi": 0.298
+    "valor_liquidado_mi": 0.3143
   },
   {
     "codigo_ibge": "3204104",
@@ -314349,7 +314337,7 @@
     "codigo_subfuncao": "10305",
     "funcao": "SAÚDE",
     "subfuncao": "VIGILÂNCIA EPIDEMIOLÓGICA",
-    "valor_liquidado_mi": 0.7598
+    "valor_liquidado_mi": 0.8586
   },
   {
     "codigo_ibge": "3204104",
@@ -314361,7 +314349,7 @@
     "codigo_subfuncao": "10301",
     "funcao": "SAÚDE",
     "subfuncao": "ATENÇÃO BÁSICA",
-    "valor_liquidado_mi": 12.247
+    "valor_liquidado_mi": 13.4409
   },
   {
     "codigo_ibge": "3204104",
@@ -314373,7 +314361,7 @@
     "codigo_subfuncao": "10302",
     "funcao": "SAÚDE",
     "subfuncao": "ASSISTÊNCIA HOSPITALAR E AMBULATORIAL",
-    "valor_liquidado_mi": 8.8216
+    "valor_liquidado_mi": 9.5613
   },
   {
     "codigo_ibge": "3204104",
@@ -314385,7 +314373,7 @@
     "codigo_subfuncao": "10303",
     "funcao": "SAÚDE",
     "subfuncao": "SUPORTE PROFILÁTICO E TERAPÊUTICO",
-    "valor_liquidado_mi": 1.1334
+    "valor_liquidado_mi": 1.2136
   },
   {
     "codigo_ibge": "3204104",
@@ -314397,7 +314385,7 @@
     "codigo_subfuncao": "",
     "funcao": "ADMINISTRAÇÃO",
     "subfuncao": "",
-    "valor_liquidado_mi": 27.7175
+    "valor_liquidado_mi": 30.6377
   },
   {
     "codigo_ibge": "3204104",
@@ -314409,7 +314397,7 @@
     "codigo_subfuncao": "04123",
     "funcao": "ADMINISTRAÇÃO",
     "subfuncao": "ADMINISTRAÇÃO FINANCEIRA",
-    "valor_liquidado_mi": 6.5978
+    "valor_liquidado_mi": 7.2487
   },
   {
     "codigo_ibge": "3204104",
@@ -314421,7 +314409,7 @@
     "codigo_subfuncao": "04121",
     "funcao": "ADMINISTRAÇÃO",
     "subfuncao": "PLANEJAMENTO E ORÇAMENTO",
-    "valor_liquidado_mi": 5.2722
+    "valor_liquidado_mi": 5.6993
   },
   {
     "codigo_ibge": "3204104",
@@ -314433,7 +314421,7 @@
     "codigo_subfuncao": "04122",
     "funcao": "ADMINISTRAÇÃO",
     "subfuncao": "ADMINISTRAÇÃO GERAL",
-    "valor_liquidado_mi": 14.6076
+    "valor_liquidado_mi": 16.4152
   },
   {
     "codigo_ibge": "3204104",
@@ -314445,7 +314433,7 @@
     "codigo_subfuncao": "04129",
     "funcao": "ADMINISTRAÇÃO",
     "subfuncao": "ADMINISTRAÇÃO DE RECEITAS",
-    "valor_liquidado_mi": 1.2399
+    "valor_liquidado_mi": 1.2746
   },
   {
     "codigo_ibge": "3204104",
@@ -314457,7 +314445,7 @@
     "codigo_subfuncao": "",
     "funcao": "GESTÃO AMBIENTAL",
     "subfuncao": "",
-    "valor_liquidado_mi": 0.3583
+    "valor_liquidado_mi": 0.3587
   },
   {
     "codigo_ibge": "3204104",
@@ -314469,7 +314457,7 @@
     "codigo_subfuncao": "18541",
     "funcao": "GESTÃO AMBIENTAL",
     "subfuncao": "PRESERVAÇÃO E CONSERVAÇÃO AMBIENTAL",
-    "valor_liquidado_mi": 0.0008
+    "valor_liquidado_mi": 0.0012
   },
   {
     "codigo_ibge": "3204104",
@@ -314529,7 +314517,7 @@
     "codigo_subfuncao": "",
     "funcao": "CULTURA",
     "subfuncao": "",
-    "valor_liquidado_mi": 4.3457
+    "valor_liquidado_mi": 4.5939
   },
   {
     "codigo_ibge": "3204104",
@@ -314541,7 +314529,7 @@
     "codigo_subfuncao": "13122",
     "funcao": "CULTURA",
     "subfuncao": "ADMINISTRAÇÃO GERAL",
-    "valor_liquidado_mi": 4.1595
+    "valor_liquidado_mi": 4.3924
   },
   {
     "codigo_ibge": "3204104",
@@ -314553,7 +314541,7 @@
     "codigo_subfuncao": "13392",
     "funcao": "CULTURA",
     "subfuncao": "DIFUSÃO CULTURAL",
-    "valor_liquidado_mi": 0.1861
+    "valor_liquidado_mi": 0.2015
   },
   {
     "codigo_ibge": "3204104",
@@ -314565,7 +314553,7 @@
     "codigo_subfuncao": "",
     "funcao": "URBANISMO",
     "subfuncao": "",
-    "valor_liquidado_mi": 20.8986
+    "valor_liquidado_mi": 22.4361
   },
   {
     "codigo_ibge": "3204104",
@@ -314589,7 +314577,7 @@
     "codigo_subfuncao": "15451",
     "funcao": "URBANISMO",
     "subfuncao": "INFRA-ESTRUTURA URBANA",
-    "valor_liquidado_mi": 18.1093
+    "valor_liquidado_mi": 19.6468
   },
   {
     "codigo_ibge": "3204104",
@@ -314613,7 +314601,7 @@
     "codigo_subfuncao": "",
     "funcao": "LEGISLATIVA",
     "subfuncao": "",
-    "valor_liquidado_mi": 4.3529
+    "valor_liquidado_mi": 4.7369
   },
   {
     "codigo_ibge": "3204104",
@@ -314625,7 +314613,7 @@
     "codigo_subfuncao": "01031",
     "funcao": "LEGISLATIVA",
     "subfuncao": "AÇÃO LEGISLATIVA",
-    "valor_liquidado_mi": 4.3529
+    "valor_liquidado_mi": 4.7369
   },
   {
     "codigo_ibge": "3204104",
@@ -314637,7 +314625,7 @@
     "codigo_subfuncao": "",
     "funcao": "DESPORTO E LAZER",
     "subfuncao": "",
-    "valor_liquidado_mi": 1.6315
+    "valor_liquidado_mi": 1.8331
   },
   {
     "codigo_ibge": "3204104",
@@ -314649,7 +314637,7 @@
     "codigo_subfuncao": "27813",
     "funcao": "DESPORTO E LAZER",
     "subfuncao": "LAZER",
-    "valor_liquidado_mi": 1.5109
+    "valor_liquidado_mi": 1.6807
   },
   {
     "codigo_ibge": "3204104",
@@ -314661,7 +314649,7 @@
     "codigo_subfuncao": "27122",
     "funcao": "DESPORTO E LAZER",
     "subfuncao": "ADMINISTRAÇÃO GERAL",
-    "valor_liquidado_mi": 0.1206
+    "valor_liquidado_mi": 0.1525
   },
   {
     "codigo_ibge": "3204104",
@@ -314673,7 +314661,7 @@
     "codigo_subfuncao": "",
     "funcao": "EDUCAÇÃO",
     "subfuncao": "",
-    "valor_liquidado_mi": 59.9645
+    "valor_liquidado_mi": 65.3782
   },
   {
     "codigo_ibge": "3204104",
@@ -314685,7 +314673,7 @@
     "codigo_subfuncao": "12122",
     "funcao": "EDUCAÇÃO",
     "subfuncao": "ADMINISTRAÇÃO GERAL",
-    "valor_liquidado_mi": 17.8953
+    "valor_liquidado_mi": 21.096
   },
   {
     "codigo_ibge": "3204104",
@@ -314697,7 +314685,7 @@
     "codigo_subfuncao": "12364",
     "funcao": "EDUCAÇÃO",
     "subfuncao": "ENSINO SUPERIOR",
-    "valor_liquidado_mi": 0.1154
+    "valor_liquidado_mi": 0.1236
   },
   {
     "codigo_ibge": "3204104",
@@ -314709,7 +314697,7 @@
     "codigo_subfuncao": "12367",
     "funcao": "EDUCAÇÃO",
     "subfuncao": "EDUCAÇÃO ESPECIAL",
-    "valor_liquidado_mi": 0.0221
+    "valor_liquidado_mi": 0.0235
   },
   {
     "codigo_ibge": "3204104",
@@ -314721,7 +314709,7 @@
     "codigo_subfuncao": "12362",
     "funcao": "EDUCAÇÃO",
     "subfuncao": "ENSINO MÉDIO",
-    "valor_liquidado_mi": 0.1945
+    "valor_liquidado_mi": 0.2506
   },
   {
     "codigo_ibge": "3204104",
@@ -314733,7 +314721,7 @@
     "codigo_subfuncao": "12306",
     "funcao": "EDUCAÇÃO",
     "subfuncao": "ALIMENTAÇÃO E NUTRIÇÃO",
-    "valor_liquidado_mi": 2.4657
+    "valor_liquidado_mi": 2.752
   },
   {
     "codigo_ibge": "3204104",
@@ -314745,7 +314733,7 @@
     "codigo_subfuncao": "12365",
     "funcao": "EDUCAÇÃO",
     "subfuncao": "EDUCAÇÃO INFANTIL",
-    "valor_liquidado_mi": 12.8795
+    "valor_liquidado_mi": 13.7958
   },
   {
     "codigo_ibge": "3204104",
@@ -314757,7 +314745,7 @@
     "codigo_subfuncao": "12361",
     "funcao": "EDUCAÇÃO",
     "subfuncao": "ENSINO FUNDAMENTAL",
-    "valor_liquidado_mi": 26.3503
+    "valor_liquidado_mi": 27.2911
   },
   {
     "codigo_ibge": "3204104",
@@ -314769,7 +314757,7 @@
     "codigo_subfuncao": "12366",
     "funcao": "EDUCAÇÃO",
     "subfuncao": "EDUCAÇÃO DE JOVENS E ADULTOS",
-    "valor_liquidado_mi": 0.0418
+    "valor_liquidado_mi": 0.0455
   },
   {
     "codigo_ibge": "3204203",
@@ -323661,7 +323649,7 @@
     "codigo_subfuncao": "",
     "funcao": "Saúde",
     "subfuncao": "",
-    "valor_liquidado_mi": 16.2247
+    "valor_liquidado_mi": 17.7286
   },
   {
     "codigo_ibge": "3204252",
@@ -323673,7 +323661,7 @@
     "codigo_subfuncao": "",
     "funcao": "Educação",
     "subfuncao": "",
-    "valor_liquidado_mi": 14.8371
+    "valor_liquidado_mi": 16.7264
   },
   {
     "codigo_ibge": "3204252",
@@ -323685,7 +323673,7 @@
     "codigo_subfuncao": "",
     "funcao": "Administração",
     "subfuncao": "",
-    "valor_liquidado_mi": 5.5522
+    "valor_liquidado_mi": 6.0748
   },
   {
     "codigo_ibge": "3204252",
@@ -323697,7 +323685,7 @@
     "codigo_subfuncao": "",
     "funcao": "Assistência Social",
     "subfuncao": "",
-    "valor_liquidado_mi": 4.6922
+    "valor_liquidado_mi": 5.0315
   },
   {
     "codigo_ibge": "3204252",
@@ -323709,7 +323697,7 @@
     "codigo_subfuncao": "",
     "funcao": "Urbanismo",
     "subfuncao": "",
-    "valor_liquidado_mi": 4.5104
+    "valor_liquidado_mi": 5.0231
   },
   {
     "codigo_ibge": "3204252",
@@ -323721,7 +323709,7 @@
     "codigo_subfuncao": "",
     "funcao": "Outras Despesas",
     "subfuncao": "",
-    "valor_liquidado_mi": 12.8385
+    "valor_liquidado_mi": 13.8958
   },
   {
     "codigo_ibge": "3204252",
@@ -323733,7 +323721,7 @@
     "codigo_subfuncao": "",
     "funcao": "ASSISTÊNCIA SOCIAL",
     "subfuncao": "",
-    "valor_liquidado_mi": 4.6922
+    "valor_liquidado_mi": 5.0315
   },
   {
     "codigo_ibge": "3204252",
@@ -323745,7 +323733,7 @@
     "codigo_subfuncao": "08122",
     "funcao": "ASSISTÊNCIA SOCIAL",
     "subfuncao": "ADMINISTRAÇÃO GERAL",
-    "valor_liquidado_mi": 2.5018
+    "valor_liquidado_mi": 2.7156
   },
   {
     "codigo_ibge": "3204252",
@@ -323757,7 +323745,7 @@
     "codigo_subfuncao": "08241",
     "funcao": "ASSISTÊNCIA SOCIAL",
     "subfuncao": "ASSISTÊNCIA À PESSOA IDOSA",
-    "valor_liquidado_mi": 1.0563
+    "valor_liquidado_mi": 1.0932
   },
   {
     "codigo_ibge": "3204252",
@@ -323781,7 +323769,7 @@
     "codigo_subfuncao": "08244",
     "funcao": "ASSISTÊNCIA SOCIAL",
     "subfuncao": "ASSISTÊNCIA COMUNITÁRIA",
-    "valor_liquidado_mi": 0.8071
+    "valor_liquidado_mi": 0.8902
   },
   {
     "codigo_ibge": "3204252",
@@ -323793,7 +323781,7 @@
     "codigo_subfuncao": "08243",
     "funcao": "ASSISTÊNCIA SOCIAL",
     "subfuncao": "ASSISTÊNCIA À CRIANÇA E AO ADOLESCENTE",
-    "valor_liquidado_mi": 0.326
+    "valor_liquidado_mi": 0.3316
   },
   {
     "codigo_ibge": "3204252",
@@ -323805,7 +323793,7 @@
     "codigo_subfuncao": "",
     "funcao": "AGRICULTURA",
     "subfuncao": "",
-    "valor_liquidado_mi": 1.8089
+    "valor_liquidado_mi": 2.0591
   },
   {
     "codigo_ibge": "3204252",
@@ -323829,7 +323817,7 @@
     "codigo_subfuncao": "20122",
     "funcao": "AGRICULTURA",
     "subfuncao": "ADMINISTRAÇÃO GERAL",
-    "valor_liquidado_mi": 0.084
+    "valor_liquidado_mi": 0.0914
   },
   {
     "codigo_ibge": "3204252",
@@ -323841,7 +323829,7 @@
     "codigo_subfuncao": "20606",
     "funcao": "AGRICULTURA",
     "subfuncao": "EXTENSÃO RURAL",
-    "valor_liquidado_mi": 1.4999
+    "valor_liquidado_mi": 1.7428
   },
   {
     "codigo_ibge": "3204252",
@@ -323853,7 +323841,7 @@
     "codigo_subfuncao": "",
     "funcao": "ADMINISTRAÇÃO",
     "subfuncao": "",
-    "valor_liquidado_mi": 5.5522
+    "valor_liquidado_mi": 6.0748
   },
   {
     "codigo_ibge": "3204252",
@@ -323865,7 +323853,7 @@
     "codigo_subfuncao": "04123",
     "funcao": "ADMINISTRAÇÃO",
     "subfuncao": "ADMINISTRAÇÃO FINANCEIRA",
-    "valor_liquidado_mi": 0.2892
+    "valor_liquidado_mi": 0.3197
   },
   {
     "codigo_ibge": "3204252",
@@ -323877,7 +323865,7 @@
     "codigo_subfuncao": "04121",
     "funcao": "ADMINISTRAÇÃO",
     "subfuncao": "PLANEJAMENTO E ORÇAMENTO",
-    "valor_liquidado_mi": 0.0222
+    "valor_liquidado_mi": 0.0243
   },
   {
     "codigo_ibge": "3204252",
@@ -323889,7 +323877,7 @@
     "codigo_subfuncao": "04122",
     "funcao": "ADMINISTRAÇÃO",
     "subfuncao": "ADMINISTRAÇÃO GERAL",
-    "valor_liquidado_mi": 5.2407
+    "valor_liquidado_mi": 5.7308
   },
   {
     "codigo_ibge": "3204252",
@@ -323901,7 +323889,7 @@
     "codigo_subfuncao": "",
     "funcao": "SAÚDE",
     "subfuncao": "",
-    "valor_liquidado_mi": 16.2247
+    "valor_liquidado_mi": 17.7286
   },
   {
     "codigo_ibge": "3204252",
@@ -323913,7 +323901,7 @@
     "codigo_subfuncao": "10122",
     "funcao": "SAÚDE",
     "subfuncao": "ADMINISTRAÇÃO GERAL",
-    "valor_liquidado_mi": 0.2885
+    "valor_liquidado_mi": 0.3201
   },
   {
     "codigo_ibge": "3204252",
@@ -323925,7 +323913,7 @@
     "codigo_subfuncao": "10304",
     "funcao": "SAÚDE",
     "subfuncao": "VIGILÂNCIA SANITÁRIA",
-    "valor_liquidado_mi": 0.1452
+    "valor_liquidado_mi": 0.1591
   },
   {
     "codigo_ibge": "3204252",
@@ -323937,7 +323925,7 @@
     "codigo_subfuncao": "10301",
     "funcao": "SAÚDE",
     "subfuncao": "ATENÇÃO BÁSICA",
-    "valor_liquidado_mi": 11.1264
+    "valor_liquidado_mi": 11.963
   },
   {
     "codigo_ibge": "3204252",
@@ -323949,7 +323937,7 @@
     "codigo_subfuncao": "10302",
     "funcao": "SAÚDE",
     "subfuncao": "ASSISTÊNCIA HOSPITALAR E AMBULATORIAL",
-    "valor_liquidado_mi": 4.5058
+    "valor_liquidado_mi": 5.0314
   },
   {
     "codigo_ibge": "3204252",
@@ -323961,7 +323949,7 @@
     "codigo_subfuncao": "10303",
     "funcao": "SAÚDE",
     "subfuncao": "SUPORTE PROFILÁTICO E TERAPÊUTICO",
-    "valor_liquidado_mi": 0.1588
+    "valor_liquidado_mi": 0.2549
   },
   {
     "codigo_ibge": "3204252",
@@ -323973,7 +323961,7 @@
     "codigo_subfuncao": "",
     "funcao": "GESTÃO AMBIENTAL",
     "subfuncao": "",
-    "valor_liquidado_mi": 1.4184
+    "valor_liquidado_mi": 1.671
   },
   {
     "codigo_ibge": "3204252",
@@ -323985,7 +323973,7 @@
     "codigo_subfuncao": "18541",
     "funcao": "GESTÃO AMBIENTAL",
     "subfuncao": "PRESERVAÇÃO E CONSERVAÇÃO AMBIENTAL",
-    "valor_liquidado_mi": 1.255
+    "valor_liquidado_mi": 1.4995
   },
   {
     "codigo_ibge": "3204252",
@@ -323997,7 +323985,7 @@
     "codigo_subfuncao": "18122",
     "funcao": "GESTÃO AMBIENTAL",
     "subfuncao": "ADMINISTRAÇÃO GERAL",
-    "valor_liquidado_mi": 0.1634
+    "valor_liquidado_mi": 0.1715
   },
   {
     "codigo_ibge": "3204252",
@@ -324009,7 +323997,7 @@
     "codigo_subfuncao": "",
     "funcao": "SANEAMENTO",
     "subfuncao": "",
-    "valor_liquidado_mi": 2.5123
+    "valor_liquidado_mi": 2.7615
   },
   {
     "codigo_ibge": "3204252",
@@ -324021,7 +324009,7 @@
     "codigo_subfuncao": "17512",
     "funcao": "SANEAMENTO",
     "subfuncao": "SANEAMENTO BÁSICO URBANO",
-    "valor_liquidado_mi": 2.5123
+    "valor_liquidado_mi": 2.7615
   },
   {
     "codigo_ibge": "3204252",
@@ -324081,7 +324069,7 @@
     "codigo_subfuncao": "",
     "funcao": "URBANISMO",
     "subfuncao": "",
-    "valor_liquidado_mi": 4.5104
+    "valor_liquidado_mi": 5.0231
   },
   {
     "codigo_ibge": "3204252",
@@ -324093,7 +324081,7 @@
     "codigo_subfuncao": "15452",
     "funcao": "URBANISMO",
     "subfuncao": "SERVIÇOS URBANOS",
-    "valor_liquidado_mi": 2.2798
+    "valor_liquidado_mi": 2.5513
   },
   {
     "codigo_ibge": "3204252",
@@ -324105,7 +324093,7 @@
     "codigo_subfuncao": "15451",
     "funcao": "URBANISMO",
     "subfuncao": "INFRA-ESTRUTURA URBANA",
-    "valor_liquidado_mi": 2.2306
+    "valor_liquidado_mi": 2.4719
   },
   {
     "codigo_ibge": "3204252",
@@ -324117,7 +324105,7 @@
     "codigo_subfuncao": "",
     "funcao": "LEGISLATIVA",
     "subfuncao": "",
-    "valor_liquidado_mi": 1.6471
+    "valor_liquidado_mi": 1.8113
   },
   {
     "codigo_ibge": "3204252",
@@ -324129,7 +324117,7 @@
     "codigo_subfuncao": "01122",
     "funcao": "LEGISLATIVA",
     "subfuncao": "ADMINISTRAÇÃO GERAL",
-    "valor_liquidado_mi": 1.6471
+    "valor_liquidado_mi": 1.8113
   },
   {
     "codigo_ibge": "3204252",
@@ -324141,7 +324129,7 @@
     "codigo_subfuncao": "",
     "funcao": "TRANSPORTE",
     "subfuncao": "",
-    "valor_liquidado_mi": 1.1598
+    "valor_liquidado_mi": 1.2484
   },
   {
     "codigo_ibge": "3204252",
@@ -324153,7 +324141,7 @@
     "codigo_subfuncao": "26782",
     "funcao": "TRANSPORTE",
     "subfuncao": "TRANSPORTE RODOVIÁRIO",
-    "valor_liquidado_mi": 1.1598
+    "valor_liquidado_mi": 1.2484
   },
   {
     "codigo_ibge": "3204252",
@@ -324165,7 +324153,7 @@
     "codigo_subfuncao": "",
     "funcao": "COMÉRCIO E SERVIÇOS",
     "subfuncao": "",
-    "valor_liquidado_mi": 1.8506
+    "valor_liquidado_mi": 1.8508
   },
   {
     "codigo_ibge": "3204252",
@@ -324177,7 +324165,7 @@
     "codigo_subfuncao": "23695",
     "funcao": "COMÉRCIO E SERVIÇOS",
     "subfuncao": "TURISMO",
-    "valor_liquidado_mi": 1.8506
+    "valor_liquidado_mi": 1.8508
   },
   {
     "codigo_ibge": "3204252",
@@ -324189,7 +324177,7 @@
     "codigo_subfuncao": "",
     "funcao": "DESPORTO E LAZER",
     "subfuncao": "",
-    "valor_liquidado_mi": 2.4049
+    "valor_liquidado_mi": 2.4572
   },
   {
     "codigo_ibge": "3204252",
@@ -324201,7 +324189,7 @@
     "codigo_subfuncao": "27122",
     "funcao": "DESPORTO E LAZER",
     "subfuncao": "ADMINISTRAÇÃO GERAL",
-    "valor_liquidado_mi": 0.1048
+    "valor_liquidado_mi": 0.1174
   },
   {
     "codigo_ibge": "3204252",
@@ -324213,7 +324201,7 @@
     "codigo_subfuncao": "27812",
     "funcao": "DESPORTO E LAZER",
     "subfuncao": "DESPORTO COMUNITÁRIO",
-    "valor_liquidado_mi": 2.3
+    "valor_liquidado_mi": 2.3397
   },
   {
     "codigo_ibge": "3204252",
@@ -324225,7 +324213,7 @@
     "codigo_subfuncao": "",
     "funcao": "EDUCAÇÃO",
     "subfuncao": "",
-    "valor_liquidado_mi": 14.8371
+    "valor_liquidado_mi": 16.7264
   },
   {
     "codigo_ibge": "3204252",
@@ -324237,7 +324225,7 @@
     "codigo_subfuncao": "12122",
     "funcao": "EDUCAÇÃO",
     "subfuncao": "ADMINISTRAÇÃO GERAL",
-    "valor_liquidado_mi": 0.6188
+    "valor_liquidado_mi": 0.6657
   },
   {
     "codigo_ibge": "3204252",
@@ -324249,7 +324237,7 @@
     "codigo_subfuncao": "12362",
     "funcao": "EDUCAÇÃO",
     "subfuncao": "ENSINO MÉDIO",
-    "valor_liquidado_mi": 0.9823
+    "valor_liquidado_mi": 1.2859
   },
   {
     "codigo_ibge": "3204252",
@@ -324261,7 +324249,7 @@
     "codigo_subfuncao": "12364",
     "funcao": "EDUCAÇÃO",
     "subfuncao": "ENSINO SUPERIOR",
-    "valor_liquidado_mi": 0.104
+    "valor_liquidado_mi": 0.12
   },
   {
     "codigo_ibge": "3204252",
@@ -324273,7 +324261,7 @@
     "codigo_subfuncao": "12365",
     "funcao": "EDUCAÇÃO",
     "subfuncao": "EDUCAÇÃO INFANTIL",
-    "valor_liquidado_mi": 7.159
+    "valor_liquidado_mi": 7.8251
   },
   {
     "codigo_ibge": "3204252",
@@ -324285,7 +324273,7 @@
     "codigo_subfuncao": "12361",
     "funcao": "EDUCAÇÃO",
     "subfuncao": "ENSINO FUNDAMENTAL",
-    "valor_liquidado_mi": 5.973
+    "valor_liquidado_mi": 6.8298
   },
   {
     "codigo_ibge": "3204302",
@@ -408441,7 +408429,7 @@
     "codigo_subfuncao": "",
     "funcao": "Educação",
     "subfuncao": "",
-    "valor_liquidado_mi": 35.0191
+    "valor_liquidado_mi": 46.0117
   },
   {
     "codigo_ibge": "3205069",
@@ -408453,7 +408441,7 @@
     "codigo_subfuncao": "",
     "funcao": "Saúde",
     "subfuncao": "",
-    "valor_liquidado_mi": 27.9489
+    "valor_liquidado_mi": 32.1805
   },
   {
     "codigo_ibge": "3205069",
@@ -408465,7 +408453,7 @@
     "codigo_subfuncao": "",
     "funcao": "Urbanismo",
     "subfuncao": "",
-    "valor_liquidado_mi": 17.0121
+    "valor_liquidado_mi": 18.6676
   },
   {
     "codigo_ibge": "3205069",
@@ -408477,7 +408465,7 @@
     "codigo_subfuncao": "",
     "funcao": "Administração",
     "subfuncao": "",
-    "valor_liquidado_mi": 16.9243
+    "valor_liquidado_mi": 18.1705
   },
   {
     "codigo_ibge": "3205069",
@@ -408489,7 +408477,7 @@
     "codigo_subfuncao": "",
     "funcao": "Assistência Social",
     "subfuncao": "",
-    "valor_liquidado_mi": 8.2094
+    "valor_liquidado_mi": 9.4763
   },
   {
     "codigo_ibge": "3205069",
@@ -408501,7 +408489,7 @@
     "codigo_subfuncao": "",
     "funcao": "Outras Despesas",
     "subfuncao": "",
-    "valor_liquidado_mi": 17.9305
+    "valor_liquidado_mi": 19.9397
   },
   {
     "codigo_ibge": "3205069",
@@ -408513,7 +408501,7 @@
     "codigo_subfuncao": "",
     "funcao": "ASSISTÊNCIA SOCIAL",
     "subfuncao": "",
-    "valor_liquidado_mi": 8.2094
+    "valor_liquidado_mi": 9.4763
   },
   {
     "codigo_ibge": "3205069",
@@ -408525,7 +408513,7 @@
     "codigo_subfuncao": "08241",
     "funcao": "ASSISTÊNCIA SOCIAL",
     "subfuncao": "ASSISTÊNCIA À PESSOA IDOSA",
-    "valor_liquidado_mi": 1.0379
+    "valor_liquidado_mi": 1.1616
   },
   {
     "codigo_ibge": "3205069",
@@ -408537,7 +408525,7 @@
     "codigo_subfuncao": "08122",
     "funcao": "ASSISTÊNCIA SOCIAL",
     "subfuncao": "ADMINISTRAÇÃO GERAL",
-    "valor_liquidado_mi": 1.4126
+    "valor_liquidado_mi": 2.0515
   },
   {
     "codigo_ibge": "3205069",
@@ -408549,7 +408537,7 @@
     "codigo_subfuncao": "08245",
     "funcao": "ASSISTÊNCIA SOCIAL",
     "subfuncao": "SERVIÇOS SOCIOASSISTENCIAIS",
-    "valor_liquidado_mi": 1.5955
+    "valor_liquidado_mi": 1.7067
   },
   {
     "codigo_ibge": "3205069",
@@ -408561,7 +408549,7 @@
     "codigo_subfuncao": "08244",
     "funcao": "ASSISTÊNCIA SOCIAL",
     "subfuncao": "ASSISTÊNCIA COMUNITÁRIA",
-    "valor_liquidado_mi": 1.6671
+    "valor_liquidado_mi": 1.8506
   },
   {
     "codigo_ibge": "3205069",
@@ -408573,7 +408561,7 @@
     "codigo_subfuncao": "08243",
     "funcao": "ASSISTÊNCIA SOCIAL",
     "subfuncao": "ASSISTÊNCIA À CRIANÇA E AO ADOLESCENTE",
-    "valor_liquidado_mi": 2.4962
+    "valor_liquidado_mi": 2.7059
   },
   {
     "codigo_ibge": "3205069",
@@ -408585,7 +408573,7 @@
     "codigo_subfuncao": "",
     "funcao": "AGRICULTURA",
     "subfuncao": "",
-    "valor_liquidado_mi": 2.5953
+    "valor_liquidado_mi": 3.1487
   },
   {
     "codigo_ibge": "3205069",
@@ -408609,7 +408597,7 @@
     "codigo_subfuncao": "20606",
     "funcao": "AGRICULTURA",
     "subfuncao": "EXTENSÃO RURAL",
-    "valor_liquidado_mi": 2.4517
+    "valor_liquidado_mi": 3.0051
   },
   {
     "codigo_ibge": "3205069",
@@ -408645,7 +408633,7 @@
     "codigo_subfuncao": "",
     "funcao": "ADMINISTRAÇÃO",
     "subfuncao": "",
-    "valor_liquidado_mi": 16.9243
+    "valor_liquidado_mi": 18.1705
   },
   {
     "codigo_ibge": "3205069",
@@ -408657,7 +408645,7 @@
     "codigo_subfuncao": "04123",
     "funcao": "ADMINISTRAÇÃO",
     "subfuncao": "ADMINISTRAÇÃO FINANCEIRA",
-    "valor_liquidado_mi": 2.5239
+    "valor_liquidado_mi": 2.863
   },
   {
     "codigo_ibge": "3205069",
@@ -408669,7 +408657,7 @@
     "codigo_subfuncao": "04121",
     "funcao": "ADMINISTRAÇÃO",
     "subfuncao": "PLANEJAMENTO E ORÇAMENTO",
-    "valor_liquidado_mi": 0.4115
+    "valor_liquidado_mi": 0.4924
   },
   {
     "codigo_ibge": "3205069",
@@ -408681,7 +408669,7 @@
     "codigo_subfuncao": "04124",
     "funcao": "ADMINISTRAÇÃO",
     "subfuncao": "CONTROLE INTERNO",
-    "valor_liquidado_mi": 0.1214
+    "valor_liquidado_mi": 0.14
   },
   {
     "codigo_ibge": "3205069",
@@ -408693,7 +408681,7 @@
     "codigo_subfuncao": "04122",
     "funcao": "ADMINISTRAÇÃO",
     "subfuncao": "ADMINISTRAÇÃO GERAL",
-    "valor_liquidado_mi": 13.8675
+    "valor_liquidado_mi": 14.6751
   },
   {
     "codigo_ibge": "3205069",
@@ -408705,7 +408693,7 @@
     "codigo_subfuncao": "",
     "funcao": "SAÚDE",
     "subfuncao": "",
-    "valor_liquidado_mi": 27.9489
+    "valor_liquidado_mi": 32.1805
   },
   {
     "codigo_ibge": "3205069",
@@ -408717,7 +408705,7 @@
     "codigo_subfuncao": "10122",
     "funcao": "SAÚDE",
     "subfuncao": "ADMINISTRAÇÃO GERAL",
-    "valor_liquidado_mi": 1.438
+    "valor_liquidado_mi": 1.6636
   },
   {
     "codigo_ibge": "3205069",
@@ -408741,7 +408729,7 @@
     "codigo_subfuncao": "10305",
     "funcao": "SAÚDE",
     "subfuncao": "VIGILÂNCIA EPIDEMIOLÓGICA",
-    "valor_liquidado_mi": 0.4891
+    "valor_liquidado_mi": 0.5561
   },
   {
     "codigo_ibge": "3205069",
@@ -408753,7 +408741,7 @@
     "codigo_subfuncao": "10301",
     "funcao": "SAÚDE",
     "subfuncao": "ATENÇÃO BÁSICA",
-    "valor_liquidado_mi": 14.3562
+    "valor_liquidado_mi": 15.988
   },
   {
     "codigo_ibge": "3205069",
@@ -408765,7 +408753,7 @@
     "codigo_subfuncao": "10302",
     "funcao": "SAÚDE",
     "subfuncao": "ASSISTÊNCIA HOSPITALAR E AMBULATORIAL",
-    "valor_liquidado_mi": 10.661
+    "valor_liquidado_mi": 12.8234
   },
   {
     "codigo_ibge": "3205069",
@@ -408777,7 +408765,7 @@
     "codigo_subfuncao": "10303",
     "funcao": "SAÚDE",
     "subfuncao": "SUPORTE PROFILÁTICO E TERAPÊUTICO",
-    "valor_liquidado_mi": 0.863
+    "valor_liquidado_mi": 1.0079
   },
   {
     "codigo_ibge": "3205069",
@@ -408789,7 +408777,7 @@
     "codigo_subfuncao": "",
     "funcao": "GESTÃO AMBIENTAL",
     "subfuncao": "",
-    "valor_liquidado_mi": 1.0216
+    "valor_liquidado_mi": 1.1307
   },
   {
     "codigo_ibge": "3205069",
@@ -408813,7 +408801,7 @@
     "codigo_subfuncao": "18122",
     "funcao": "GESTÃO AMBIENTAL",
     "subfuncao": "ADMINISTRAÇÃO GERAL",
-    "valor_liquidado_mi": 0.9463
+    "valor_liquidado_mi": 1.0554
   },
   {
     "codigo_ibge": "3205069",
@@ -408825,7 +408813,7 @@
     "codigo_subfuncao": "",
     "funcao": "CULTURA",
     "subfuncao": "",
-    "valor_liquidado_mi": 7.1993
+    "valor_liquidado_mi": 7.4288
   },
   {
     "codigo_ibge": "3205069",
@@ -408837,7 +408825,7 @@
     "codigo_subfuncao": "13392",
     "funcao": "CULTURA",
     "subfuncao": "DIFUSÃO CULTURAL",
-    "valor_liquidado_mi": 7.1993
+    "valor_liquidado_mi": 7.4288
   },
   {
     "codigo_ibge": "3205069",
@@ -408849,7 +408837,7 @@
     "codigo_subfuncao": "",
     "funcao": "URBANISMO",
     "subfuncao": "",
-    "valor_liquidado_mi": 17.0121
+    "valor_liquidado_mi": 18.6676
   },
   {
     "codigo_ibge": "3205069",
@@ -408861,7 +408849,7 @@
     "codigo_subfuncao": "15122",
     "funcao": "URBANISMO",
     "subfuncao": "ADMINISTRAÇÃO GERAL",
-    "valor_liquidado_mi": 9.4635
+    "valor_liquidado_mi": 10.5893
   },
   {
     "codigo_ibge": "3205069",
@@ -408885,7 +408873,7 @@
     "codigo_subfuncao": "15451",
     "funcao": "URBANISMO",
     "subfuncao": "INFRA-ESTRUTURA URBANA",
-    "valor_liquidado_mi": 7.1761
+    "valor_liquidado_mi": 7.7058
   },
   {
     "codigo_ibge": "3205069",
@@ -408897,7 +408885,7 @@
     "codigo_subfuncao": "",
     "funcao": "ENERGIA",
     "subfuncao": "",
-    "valor_liquidado_mi": 1.0085
+    "valor_liquidado_mi": 1.1068
   },
   {
     "codigo_ibge": "3205069",
@@ -408909,7 +408897,7 @@
     "codigo_subfuncao": "25751",
     "funcao": "ENERGIA",
     "subfuncao": "CONSERVAÇÃO DE ENERGIA",
-    "valor_liquidado_mi": 1.0085
+    "valor_liquidado_mi": 1.1068
   },
   {
     "codigo_ibge": "3205069",
@@ -408921,7 +408909,7 @@
     "codigo_subfuncao": "",
     "funcao": "LEGISLATIVA",
     "subfuncao": "",
-    "valor_liquidado_mi": 2.5342
+    "valor_liquidado_mi": 2.863
   },
   {
     "codigo_ibge": "3205069",
@@ -408933,7 +408921,7 @@
     "codigo_subfuncao": "01031",
     "funcao": "LEGISLATIVA",
     "subfuncao": "AÇÃO LEGISLATIVA",
-    "valor_liquidado_mi": 2.5342
+    "valor_liquidado_mi": 2.863
   },
   {
     "codigo_ibge": "3205069",
@@ -408945,7 +408933,7 @@
     "codigo_subfuncao": "",
     "funcao": "TRANSPORTE",
     "subfuncao": "",
-    "valor_liquidado_mi": 1.2778
+    "valor_liquidado_mi": 1.4633
   },
   {
     "codigo_ibge": "3205069",
@@ -408969,7 +408957,7 @@
     "codigo_subfuncao": "26122",
     "funcao": "TRANSPORTE",
     "subfuncao": "ADMINISTRAÇÃO GERAL",
-    "valor_liquidado_mi": 1.118
+    "valor_liquidado_mi": 1.2651
   },
   {
     "codigo_ibge": "3205069",
@@ -408981,7 +408969,7 @@
     "codigo_subfuncao": "26453",
     "funcao": "TRANSPORTE",
     "subfuncao": "TRANSPORTES COLETIVOS URBANOS",
-    "valor_liquidado_mi": 0.1066
+    "valor_liquidado_mi": 0.145
   },
   {
     "codigo_ibge": "3205069",
@@ -408993,7 +408981,7 @@
     "codigo_subfuncao": "",
     "funcao": "COMÉRCIO E SERVIÇOS",
     "subfuncao": "",
-    "valor_liquidado_mi": 0.4811
+    "valor_liquidado_mi": 0.5242
   },
   {
     "codigo_ibge": "3205069",
@@ -409005,7 +408993,7 @@
     "codigo_subfuncao": "23695",
     "funcao": "COMÉRCIO E SERVIÇOS",
     "subfuncao": "TURISMO",
-    "valor_liquidado_mi": 0.4811
+    "valor_liquidado_mi": 0.5242
   },
   {
     "codigo_ibge": "3205069",
@@ -409017,7 +409005,7 @@
     "codigo_subfuncao": "",
     "funcao": "DESPORTO E LAZER",
     "subfuncao": "",
-    "valor_liquidado_mi": 1.5717
+    "valor_liquidado_mi": 2.0332
   },
   {
     "codigo_ibge": "3205069",
@@ -409029,7 +409017,7 @@
     "codigo_subfuncao": "27122",
     "funcao": "DESPORTO E LAZER",
     "subfuncao": "ADMINISTRAÇÃO GERAL",
-    "valor_liquidado_mi": 0.7709
+    "valor_liquidado_mi": 0.9188
   },
   {
     "codigo_ibge": "3205069",
@@ -409041,7 +409029,7 @@
     "codigo_subfuncao": "27812",
     "funcao": "DESPORTO E LAZER",
     "subfuncao": "DESPORTO COMUNITÁRIO",
-    "valor_liquidado_mi": 0.8008
+    "valor_liquidado_mi": 1.1144
   },
   {
     "codigo_ibge": "3205069",
@@ -409053,7 +409041,7 @@
     "codigo_subfuncao": "",
     "funcao": "EDUCAÇÃO",
     "subfuncao": "",
-    "valor_liquidado_mi": 35.0191
+    "valor_liquidado_mi": 46.0117
   },
   {
     "codigo_ibge": "3205069",
@@ -409065,7 +409053,7 @@
     "codigo_subfuncao": "12122",
     "funcao": "EDUCAÇÃO",
     "subfuncao": "ADMINISTRAÇÃO GERAL",
-    "valor_liquidado_mi": 7.087
+    "valor_liquidado_mi": 7.6309
   },
   {
     "codigo_ibge": "3205069",
@@ -409077,7 +409065,7 @@
     "codigo_subfuncao": "12364",
     "funcao": "EDUCAÇÃO",
     "subfuncao": "ENSINO SUPERIOR",
-    "valor_liquidado_mi": 0.0315
+    "valor_liquidado_mi": 0.0414
   },
   {
     "codigo_ibge": "3205069",
@@ -409089,7 +409077,7 @@
     "codigo_subfuncao": "12306",
     "funcao": "EDUCAÇÃO",
     "subfuncao": "ALIMENTAÇÃO E NUTRIÇÃO",
-    "valor_liquidado_mi": 1.332
+    "valor_liquidado_mi": 1.4356
   },
   {
     "codigo_ibge": "3205069",
@@ -409101,7 +409089,7 @@
     "codigo_subfuncao": "12365",
     "funcao": "EDUCAÇÃO",
     "subfuncao": "EDUCAÇÃO INFANTIL",
-    "valor_liquidado_mi": 12.6775
+    "valor_liquidado_mi": 15.9687
   },
   {
     "codigo_ibge": "3205069",
@@ -409113,7 +409101,7 @@
     "codigo_subfuncao": "12361",
     "funcao": "EDUCAÇÃO",
     "subfuncao": "ENSINO FUNDAMENTAL",
-    "valor_liquidado_mi": 13.8912
+    "valor_liquidado_mi": 20.935
   },
   {
     "codigo_ibge": "3205101",

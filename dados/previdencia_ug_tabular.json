@@ -2813,7 +2813,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/aguia-branca/previdencia/receitas/003E0800001",
-    "endpoints_capturados": 13,
+    "endpoints_capturados": 14,
     "resumo_quadros": "Receitas próprias do Município em destaque : Servidor : 1,27M : Aporte Atuarial : 0,00 : Compensação Previdenciária : 137,88K : Rendimentos de Aplicações : 2,43M : Patronal : 5,71M : Parcelamentos : 0,00"
   },
   {
@@ -2830,7 +2830,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/aguia-branca/previdencia/resultadoAtuarial/003E0800001",
-    "endpoints_capturados": 10,
+    "endpoints_capturados": 7,
     "resumo_quadros": ""
   },
   {
@@ -5857,7 +5857,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/alegre/previdencia/despesas/004E0800001",
-    "endpoints_capturados": 13,
+    "endpoints_capturados": 12,
     "resumo_quadros": "Receitas próprias do Município em destaque : Aposentadorias : 16,14M : Pensões : 2,88M : Outros benefícios previdenciários : 0,00"
   },
   {
@@ -14920,7 +14920,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/barra-de-sao-francisco/previdencia/resultadoAtuarial/012E0800001",
-    "endpoints_capturados": 8,
+    "endpoints_capturados": 10,
     "resumo_quadros": ""
   },
   {
@@ -17964,7 +17964,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/boa-esperanca/previdencia/despesas/013E0900001",
-    "endpoints_capturados": 13,
+    "endpoints_capturados": 12,
     "resumo_quadros": "Receitas próprias do Município em destaque : Aposentadorias : 8,32M : Pensões : 914,29K : Outros benefícios previdenciários : 0,00"
   },
   {
@@ -26904,6 +26904,156 @@
     "ano": 2026,
     "ug": "018E0800001",
     "ug_nome": "Taxa de Administração",
+    "secao": "receitas",
+    "mes_num": 1,
+    "mes": "Jan",
+    "competencia": "Jan/2026",
+    "valor_1_mi": 0.0001,
+    "valor_2_mi": 0.1672,
+    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/castelo/previdencia/receitas/018E0800001"
+  },
+  {
+    "codigo_ibge": "3201407",
+    "ente": "Castelo",
+    "tipo": "Município",
+    "ano": 2026,
+    "ug": "018E0800001",
+    "ug_nome": "Taxa de Administração",
+    "secao": "receitas",
+    "mes_num": 2,
+    "mes": "Fev",
+    "competencia": "Fev/2026",
+    "valor_1_mi": 0.0001,
+    "valor_2_mi": 0.1789,
+    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/castelo/previdencia/receitas/018E0800001"
+  },
+  {
+    "codigo_ibge": "3201407",
+    "ente": "Castelo",
+    "tipo": "Município",
+    "ano": 2026,
+    "ug": "018E0800001",
+    "ug_nome": "Taxa de Administração",
+    "secao": "receitas",
+    "mes_num": 3,
+    "mes": "Mar",
+    "competencia": "Mar/2026",
+    "valor_1_mi": 0.0002,
+    "valor_2_mi": 0.1952,
+    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/castelo/previdencia/receitas/018E0800001"
+  },
+  {
+    "codigo_ibge": "3201407",
+    "ente": "Castelo",
+    "tipo": "Município",
+    "ano": 2026,
+    "ug": "018E0800001",
+    "ug_nome": "Taxa de Administração",
+    "secao": "receitas",
+    "mes_num": 4,
+    "mes": "Abr",
+    "competencia": "Abr/2026",
+    "valor_1_mi": 0.0001,
+    "valor_2_mi": 0.1868,
+    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/castelo/previdencia/receitas/018E0800001"
+  },
+  {
+    "codigo_ibge": "3201407",
+    "ente": "Castelo",
+    "tipo": "Município",
+    "ano": 2026,
+    "ug": "018E0800001",
+    "ug_nome": "Taxa de Administração",
+    "secao": "receitas",
+    "mes_num": 5,
+    "mes": "Mai",
+    "competencia": "Mai/2026",
+    "valor_1_mi": 0.0001,
+    "valor_2_mi": 0.181,
+    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/castelo/previdencia/receitas/018E0800001"
+  },
+  {
+    "codigo_ibge": "3201407",
+    "ente": "Castelo",
+    "tipo": "Município",
+    "ano": 2026,
+    "ug": "018E0800001",
+    "ug_nome": "Taxa de Administração",
+    "secao": "receitas",
+    "mes_num": 6,
+    "mes": "Jun",
+    "competencia": "Jun/2026",
+    "valor_1_mi": 0.0001,
+    "valor_2_mi": 0.1774,
+    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/castelo/previdencia/receitas/018E0800001"
+  },
+  {
+    "codigo_ibge": "3201407",
+    "ente": "Castelo",
+    "tipo": "Município",
+    "ano": 2026,
+    "ug": "018E0800001",
+    "ug_nome": "Taxa de Administração",
+    "secao": "receitas",
+    "mes_num": 7,
+    "mes": "Jul",
+    "competencia": "Jul/2026",
+    "valor_1_mi": 0.0001,
+    "valor_2_mi": 0.1793,
+    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/castelo/previdencia/receitas/018E0800001"
+  },
+  {
+    "codigo_ibge": "3201407",
+    "ente": "Castelo",
+    "tipo": "Município",
+    "ano": 2026,
+    "ug": "018E0800001",
+    "ug_nome": "Taxa de Administração",
+    "secao": "receitas",
+    "mes_num": 8,
+    "mes": "Ago",
+    "competencia": "Ago/2026",
+    "valor_1_mi": 0.0001,
+    "valor_2_mi": 0.1738,
+    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/castelo/previdencia/receitas/018E0800001"
+  },
+  {
+    "codigo_ibge": "3201407",
+    "ente": "Castelo",
+    "tipo": "Município",
+    "ano": 2026,
+    "ug": "018E0800001",
+    "ug_nome": "Taxa de Administração",
+    "secao": "receitas",
+    "mes_num": 9,
+    "mes": "Set",
+    "competencia": "Set/2026",
+    "valor_1_mi": 0.0,
+    "valor_2_mi": 0.1738,
+    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/castelo/previdencia/receitas/018E0800001"
+  },
+  {
+    "codigo_ibge": "3201407",
+    "ente": "Castelo",
+    "tipo": "Município",
+    "ano": 2026,
+    "ug": "018E0800001",
+    "ug_nome": "Taxa de Administração",
+    "secao": "receitas",
+    "mes_num": 10,
+    "mes": "Out",
+    "competencia": "Out/2026",
+    "valor_1_mi": 0.0002,
+    "valor_2_mi": 0.1738,
+    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/castelo/previdencia/receitas/018E0800001"
+  },
+  {
+    "codigo_ibge": "3201407",
+    "ente": "Castelo",
+    "tipo": "Município",
+    "ano": 2026,
+    "ug": "018E0800001",
+    "ug_nome": "Taxa de Administração",
     "secao": "receitas_resumo",
     "mes_num": null,
     "mes": "",
@@ -26911,8 +27061,8 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/castelo/previdencia/receitas/018E0800001",
-    "endpoints_capturados": 2,
-    "resumo_quadros": "Receitas próprias do Município em destaque : Obtendo os dados..."
+    "endpoints_capturados": 14,
+    "resumo_quadros": "Receitas próprias do Município em destaque : Servidor : 1,01K : Aporte Atuarial : 0,00 : Compensação Previdenciária : 0,00 : Rendimentos de Aplicações : 347,56 : Patronal : 0,00 : Parcelamentos : 0,00"
   },
   {
     "codigo_ibge": "3201407",
@@ -44284,7 +44434,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/estado/2026/previdencia/receitas/500E0900001",
-    "endpoints_capturados": 13,
+    "endpoints_capturados": 12,
     "resumo_quadros": "Receitas em destaque : Servidor : 101,31M : Inativo e Pensionista : 84,52M : Patronal : 108,62M : Compensação Previdenciária : 129,92M : Demais Restituições : 2,31M : Rendimento de Aplicações : 4,76M : Aporte Atuarial : 0,00 : Parcelamentos : 0,00"
   },
   {
@@ -44301,7 +44451,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/estado/2026/previdencia/resultadoAtuarial/500E0900001",
-    "endpoints_capturados": 9,
+    "endpoints_capturados": 7,
     "resumo_quadros": ""
   },
   {
@@ -44652,7 +44802,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/estado/2026/previdencia/resultadoAtuarial/500E0900002",
-    "endpoints_capturados": 8,
+    "endpoints_capturados": 6,
     "resumo_quadros": ""
   },
   {
@@ -46976,7 +47126,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/fundao/previdencia/despesas/026E0800001",
-    "endpoints_capturados": 13,
+    "endpoints_capturados": 12,
     "resumo_quadros": "Receitas próprias do Município em destaque : Aposentadorias : 4,78M : Pensões : 435,50K : Outros benefícios previdenciários : 0,00"
   },
   {
@@ -49596,7 +49746,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/guacui/previdencia/despesas/027E0800001",
-    "endpoints_capturados": 10,
+    "endpoints_capturados": 13,
     "resumo_quadros": "Receitas próprias do Município em destaque : Aposentadorias : 15,24M : Pensões : 3,16M : Outros benefícios previdenciários : 0,00"
   },
   {
@@ -49780,7 +49930,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/guacui/previdencia/resultadoAtuarial/027E0800001",
-    "endpoints_capturados": 10,
+    "endpoints_capturados": 7,
     "resumo_quadros": ""
   },
   {
@@ -55842,7 +55992,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/ibiracu/previdencia/resultadoAtuarial/030E0800001",
-    "endpoints_capturados": 10,
+    "endpoints_capturados": 8,
     "resumo_quadros": ""
   },
   {
@@ -61887,7 +62037,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/itapemirim/previdencia/receitas/035E0800001",
-    "endpoints_capturados": 14,
+    "endpoints_capturados": 13,
     "resumo_quadros": "Receitas próprias do Município em destaque : Servidor : 10,41M : Aporte Atuarial : 5,63M : Compensação Previdenciária : 798,62K : Rendimentos de Aplicações : 80,77K : Patronal : 15,79M : Parcelamentos : 0,00"
   },
   {
@@ -70847,7 +70997,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/linhares/previdencia/despesas/042E0900001",
-    "endpoints_capturados": 12,
+    "endpoints_capturados": 13,
     "resumo_quadros": "Receitas próprias do Município em destaque : Aposentadorias : 74,42M : Pensões : 10,40M : Outros benefícios previdenciários : 0,00"
   },
   {
@@ -71014,7 +71164,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/linhares/previdencia/receitas/042E0900001",
-    "endpoints_capturados": 13,
+    "endpoints_capturados": 14,
     "resumo_quadros": "Receitas próprias do Município em destaque : Servidor : 10,99M : Aporte Atuarial : 0,00 : Compensação Previdenciária : 2,46M : Rendimentos de Aplicações : 0,00 : Patronal : 16,92M : Parcelamentos : 0,00"
   },
   {
@@ -73895,7 +74045,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/mantenopolis/previdencia/receitas/043E0800001",
-    "endpoints_capturados": 14,
+    "endpoints_capturados": 10,
     "resumo_quadros": "Receitas próprias do Município em destaque : Servidor : 1,81M : Aporte Atuarial : 147,58K : Compensação Previdenciária : 24,20K : Rendimentos de Aplicações : 0,00 : Patronal : 2,49M : Parcelamentos : 950,57K"
   },
   {
@@ -79991,7 +80141,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/pedro-canario/previdencia/resultadoAtuarial/054E0800001",
-    "endpoints_capturados": 1,
+    "endpoints_capturados": 10,
     "resumo_quadros": ""
   },
   {
@@ -89084,7 +89234,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/santa-leopoldina/previdencia/receitas/061E0800001",
-    "endpoints_capturados": 11,
+    "endpoints_capturados": 14,
     "resumo_quadros": "Receitas próprias do Município em destaque : Servidor : 2,05M : Aporte Atuarial : 4,80M : Compensação Previdenciária : 42,94K : Rendimentos de Aplicações : 2,38M : Patronal : 3,15M : Parcelamentos : 0,00"
   },
   {
@@ -92145,7 +92295,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/santa-maria-de-jetiba/previdencia/despesas/062E0800001",
-    "endpoints_capturados": 13,
+    "endpoints_capturados": 12,
     "resumo_quadros": "Receitas próprias do Município em destaque : Aposentadorias : 12,85M : Pensões : 1,16M : Outros benefícios previdenciários : 0,00"
   },
   {
@@ -92312,7 +92462,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/santa-maria-de-jetiba/previdencia/receitas/062E0800001",
-    "endpoints_capturados": 13,
+    "endpoints_capturados": 14,
     "resumo_quadros": "Receitas próprias do Município em destaque : Servidor : 6,28M : Aporte Atuarial : 5,16M : Compensação Previdenciária : 172,58K : Rendimentos de Aplicações : 16,71M : Patronal : 7,55M : Parcelamentos : 0,00"
   },
   {
@@ -92329,7 +92479,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/santa-maria-de-jetiba/previdencia/resultadoAtuarial/062E0800001",
-    "endpoints_capturados": 10,
+    "endpoints_capturados": 8,
     "resumo_quadros": ""
   },
   {
@@ -94996,7 +95146,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/sao-gabriel-da-palha/previdencia/despesas/065E0800001",
-    "endpoints_capturados": 13,
+    "endpoints_capturados": 11,
     "resumo_quadros": "Receitas próprias do Município em destaque : Aposentadorias : 18,47M : Pensões : 2,48M : Outros benefícios previdenciários : 0,00"
   },
   {
@@ -95180,7 +95330,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/sao-gabriel-da-palha/previdencia/resultadoAtuarial/065E0800001",
-    "endpoints_capturados": 6,
+    "endpoints_capturados": 10,
     "resumo_quadros": ""
   },
   {
