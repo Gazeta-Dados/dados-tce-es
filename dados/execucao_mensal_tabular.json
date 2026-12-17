@@ -5094,6 +5094,24 @@
     "despesa_capital_mensal_mi": 1.4669
   },
   {
+    "codigo_ibge": "3200136",
+    "ente": "Águia Branca",
+    "tipo": "Município",
+    "ano": 2026,
+    "mes_num": 11,
+    "mes": "Nov",
+    "competencia": "Nov/2026",
+    "receita_prevista_mensal_mi": null,
+    "receita_realizada_mensal_mi": null,
+    "receita_prevista_acumulada_mi": null,
+    "receita_realizada_acumulada_mi": null,
+    "despesa_empenhada_mensal_mi": 7.1903,
+    "despesa_liquidada_mensal_mi": 8.712,
+    "despesa_paga_mensal_mi": 8.8072,
+    "despesa_corrente_mensal_mi": 7.9619,
+    "despesa_capital_mensal_mi": 0.7501
+  },
+  {
     "codigo_ibge": "3200201",
     "ente": "Alegre",
     "tipo": "Município",
@@ -6784,6 +6802,24 @@
     "despesa_paga_mensal_mi": 16.4811,
     "despesa_corrente_mensal_mi": 14.6409,
     "despesa_capital_mensal_mi": 0.5346
+  },
+  {
+    "codigo_ibge": "3200201",
+    "ente": "Alegre",
+    "tipo": "Município",
+    "ano": 2026,
+    "mes_num": 11,
+    "mes": "Nov",
+    "competencia": "Nov/2026",
+    "receita_prevista_mensal_mi": null,
+    "receita_realizada_mensal_mi": null,
+    "receita_prevista_acumulada_mi": null,
+    "receita_realizada_acumulada_mi": null,
+    "despesa_empenhada_mensal_mi": 15.9283,
+    "despesa_liquidada_mensal_mi": 18.3824,
+    "despesa_paga_mensal_mi": 17.1596,
+    "despesa_corrente_mensal_mi": 15.7439,
+    "despesa_capital_mensal_mi": 2.6385
   },
   {
     "codigo_ibge": "3200300",
@@ -11862,6 +11898,24 @@
     "despesa_capital_mensal_mi": 2.3455
   },
   {
+    "codigo_ibge": "3200409",
+    "ente": "Anchieta",
+    "tipo": "Município",
+    "ano": 2026,
+    "mes_num": 11,
+    "mes": "Nov",
+    "competencia": "Nov/2026",
+    "receita_prevista_mensal_mi": null,
+    "receita_realizada_mensal_mi": null,
+    "receita_prevista_acumulada_mi": null,
+    "receita_realizada_acumulada_mi": null,
+    "despesa_empenhada_mensal_mi": 43.1789,
+    "despesa_liquidada_mensal_mi": 48.6537,
+    "despesa_paga_mensal_mi": 48.2856,
+    "despesa_corrente_mensal_mi": 45.8183,
+    "despesa_capital_mensal_mi": 2.8354
+  },
+  {
     "codigo_ibge": "3200508",
     "ente": "Apiacá",
     "tipo": "Município",
@@ -15080,8 +15134,8 @@
     "despesa_empenhada_mensal_mi": 218.3561,
     "despesa_liquidada_mensal_mi": 47.5377,
     "despesa_paga_mensal_mi": 44.8079,
-    "despesa_corrente_mensal_mi": 47.1703,
-    "despesa_capital_mensal_mi": 0.3675
+    "despesa_corrente_mensal_mi": null,
+    "despesa_capital_mensal_mi": null
   },
   {
     "codigo_ibge": "3200607",
@@ -15098,8 +15152,8 @@
     "despesa_empenhada_mensal_mi": 106.3852,
     "despesa_liquidada_mensal_mi": 75.7032,
     "despesa_paga_mensal_mi": 72.4769,
-    "despesa_corrente_mensal_mi": 73.6316,
-    "despesa_capital_mensal_mi": 2.0716
+    "despesa_corrente_mensal_mi": null,
+    "despesa_capital_mensal_mi": null
   },
   {
     "codigo_ibge": "3200607",
@@ -15116,8 +15170,8 @@
     "despesa_empenhada_mensal_mi": 105.4701,
     "despesa_liquidada_mensal_mi": 83.0558,
     "despesa_paga_mensal_mi": 80.2375,
-    "despesa_corrente_mensal_mi": 81.2827,
-    "despesa_capital_mensal_mi": 1.7731
+    "despesa_corrente_mensal_mi": null,
+    "despesa_capital_mensal_mi": null
   },
   {
     "codigo_ibge": "3200607",
@@ -15134,8 +15188,8 @@
     "despesa_empenhada_mensal_mi": 80.7852,
     "despesa_liquidada_mensal_mi": 79.0416,
     "despesa_paga_mensal_mi": 67.4142,
-    "despesa_corrente_mensal_mi": 77.1496,
-    "despesa_capital_mensal_mi": 1.892
+    "despesa_corrente_mensal_mi": null,
+    "despesa_capital_mensal_mi": null
   },
   {
     "codigo_ibge": "3200607",
@@ -15152,8 +15206,8 @@
     "despesa_empenhada_mensal_mi": 88.7198,
     "despesa_liquidada_mensal_mi": 80.3992,
     "despesa_paga_mensal_mi": 90.9611,
-    "despesa_corrente_mensal_mi": 77.3387,
-    "despesa_capital_mensal_mi": 3.0605
+    "despesa_corrente_mensal_mi": null,
+    "despesa_capital_mensal_mi": null
   },
   {
     "codigo_ibge": "3200607",
@@ -15170,8 +15224,8 @@
     "despesa_empenhada_mensal_mi": 122.0252,
     "despesa_liquidada_mensal_mi": 84.6658,
     "despesa_paga_mensal_mi": 80.7233,
-    "despesa_corrente_mensal_mi": 80.7619,
-    "despesa_capital_mensal_mi": 3.9039
+    "despesa_corrente_mensal_mi": null,
+    "despesa_capital_mensal_mi": null
   },
   {
     "codigo_ibge": "3200607",
@@ -15188,8 +15242,8 @@
     "despesa_empenhada_mensal_mi": 58.0279,
     "despesa_liquidada_mensal_mi": 94.1337,
     "despesa_paga_mensal_mi": 97.6135,
-    "despesa_corrente_mensal_mi": 87.1764,
-    "despesa_capital_mensal_mi": 6.9573
+    "despesa_corrente_mensal_mi": null,
+    "despesa_capital_mensal_mi": null
   },
   {
     "codigo_ibge": "3200607",
@@ -15206,8 +15260,8 @@
     "despesa_empenhada_mensal_mi": 67.3762,
     "despesa_liquidada_mensal_mi": 89.4491,
     "despesa_paga_mensal_mi": 90.8322,
-    "despesa_corrente_mensal_mi": 85.4459,
-    "despesa_capital_mensal_mi": 4.0032
+    "despesa_corrente_mensal_mi": null,
+    "despesa_capital_mensal_mi": null
   },
   {
     "codigo_ibge": "3200607",
@@ -15224,8 +15278,8 @@
     "despesa_empenhada_mensal_mi": 71.6337,
     "despesa_liquidada_mensal_mi": 88.6535,
     "despesa_paga_mensal_mi": 90.7255,
-    "despesa_corrente_mensal_mi": 81.6235,
-    "despesa_capital_mensal_mi": 7.0299
+    "despesa_corrente_mensal_mi": null,
+    "despesa_capital_mensal_mi": null
   },
   {
     "codigo_ibge": "3200607",
@@ -15242,8 +15296,8 @@
     "despesa_empenhada_mensal_mi": 62.1988,
     "despesa_liquidada_mensal_mi": 86.5541,
     "despesa_paga_mensal_mi": 85.2222,
-    "despesa_corrente_mensal_mi": 80.1792,
-    "despesa_capital_mensal_mi": 6.3749
+    "despesa_corrente_mensal_mi": null,
+    "despesa_capital_mensal_mi": null
   },
   {
     "codigo_ibge": "3200706",
@@ -27090,6 +27144,24 @@
     "despesa_capital_mensal_mi": 6.182
   },
   {
+    "codigo_ibge": "3201209",
+    "ente": "Cachoeiro de Itapemirim",
+    "tipo": "Município",
+    "ano": 2026,
+    "mes_num": 11,
+    "mes": "Nov",
+    "competencia": "Nov/2026",
+    "receita_prevista_mensal_mi": null,
+    "receita_realizada_mensal_mi": null,
+    "receita_prevista_acumulada_mi": null,
+    "receita_realizada_acumulada_mi": null,
+    "despesa_empenhada_mensal_mi": 42.4522,
+    "despesa_liquidada_mensal_mi": 82.3424,
+    "despesa_paga_mensal_mi": 82.8224,
+    "despesa_corrente_mensal_mi": 77.8554,
+    "despesa_capital_mensal_mi": 4.4869
+  },
+  {
     "codigo_ibge": "3201308",
     "ente": "Cariacica",
     "tipo": "Município",
@@ -30472,6 +30544,24 @@
     "despesa_paga_mensal_mi": 21.2029,
     "despesa_corrente_mensal_mi": 18.0384,
     "despesa_capital_mensal_mi": 3.0993
+  },
+  {
+    "codigo_ibge": "3201407",
+    "ente": "Castelo",
+    "tipo": "Município",
+    "ano": 2026,
+    "mes_num": 11,
+    "mes": "Nov",
+    "competencia": "Nov/2026",
+    "receita_prevista_mensal_mi": null,
+    "receita_realizada_mensal_mi": null,
+    "receita_prevista_acumulada_mi": null,
+    "receita_realizada_acumulada_mi": null,
+    "despesa_empenhada_mensal_mi": 18.4214,
+    "despesa_liquidada_mensal_mi": 19.6119,
+    "despesa_paga_mensal_mi": 18.4267,
+    "despesa_corrente_mensal_mi": 18.7314,
+    "despesa_capital_mensal_mi": 0.8805
   },
   {
     "codigo_ibge": "3201506",
@@ -35548,6 +35638,24 @@
     "despesa_paga_mensal_mi": 7.9814,
     "despesa_corrente_mensal_mi": 7.4859,
     "despesa_capital_mensal_mi": 0.5251
+  },
+  {
+    "codigo_ibge": "3201704",
+    "ente": "Conceição do Castelo",
+    "tipo": "Município",
+    "ano": 2026,
+    "mes_num": 11,
+    "mes": "Nov",
+    "competencia": "Nov/2026",
+    "receita_prevista_mensal_mi": null,
+    "receita_realizada_mensal_mi": null,
+    "receita_prevista_acumulada_mi": null,
+    "receita_realizada_acumulada_mi": null,
+    "despesa_empenhada_mensal_mi": 9.4938,
+    "despesa_liquidada_mensal_mi": 7.7224,
+    "despesa_paga_mensal_mi": 7.7399,
+    "despesa_corrente_mensal_mi": 7.4512,
+    "despesa_capital_mensal_mi": 0.2712
   },
   {
     "codigo_ibge": "3201803",
@@ -42336,6 +42444,24 @@
     "despesa_capital_mensal_mi": 1.7101
   },
   {
+    "codigo_ibge": "3202108",
+    "ente": "Ecoporanga",
+    "tipo": "Município",
+    "ano": 2026,
+    "mes_num": 11,
+    "mes": "Nov",
+    "competencia": "Nov/2026",
+    "receita_prevista_mensal_mi": null,
+    "receita_realizada_mensal_mi": null,
+    "receita_prevista_acumulada_mi": null,
+    "receita_realizada_acumulada_mi": null,
+    "despesa_empenhada_mensal_mi": 11.0723,
+    "despesa_liquidada_mensal_mi": 14.9398,
+    "despesa_paga_mensal_mi": 16.7002,
+    "despesa_corrente_mensal_mi": 12.2019,
+    "despesa_capital_mensal_mi": 2.7379
+  },
+  {
     "codigo_ibge": "32",
     "ente": "Espírito Santo",
     "tipo": "Estado",
@@ -44028,6 +44154,24 @@
     "despesa_capital_mensal_mi": 594.9984
   },
   {
+    "codigo_ibge": "32",
+    "ente": "Espírito Santo",
+    "tipo": "Estado",
+    "ano": 2026,
+    "mes_num": 11,
+    "mes": "Nov",
+    "competencia": "Nov/2026",
+    "receita_prevista_mensal_mi": 2803.0478,
+    "receita_realizada_mensal_mi": 3189.893,
+    "receita_prevista_acumulada_mi": 30833.5255,
+    "receita_realizada_acumulada_mi": 31800.4461,
+    "despesa_empenhada_mensal_mi": 1273.2798,
+    "despesa_liquidada_mensal_mi": 2696.4921,
+    "despesa_paga_mensal_mi": 2728.4226,
+    "despesa_corrente_mensal_mi": 2116.7603,
+    "despesa_capital_mensal_mi": 579.7318
+  },
+  {
     "codigo_ibge": "3202207",
     "ente": "Fundão",
     "tipo": "Município",
@@ -45718,6 +45862,24 @@
     "despesa_paga_mensal_mi": 14.5283,
     "despesa_corrente_mensal_mi": 13.4716,
     "despesa_capital_mensal_mi": 1.0564
+  },
+  {
+    "codigo_ibge": "3202207",
+    "ente": "Fundão",
+    "tipo": "Município",
+    "ano": 2026,
+    "mes_num": 11,
+    "mes": "Nov",
+    "competencia": "Nov/2026",
+    "receita_prevista_mensal_mi": null,
+    "receita_realizada_mensal_mi": null,
+    "receita_prevista_acumulada_mi": null,
+    "receita_realizada_acumulada_mi": null,
+    "despesa_empenhada_mensal_mi": 15.4446,
+    "despesa_liquidada_mensal_mi": 15.4446,
+    "despesa_paga_mensal_mi": 15.5403,
+    "despesa_corrente_mensal_mi": 13.9654,
+    "despesa_capital_mensal_mi": 1.4792
   },
   {
     "codigo_ibge": "3202256",
@@ -67752,6 +67914,24 @@
     "despesa_capital_mensal_mi": 2.9274
   },
   {
+    "codigo_ibge": "3203056",
+    "ente": "Jaguaré",
+    "tipo": "Município",
+    "ano": 2026,
+    "mes_num": 11,
+    "mes": "Nov",
+    "competencia": "Nov/2026",
+    "receita_prevista_mensal_mi": null,
+    "receita_realizada_mensal_mi": null,
+    "receita_prevista_acumulada_mi": null,
+    "receita_realizada_acumulada_mi": null,
+    "despesa_empenhada_mensal_mi": 15.0823,
+    "despesa_liquidada_mensal_mi": 20.2935,
+    "despesa_paga_mensal_mi": 20.7,
+    "despesa_corrente_mensal_mi": 17.7595,
+    "despesa_capital_mensal_mi": 2.534
+  },
+  {
     "codigo_ibge": "3203106",
     "ente": "Jerônimo Monteiro",
     "tipo": "Município",
@@ -84690,6 +84870,24 @@
     "despesa_capital_mensal_mi": 2.3171
   },
   {
+    "codigo_ibge": "3203502",
+    "ente": "Montanha",
+    "tipo": "Município",
+    "ano": 2026,
+    "mes_num": 11,
+    "mes": "Nov",
+    "competencia": "Nov/2026",
+    "receita_prevista_mensal_mi": null,
+    "receita_realizada_mensal_mi": null,
+    "receita_prevista_acumulada_mi": null,
+    "receita_realizada_acumulada_mi": null,
+    "despesa_empenhada_mensal_mi": 11.266,
+    "despesa_liquidada_mensal_mi": 13.3735,
+    "despesa_paga_mensal_mi": 15.7962,
+    "despesa_corrente_mensal_mi": 11.795,
+    "despesa_capital_mensal_mi": 1.5785
+  },
+  {
     "codigo_ibge": "3203601",
     "ente": "Mucurici",
     "tipo": "Município",
@@ -86380,6 +86578,24 @@
     "despesa_paga_mensal_mi": 6.5714,
     "despesa_corrente_mensal_mi": 5.3267,
     "despesa_capital_mensal_mi": 1.2307
+  },
+  {
+    "codigo_ibge": "3203601",
+    "ente": "Mucurici",
+    "tipo": "Município",
+    "ano": 2026,
+    "mes_num": 11,
+    "mes": "Nov",
+    "competencia": "Nov/2026",
+    "receita_prevista_mensal_mi": null,
+    "receita_realizada_mensal_mi": null,
+    "receita_prevista_acumulada_mi": null,
+    "receita_realizada_acumulada_mi": null,
+    "despesa_empenhada_mensal_mi": 4.4324,
+    "despesa_liquidada_mensal_mi": 4.8217,
+    "despesa_paga_mensal_mi": 5.1075,
+    "despesa_corrente_mensal_mi": 4.4112,
+    "despesa_capital_mensal_mi": 0.4105
   },
   {
     "codigo_ibge": "3203700",
@@ -101646,6 +101862,24 @@
     "despesa_capital_mensal_mi": 8.6488
   },
   {
+    "codigo_ibge": "3204302",
+    "ente": "Presidente Kennedy",
+    "tipo": "Município",
+    "ano": 2026,
+    "mes_num": 11,
+    "mes": "Nov",
+    "competencia": "Nov/2026",
+    "receita_prevista_mensal_mi": null,
+    "receita_realizada_mensal_mi": null,
+    "receita_prevista_acumulada_mi": null,
+    "receita_realizada_acumulada_mi": null,
+    "despesa_empenhada_mensal_mi": 58.4035,
+    "despesa_liquidada_mensal_mi": 82.0821,
+    "despesa_paga_mensal_mi": 73.769,
+    "despesa_corrente_mensal_mi": 56.0983,
+    "despesa_capital_mensal_mi": 25.9837
+  },
+  {
     "codigo_ibge": "3204351",
     "ente": "Rio Bananal",
     "tipo": "Município",
@@ -111798,6 +112032,24 @@
     "despesa_capital_mensal_mi": 1.2847
   },
   {
+    "codigo_ibge": "3204658",
+    "ente": "São Domingos do Norte",
+    "tipo": "Município",
+    "ano": 2026,
+    "mes_num": 11,
+    "mes": "Nov",
+    "competencia": "Nov/2026",
+    "receita_prevista_mensal_mi": null,
+    "receita_realizada_mensal_mi": null,
+    "receita_prevista_acumulada_mi": null,
+    "receita_realizada_acumulada_mi": null,
+    "despesa_empenhada_mensal_mi": 7.0405,
+    "despesa_liquidada_mensal_mi": 7.0552,
+    "despesa_paga_mensal_mi": 5.7803,
+    "despesa_corrente_mensal_mi": 6.7017,
+    "despesa_capital_mensal_mi": 0.3535
+  },
+  {
     "codigo_ibge": "3204708",
     "ente": "São Gabriel da Palha",
     "tipo": "Município",
@@ -116874,6 +117126,24 @@
     "despesa_capital_mensal_mi": 1.1293
   },
   {
+    "codigo_ibge": "3204906",
+    "ente": "São Mateus",
+    "tipo": "Município",
+    "ano": 2026,
+    "mes_num": 11,
+    "mes": "Nov",
+    "competencia": "Nov/2026",
+    "receita_prevista_mensal_mi": null,
+    "receita_realizada_mensal_mi": null,
+    "receita_prevista_acumulada_mi": null,
+    "receita_realizada_acumulada_mi": null,
+    "despesa_empenhada_mensal_mi": 73.9097,
+    "despesa_liquidada_mensal_mi": 82.5429,
+    "despesa_paga_mensal_mi": 69.5907,
+    "despesa_corrente_mensal_mi": 76.9564,
+    "despesa_capital_mensal_mi": 5.5865
+  },
+  {
     "codigo_ibge": "3204955",
     "ente": "São Roque do Canaã",
     "tipo": "Município",
@@ -118564,6 +118834,24 @@
     "despesa_paga_mensal_mi": 10.1525,
     "despesa_corrente_mensal_mi": 7.6811,
     "despesa_capital_mensal_mi": 1.6553
+  },
+  {
+    "codigo_ibge": "3204955",
+    "ente": "São Roque do Canaã",
+    "tipo": "Município",
+    "ano": 2026,
+    "mes_num": 11,
+    "mes": "Nov",
+    "competencia": "Nov/2026",
+    "receita_prevista_mensal_mi": null,
+    "receita_realizada_mensal_mi": null,
+    "receita_prevista_acumulada_mi": null,
+    "receita_realizada_acumulada_mi": null,
+    "despesa_empenhada_mensal_mi": 4.7891,
+    "despesa_liquidada_mensal_mi": 8.0634,
+    "despesa_paga_mensal_mi": 8.5157,
+    "despesa_corrente_mensal_mi": null,
+    "despesa_capital_mensal_mi": null
   },
   {
     "codigo_ibge": "3205002",
@@ -121948,6 +122236,24 @@
     "despesa_paga_mensal_mi": 16.2503,
     "despesa_corrente_mensal_mi": 14.3324,
     "despesa_capital_mensal_mi": 2.1301
+  },
+  {
+    "codigo_ibge": "3205010",
+    "ente": "Sooretama",
+    "tipo": "Município",
+    "ano": 2026,
+    "mes_num": 11,
+    "mes": "Nov",
+    "competencia": "Nov/2026",
+    "receita_prevista_mensal_mi": null,
+    "receita_realizada_mensal_mi": null,
+    "receita_prevista_acumulada_mi": null,
+    "receita_realizada_acumulada_mi": null,
+    "despesa_empenhada_mensal_mi": 3.3496,
+    "despesa_liquidada_mensal_mi": 16.199,
+    "despesa_paga_mensal_mi": 16.3574,
+    "despesa_corrente_mensal_mi": 15.8745,
+    "despesa_capital_mensal_mi": 0.3245
   },
   {
     "codigo_ibge": "3205036",
@@ -130428,6 +130734,24 @@
     "despesa_capital_mensal_mi": 3.4566
   },
   {
+    "codigo_ibge": "3205176",
+    "ente": "Vila Valério",
+    "tipo": "Município",
+    "ano": 2026,
+    "mes_num": 11,
+    "mes": "Nov",
+    "competencia": "Nov/2026",
+    "receita_prevista_mensal_mi": null,
+    "receita_realizada_mensal_mi": null,
+    "receita_prevista_acumulada_mi": null,
+    "receita_realizada_acumulada_mi": null,
+    "despesa_empenhada_mensal_mi": 9.9601,
+    "despesa_liquidada_mensal_mi": 10.1941,
+    "despesa_paga_mensal_mi": 9.9195,
+    "despesa_corrente_mensal_mi": 8.4731,
+    "despesa_capital_mensal_mi": 1.721
+  },
+  {
     "codigo_ibge": "3205200",
     "ente": "Vila Velha",
     "tipo": "Município",
@@ -132118,6 +132442,24 @@
     "despesa_paga_mensal_mi": 196.2085,
     "despesa_corrente_mensal_mi": 177.3121,
     "despesa_capital_mensal_mi": 22.4813
+  },
+  {
+    "codigo_ibge": "3205200",
+    "ente": "Vila Velha",
+    "tipo": "Município",
+    "ano": 2026,
+    "mes_num": 11,
+    "mes": "Nov",
+    "competencia": "Nov/2026",
+    "receita_prevista_mensal_mi": null,
+    "receita_realizada_mensal_mi": null,
+    "receita_prevista_acumulada_mi": null,
+    "receita_realizada_acumulada_mi": null,
+    "despesa_empenhada_mensal_mi": 146.4525,
+    "despesa_liquidada_mensal_mi": 218.554,
+    "despesa_paga_mensal_mi": 218.6784,
+    "despesa_corrente_mensal_mi": 182.3893,
+    "despesa_capital_mensal_mi": 36.1647
   },
   {
     "codigo_ibge": "3205309",
