@@ -2088,7 +2088,7 @@
 3201803,Divino de São Lourenço,Município,2026,8,Ago,Ago/2026,,,,,6.6055,5.2356,5.2687,4.9281,0.3075
 3201803,Divino de São Lourenço,Município,2026,9,Set,Set/2026,,,,,4.2599,4.9292,4.987,3.8328,1.0964
 3201803,Divino de São Lourenço,Município,2026,10,Out,Out/2026,,,,,4.7006,6.0704,6.0776,4.5665,1.5039
-3201803,Divino de São Lourenço,Município,2026,11,Nov,Nov/2026,,,,,6.1496,5.1016,5.1133,,
+3201803,Divino de São Lourenço,Município,2026,11,Nov,Nov/2026,,,,,6.1496,5.1016,5.1133,4.1151,0.9865
 3201902,Domingos Martins,Município,2019,1,Jan,Jan/2019,,,,,82.4967,8.0715,7.1566,8.0119,0.0596
 3201902,Domingos Martins,Município,2019,2,Fev,Fev/2019,,,,,5.6153,7.3092,6.7782,7.1673,0.1419
 3201902,Domingos Martins,Município,2019,3,Mar,Mar/2019,,,,,4.2466,8.632,9.3033,8.0408,0.5912
@@ -3313,17 +3313,17 @@
 3202652,Irupi,Município,2025,10,Out,Out/2025,,,,,5.3918,8.7393,9.432,7.255,1.4843
 3202652,Irupi,Município,2025,11,Nov,Nov/2025,,,,,5.7814,8.2585,7.51,7.6167,0.6417
 3202652,Irupi,Município,2025,12,Dez,Dez/2025,,,,,3.9323,11.0062,12.767,9.9394,1.0667
-3202652,Irupi,Município,2026,1,Jan,Jan/2026,,,,,35.2643,5.5443,4.6239,5.4082,0.1361
-3202652,Irupi,Município,2026,2,Fev,Fev/2026,,,,,19.6771,7.2502,5.9912,6.9961,0.2541
-3202652,Irupi,Município,2026,3,Mar,Mar/2026,,,,,12.6913,8.5986,7.3677,7.7652,0.8334
-3202652,Irupi,Município,2026,4,Abr,Abr/2026,,,,,5.9939,9.8395,10.2419,9.1281,0.7113
-3202652,Irupi,Município,2026,5,Mai,Mai/2026,,,,,0.8677,9.2736,7.9551,8.1009,1.1728
-3202652,Irupi,Município,2026,6,Jun,Jun/2026,,,,,13.8077,9.4506,10.5959,8.5114,0.9392
-3202652,Irupi,Município,2026,7,Jul,Jul/2026,,,,,6.3409,9.4691,9.3973,8.2662,1.2029
-3202652,Irupi,Município,2026,8,Ago,Ago/2026,,,,,13.6915,9.048,9.7799,8.0211,1.0269
-3202652,Irupi,Município,2026,9,Set,Set/2026,,,,,12.0512,9.6921,9.9653,7.9412,1.7509
-3202652,Irupi,Município,2026,10,Out,Out/2026,,,,,2.2688,8.8914,8.9987,8.1526,0.7388
-3202652,Irupi,Município,2026,11,Nov,Nov/2026,,,,,4.4178,9.0935,8.3296,7.5722,1.5213
+3202652,Irupi,Município,2026,1,Jan,Jan/2026,,,,,35.2643,5.5443,4.6239,,
+3202652,Irupi,Município,2026,2,Fev,Fev/2026,,,,,19.6771,7.2502,5.9912,,
+3202652,Irupi,Município,2026,3,Mar,Mar/2026,,,,,12.6913,8.5986,7.3677,,
+3202652,Irupi,Município,2026,4,Abr,Abr/2026,,,,,5.9939,9.8395,10.2419,,
+3202652,Irupi,Município,2026,5,Mai,Mai/2026,,,,,0.8677,9.2736,7.9551,,
+3202652,Irupi,Município,2026,6,Jun,Jun/2026,,,,,13.8077,9.4506,10.5959,,
+3202652,Irupi,Município,2026,7,Jul,Jul/2026,,,,,6.3409,9.4691,9.3973,,
+3202652,Irupi,Município,2026,8,Ago,Ago/2026,,,,,13.6915,9.048,9.7799,,
+3202652,Irupi,Município,2026,9,Set,Set/2026,,,,,12.0512,9.6921,9.9653,,
+3202652,Irupi,Município,2026,10,Out,Out/2026,,,,,2.2688,8.8914,8.9987,,
+3202652,Irupi,Município,2026,11,Nov,Nov/2026,,,,,4.4178,9.0935,8.3296,,
 3202702,Itaguaçu,Município,2019,1,Jan,Jan/2019,,,,,8.6069,2.8057,2.0439,2.7611,0.0445
 3202702,Itaguaçu,Município,2019,2,Fev,Fev/2019,,,,,2.9619,2.8162,2.7077,2.6777,0.1385
 3202702,Itaguaçu,Município,2019,3,Mar,Mar/2019,,,,,3.8149,3.4364,3.3404,3.3172,0.1193
@@ -5877,17 +5877,17 @@
 3204401,Rio Novo do Sul,Município,2025,10,Out,Out/2025,,,,,7.2768,6.7824,8.061,6.4313,0.3511
 3204401,Rio Novo do Sul,Município,2025,11,Nov,Nov/2025,,,,,5.8164,6.2988,6.3324,5.9582,0.3405
 3204401,Rio Novo do Sul,Município,2025,12,Dez,Dez/2025,,,,,7.1153,9.5843,9.05,8.5468,1.0375
-3204401,Rio Novo do Sul,Município,2026,1,Jan,Jan/2026,,,,,11.3887,4.6753,3.9468,,
-3204401,Rio Novo do Sul,Município,2026,2,Fev,Fev/2026,,,,,5.9188,5.8923,5.1463,,
-3204401,Rio Novo do Sul,Município,2026,3,Mar,Mar/2026,,,,,6.0043,6.2371,6.4714,,
-3204401,Rio Novo do Sul,Município,2026,4,Abr,Abr/2026,,,,,7.3097,6.7176,6.895,,
-3204401,Rio Novo do Sul,Município,2026,5,Mai,Mai/2026,,,,,7.3268,7.4877,7.1535,,
-3204401,Rio Novo do Sul,Município,2026,6,Jun,Jun/2026,,,,,7.4877,6.9561,6.7518,,
-3204401,Rio Novo do Sul,Município,2026,7,Jul,Jul/2026,,,,,9.7399,9.2911,9.2615,,
-3204401,Rio Novo do Sul,Município,2026,8,Ago,Ago/2026,,,,,7.2698,6.7218,7.3341,,
-3204401,Rio Novo do Sul,Município,2026,9,Set,Set/2026,,,,,5.2091,5.853,5.8389,,
-3204401,Rio Novo do Sul,Município,2026,10,Out,Out/2026,,,,,7.4436,8.9839,7.8028,,
-3204401,Rio Novo do Sul,Município,2026,11,Nov,Nov/2026,,,,,5.9017,7.2066,7.6758,,
+3204401,Rio Novo do Sul,Município,2026,1,Jan,Jan/2026,,,,,11.3887,4.6753,3.9468,4.6436,0.0317
+3204401,Rio Novo do Sul,Município,2026,2,Fev,Fev/2026,,,,,5.9188,5.8923,5.1463,5.1153,0.777
+3204401,Rio Novo do Sul,Município,2026,3,Mar,Mar/2026,,,,,6.0043,6.2371,6.4714,5.876,0.3611
+3204401,Rio Novo do Sul,Município,2026,4,Abr,Abr/2026,,,,,7.3097,6.7176,6.895,6.4687,0.2488
+3204401,Rio Novo do Sul,Município,2026,5,Mai,Mai/2026,,,,,7.3268,7.4877,7.1535,7.3236,0.1641
+3204401,Rio Novo do Sul,Município,2026,6,Jun,Jun/2026,,,,,7.4877,6.9561,6.7518,6.1877,0.7684
+3204401,Rio Novo do Sul,Município,2026,7,Jul,Jul/2026,,,,,9.7399,9.2911,9.2615,7.2671,2.024
+3204401,Rio Novo do Sul,Município,2026,8,Ago,Ago/2026,,,,,7.2698,6.7218,7.3341,6.4425,0.2793
+3204401,Rio Novo do Sul,Município,2026,9,Set,Set/2026,,,,,5.2091,5.853,5.8389,5.5548,0.2982
+3204401,Rio Novo do Sul,Município,2026,10,Out,Out/2026,,,,,7.4436,8.9839,7.8028,7.3125,1.6714
+3204401,Rio Novo do Sul,Município,2026,11,Nov,Nov/2026,,,,,5.9017,7.2066,7.6758,6.9154,0.2912
 3204500,Santa Leopoldina,Município,2019,1,Jan,Jan/2019,,,,,10.8657,2.2774,1.9764,2.2187,0.0587
 3204500,Santa Leopoldina,Município,2019,2,Fev,Fev/2019,,,,,4.0705,3.2785,3.1899,3.1773,0.1012
 3204500,Santa Leopoldina,Município,2019,3,Mar,Mar/2019,,,,,2.4291,3.3083,3.3448,3.1747,0.1336
@@ -6067,17 +6067,17 @@
 3204559,Santa Maria de Jetibá,Município,2025,10,Out,Out/2025,,,,,15.5766,22.75,22.8682,21.4594,1.2906
 3204559,Santa Maria de Jetibá,Município,2025,11,Nov,Nov/2025,,,,,20.6359,24.8521,24.7747,22.051,2.8012
 3204559,Santa Maria de Jetibá,Município,2025,12,Dez,Dez/2025,,,,,14.95,41.1438,40.2404,35.779,5.3648
-3204559,Santa Maria de Jetibá,Município,2026,1,Jan,Jan/2026,,,,,76.1055,16.3428,14.4694,,
-3204559,Santa Maria de Jetibá,Município,2026,2,Fev,Fev/2026,,,,,22.1766,18.4402,18.1397,,
-3204559,Santa Maria de Jetibá,Município,2026,3,Mar,Mar/2026,,,,,29.8983,21.3419,21.3375,,
-3204559,Santa Maria de Jetibá,Município,2026,4,Abr,Abr/2026,,,,,26.7243,27.3518,27.465,,
-3204559,Santa Maria de Jetibá,Município,2026,5,Mai,Mai/2026,,,,,45.12,25.8143,25.7456,,
-3204559,Santa Maria de Jetibá,Município,2026,6,Jun,Jun/2026,,,,,29.7999,30.2363,30.5311,,
-3204559,Santa Maria de Jetibá,Município,2026,7,Jul,Jul/2026,,,,,24.9999,28.0762,28.2188,,
-3204559,Santa Maria de Jetibá,Município,2026,8,Ago,Ago/2026,,,,,22.1519,32.934,31.6796,,
-3204559,Santa Maria de Jetibá,Município,2026,9,Set,Set/2026,,,,,25.5254,27.3883,28.37,,
-3204559,Santa Maria de Jetibá,Município,2026,10,Out,Out/2026,,,,,24.3735,29.3914,29.7334,,
-3204559,Santa Maria de Jetibá,Município,2026,11,Nov,Nov/2026,,,,,25.6157,28.957,29.0542,,
+3204559,Santa Maria de Jetibá,Município,2026,1,Jan,Jan/2026,,,,,76.1055,16.3428,14.4694,15.9991,0.3437
+3204559,Santa Maria de Jetibá,Município,2026,2,Fev,Fev/2026,,,,,22.1766,18.4402,18.1397,17.8949,0.5454
+3204559,Santa Maria de Jetibá,Município,2026,3,Mar,Mar/2026,,,,,29.8983,21.3419,21.3375,20.5353,0.8066
+3204559,Santa Maria de Jetibá,Município,2026,4,Abr,Abr/2026,,,,,26.7243,27.3518,27.465,26.4292,0.9226
+3204559,Santa Maria de Jetibá,Município,2026,5,Mai,Mai/2026,,,,,45.12,25.8143,25.7456,24.3869,1.4275
+3204559,Santa Maria de Jetibá,Município,2026,6,Jun,Jun/2026,,,,,29.7999,30.2363,30.5311,24.0578,6.1785
+3204559,Santa Maria de Jetibá,Município,2026,7,Jul,Jul/2026,,,,,24.9999,28.0762,28.2188,23.3312,4.745
+3204559,Santa Maria de Jetibá,Município,2026,8,Ago,Ago/2026,,,,,22.1519,32.934,31.6796,29.173,3.761
+3204559,Santa Maria de Jetibá,Município,2026,9,Set,Set/2026,,,,,25.5254,27.3883,28.37,22.0989,5.2895
+3204559,Santa Maria de Jetibá,Município,2026,10,Out,Out/2026,,,,,24.3735,29.3914,29.7334,26.4545,2.9368
+3204559,Santa Maria de Jetibá,Município,2026,11,Nov,Nov/2026,,,,,25.6157,28.957,29.0542,23.8017,5.1553
 3204609,Santa Teresa,Município,2019,1,Jan,Jan/2019,,,,,26.7917,7.1093,6.5816,6.9516,0.1576
 3204609,Santa Teresa,Município,2019,2,Fev,Fev/2019,,,,,8.4676,5.8543,5.6787,5.5324,0.322
 3204609,Santa Teresa,Município,2019,3,Mar,Mar/2019,,,,,8.8113,6.0614,5.8271,5.7842,0.2772
@@ -6257,17 +6257,17 @@
 3204658,São Domingos do Norte,Município,2025,10,Out,Out/2025,,,,,6.4414,7.2382,7.9615,5.4401,1.7981
 3204658,São Domingos do Norte,Município,2025,11,Nov,Nov/2025,,,,,6.1445,6.6032,6.5486,5.3074,1.2959
 3204658,São Domingos do Norte,Município,2025,12,Dez,Dez/2025,,,,,7.3407,12.3425,12.6401,10.0988,2.2437
-3204658,São Domingos do Norte,Município,2026,1,Jan,Jan/2026,,,,,13.9452,3.3293,2.4778,3.0563,0.273
-3204658,São Domingos do Norte,Município,2026,2,Fev,Fev/2026,,,,,6.5935,5.4681,4.2752,5.0378,0.4303
-3204658,São Domingos do Norte,Município,2026,3,Mar,Mar/2026,,,,,9.3217,9.5071,7.7425,5.7608,3.7462
-3204658,São Domingos do Norte,Município,2026,4,Abr,Abr/2026,,,,,9.5648,7.8881,8.8888,5.8469,2.0412
-3204658,São Domingos do Norte,Município,2026,5,Mai,Mai/2026,,,,,7.4112,8.9399,8.6003,6.3911,2.5488
-3204658,São Domingos do Norte,Município,2026,6,Jun,Jun/2026,,,,,10.1291,10.1455,8.8728,7.8632,2.2823
-3204658,São Domingos do Norte,Município,2026,7,Jul,Jul/2026,,,,,8.4859,8.2655,11.0764,6.321,1.9445
-3204658,São Domingos do Norte,Município,2026,8,Ago,Ago/2026,,,,,10.1512,13.8083,12.1746,8.2531,5.5552
-3204658,São Domingos do Norte,Município,2026,9,Set,Set/2026,,,,,8.4166,9.0979,10.2869,5.9141,3.1838
-3204658,São Domingos do Norte,Município,2026,10,Out,Out/2026,,,,,6.1604,7.2434,7.7725,5.9587,1.2847
-3204658,São Domingos do Norte,Município,2026,11,Nov,Nov/2026,,,,,7.0405,7.0552,5.7803,6.7017,0.3535
+3204658,São Domingos do Norte,Município,2026,1,Jan,Jan/2026,,,,,13.9452,3.3293,2.4778,,
+3204658,São Domingos do Norte,Município,2026,2,Fev,Fev/2026,,,,,6.5935,5.4681,4.2752,,
+3204658,São Domingos do Norte,Município,2026,3,Mar,Mar/2026,,,,,9.3217,9.5071,7.7425,,
+3204658,São Domingos do Norte,Município,2026,4,Abr,Abr/2026,,,,,9.5648,7.8881,8.8888,,
+3204658,São Domingos do Norte,Município,2026,5,Mai,Mai/2026,,,,,7.4112,8.9399,8.6003,,
+3204658,São Domingos do Norte,Município,2026,6,Jun,Jun/2026,,,,,10.1291,10.1455,8.8728,,
+3204658,São Domingos do Norte,Município,2026,7,Jul,Jul/2026,,,,,8.4859,8.2655,11.0764,,
+3204658,São Domingos do Norte,Município,2026,8,Ago,Ago/2026,,,,,10.1512,13.8083,12.1746,,
+3204658,São Domingos do Norte,Município,2026,9,Set,Set/2026,,,,,8.4166,9.0979,10.2869,,
+3204658,São Domingos do Norte,Município,2026,10,Out,Out/2026,,,,,6.1604,7.2434,7.7725,,
+3204658,São Domingos do Norte,Município,2026,11,Nov,Nov/2026,,,,,7.0405,7.0552,5.7803,,
 3204708,São Gabriel da Palha,Município,2019,1,Jan,Jan/2019,,,,,39.3189,6.8368,5.9896,6.1865,0.6504
 3204708,São Gabriel da Palha,Município,2019,2,Fev,Fev/2019,,,,,5.2275,7.9155,7.2578,7.3298,0.5857
 3204708,São Gabriel da Palha,Município,2019,3,Mar,Mar/2019,,,,,6.1386,9.8109,9.8512,7.9461,1.8648

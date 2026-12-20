@@ -1748,6 +1748,61 @@
 3200201,Alegre,Município,2026,funcao_destaque,,,Previdência Social,,21.7258
 3200201,Alegre,Município,2026,funcao_destaque,,,Administração,,17.7429
 3200201,Alegre,Município,2026,funcao_destaque,,,Outras Despesas,,27.9609
+3200201,Alegre,Município,2026,funcao_completa,09,,PREVIDÊNCIA SOCIAL,,21.7258
+3200201,Alegre,Município,2026,subfuncao,09,09122,PREVIDÊNCIA SOCIAL,ADMINISTRAÇÃO GERAL,21.7258
+3200201,Alegre,Município,2026,funcao_completa,28,,ENCARGOS ESPECIAIS,,5.6085
+3200201,Alegre,Município,2026,subfuncao,28,28846,ENCARGOS ESPECIAIS,OUTROS ENCARGOS ESPECIAIS,1.1586
+3200201,Alegre,Município,2026,subfuncao,28,28843,ENCARGOS ESPECIAIS,SERVIÇO DA DÍVIDA INTERNA,4.4498
+3200201,Alegre,Município,2026,funcao_completa,08,,ASSISTÊNCIA SOCIAL,,5.6945
+3200201,Alegre,Município,2026,subfuncao,08,08122,ASSISTÊNCIA SOCIAL,ADMINISTRAÇÃO GERAL,1.8471
+3200201,Alegre,Município,2026,subfuncao,08,08245,ASSISTÊNCIA SOCIAL,SERVIÇOS SOCIOASSISTENCIAIS,1.4734
+3200201,Alegre,Município,2026,subfuncao,08,08244,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA COMUNITÁRIA,1.9694
+3200201,Alegre,Município,2026,subfuncao,08,08243,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA À CRIANÇA E AO ADOLESCENTE,0.4046
+3200201,Alegre,Município,2026,funcao_completa,20,,AGRICULTURA,,4.5821
+3200201,Alegre,Município,2026,subfuncao,20,20605,AGRICULTURA,ABASTECIMENTO,1.7817
+3200201,Alegre,Município,2026,subfuncao,20,20122,AGRICULTURA,ADMINISTRAÇÃO GERAL,1.8991
+3200201,Alegre,Município,2026,subfuncao,20,20692,AGRICULTURA,COMERCIALIZAÇÃO,0.5611
+3200201,Alegre,Município,2026,subfuncao,20,20606,AGRICULTURA,EXTENSÃO RURAL,0.3402
+3200201,Alegre,Município,2026,funcao_completa,02,,JUDICIÁRIA,,0.5894
+3200201,Alegre,Município,2026,subfuncao,02,02061,JUDICIÁRIA,AÇÃO JUDICIÁRIA,0.5894
+3200201,Alegre,Município,2026,funcao_completa,04,,ADMINISTRAÇÃO,,17.7429
+3200201,Alegre,Município,2026,subfuncao,04,04123,ADMINISTRAÇÃO,ADMINISTRAÇÃO FINANCEIRA,2.354
+3200201,Alegre,Município,2026,subfuncao,04,04124,ADMINISTRAÇÃO,CONTROLE INTERNO,0.1811
+3200201,Alegre,Município,2026,subfuncao,04,04122,ADMINISTRAÇÃO,ADMINISTRAÇÃO GERAL,15.2078
+3200201,Alegre,Município,2026,funcao_completa,10,,SAÚDE,,39.8203
+3200201,Alegre,Município,2026,subfuncao,10,10122,SAÚDE,ADMINISTRAÇÃO GERAL,25.2566
+3200201,Alegre,Município,2026,subfuncao,10,10304,SAÚDE,VIGILÂNCIA SANITÁRIA,0.0013
+3200201,Alegre,Município,2026,subfuncao,10,10305,SAÚDE,VIGILÂNCIA EPIDEMIOLÓGICA,0.6886
+3200201,Alegre,Município,2026,subfuncao,10,10301,SAÚDE,ATENÇÃO BÁSICA,9.7864
+3200201,Alegre,Município,2026,subfuncao,10,10302,SAÚDE,ASSISTÊNCIA HOSPITALAR E AMBULATORIAL,4.0874
+3200201,Alegre,Município,2026,funcao_completa,18,,GESTÃO AMBIENTAL,,1.3589
+3200201,Alegre,Município,2026,subfuncao,18,18541,GESTÃO AMBIENTAL,PRESERVAÇÃO E CONSERVAÇÃO AMBIENTAL,1.3391
+3200201,Alegre,Município,2026,subfuncao,18,18542,GESTÃO AMBIENTAL,CONTROLE AMBIENTAL,0.0198
+3200201,Alegre,Município,2026,funcao_completa,17,,SANEAMENTO,,4.5908
+3200201,Alegre,Município,2026,subfuncao,17,17122,SANEAMENTO,ADMINISTRAÇÃO GERAL,4.5042
+3200201,Alegre,Município,2026,subfuncao,17,17512,SANEAMENTO,SANEAMENTO BÁSICO URBANO,0.0866
+3200201,Alegre,Município,2026,funcao_completa,13,,CULTURA,,1.8415
+3200201,Alegre,Município,2026,subfuncao,13,13122,CULTURA,ADMINISTRAÇÃO GERAL,0.4979
+3200201,Alegre,Município,2026,subfuncao,13,13392,CULTURA,DIFUSÃO CULTURAL,1.3436
+3200201,Alegre,Município,2026,funcao_completa,19,,CIÊNCIA E TECNOLOGIA,,0.0517
+3200201,Alegre,Município,2026,subfuncao,19,19571,CIÊNCIA E TECNOLOGIA,DESENVOLVIMENTO CIENTÍFICO,0.0517
+3200201,Alegre,Município,2026,funcao_completa,15,,URBANISMO,,21.8279
+3200201,Alegre,Município,2026,subfuncao,15,15452,URBANISMO,SERVIÇOS URBANOS,12.0043
+3200201,Alegre,Município,2026,subfuncao,15,15451,URBANISMO,INFRA-ESTRUTURA URBANA,9.8235
+3200201,Alegre,Município,2026,funcao_completa,01,,LEGISLATIVA,,3.4169
+3200201,Alegre,Município,2026,subfuncao,01,01031,LEGISLATIVA,AÇÃO LEGISLATIVA,3.4169
+3200201,Alegre,Município,2026,funcao_completa,27,,DESPORTO E LAZER,,0.2267
+3200201,Alegre,Município,2026,subfuncao,27,27811,DESPORTO E LAZER,DESPORTO DE RENDIMENTO,0.0319
+3200201,Alegre,Município,2026,subfuncao,27,27813,DESPORTO E LAZER,LAZER,0.0199
+3200201,Alegre,Município,2026,subfuncao,27,27122,DESPORTO E LAZER,ADMINISTRAÇÃO GERAL,0.1317
+3200201,Alegre,Município,2026,subfuncao,27,27812,DESPORTO E LAZER,DESPORTO COMUNITÁRIO,0.0432
+3200201,Alegre,Município,2026,funcao_completa,12,,EDUCAÇÃO,,46.2152
+3200201,Alegre,Município,2026,subfuncao,12,12122,EDUCAÇÃO,ADMINISTRAÇÃO GERAL,11.7562
+3200201,Alegre,Município,2026,subfuncao,12,12364,EDUCAÇÃO,ENSINO SUPERIOR,2.4068
+3200201,Alegre,Município,2026,subfuncao,12,12306,EDUCAÇÃO,ALIMENTAÇÃO E NUTRIÇÃO,1.1104
+3200201,Alegre,Município,2026,subfuncao,12,12365,EDUCAÇÃO,EDUCAÇÃO INFANTIL,6.2265
+3200201,Alegre,Município,2026,subfuncao,12,12361,EDUCAÇÃO,ENSINO FUNDAMENTAL,24.7152
+3200201,Alegre,Município,2026,subfuncao,12,12366,EDUCAÇÃO,EDUCAÇÃO DE JOVENS E ADULTOS,0.0001
 3200300,Alfredo Chaves,Município,2019,funcao_destaque,,,Educação,,15.2779
 3200300,Alfredo Chaves,Município,2019,funcao_destaque,,,Saúde,,14.2393
 3200300,Alfredo Chaves,Município,2019,funcao_destaque,,,Administração,,11.7524
@@ -2129,6 +2184,54 @@
 3200300,Alfredo Chaves,Município,2026,funcao_destaque,,,Urbanismo,,9.9203
 3200300,Alfredo Chaves,Município,2026,funcao_destaque,,,Agricultura,,7.0714
 3200300,Alfredo Chaves,Município,2026,funcao_destaque,,,Outras Despesas,,24.0343
+3200300,Alfredo Chaves,Município,2026,funcao_completa,08,,ASSISTÊNCIA SOCIAL,,4.9395
+3200300,Alfredo Chaves,Município,2026,subfuncao,08,08122,ASSISTÊNCIA SOCIAL,ADMINISTRAÇÃO GERAL,2.9762
+3200300,Alfredo Chaves,Município,2026,subfuncao,08,08244,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA COMUNITÁRIA,1.8483
+3200300,Alfredo Chaves,Município,2026,subfuncao,08,08243,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA À CRIANÇA E AO ADOLESCENTE,0.115
+3200300,Alfredo Chaves,Município,2026,funcao_completa,20,,AGRICULTURA,,7.0714
+3200300,Alfredo Chaves,Município,2026,subfuncao,20,20122,AGRICULTURA,ADMINISTRAÇÃO GERAL,3.0073
+3200300,Alfredo Chaves,Município,2026,subfuncao,20,20606,AGRICULTURA,EXTENSÃO RURAL,4.0641
+3200300,Alfredo Chaves,Município,2026,funcao_completa,02,,JUDICIÁRIA,,0.8379
+3200300,Alfredo Chaves,Município,2026,subfuncao,02,02061,JUDICIÁRIA,AÇÃO JUDICIÁRIA,0.8379
+3200300,Alfredo Chaves,Município,2026,funcao_completa,10,,SAÚDE,,27.851
+3200300,Alfredo Chaves,Município,2026,subfuncao,10,10122,SAÚDE,ADMINISTRAÇÃO GERAL,9.5445
+3200300,Alfredo Chaves,Município,2026,subfuncao,10,10301,SAÚDE,ATENÇÃO BÁSICA,8.039
+3200300,Alfredo Chaves,Município,2026,subfuncao,10,10302,SAÚDE,ASSISTÊNCIA HOSPITALAR E AMBULATORIAL,8.6803
+3200300,Alfredo Chaves,Município,2026,subfuncao,10,10303,SAÚDE,SUPORTE PROFILÁTICO E TERAPÊUTICO,1.5871
+3200300,Alfredo Chaves,Município,2026,funcao_completa,04,,ADMINISTRAÇÃO,,22.7636
+3200300,Alfredo Chaves,Município,2026,subfuncao,04,04121,ADMINISTRAÇÃO,PLANEJAMENTO E ORÇAMENTO,1.54
+3200300,Alfredo Chaves,Município,2026,subfuncao,04,04124,ADMINISTRAÇÃO,CONTROLE INTERNO,0.4171
+3200300,Alfredo Chaves,Município,2026,subfuncao,04,04131,ADMINISTRAÇÃO,COMUNICAÇÃO SOCIAL,0.5334
+3200300,Alfredo Chaves,Município,2026,subfuncao,04,04122,ADMINISTRAÇÃO,ADMINISTRAÇÃO GERAL,20.2731
+3200300,Alfredo Chaves,Município,2026,funcao_completa,18,,GESTÃO AMBIENTAL,,0.4557
+3200300,Alfredo Chaves,Município,2026,subfuncao,18,18541,GESTÃO AMBIENTAL,PRESERVAÇÃO E CONSERVAÇÃO AMBIENTAL,0.0594
+3200300,Alfredo Chaves,Município,2026,subfuncao,18,18542,GESTÃO AMBIENTAL,CONTROLE AMBIENTAL,0.3963
+3200300,Alfredo Chaves,Município,2026,funcao_completa,17,,SANEAMENTO,,4.4315
+3200300,Alfredo Chaves,Município,2026,subfuncao,17,17122,SANEAMENTO,ADMINISTRAÇÃO GERAL,3.0814
+3200300,Alfredo Chaves,Município,2026,subfuncao,17,17512,SANEAMENTO,SANEAMENTO BÁSICO URBANO,1.3501
+3200300,Alfredo Chaves,Município,2026,funcao_completa,13,,CULTURA,,1.7727
+3200300,Alfredo Chaves,Município,2026,subfuncao,13,13122,CULTURA,ADMINISTRAÇÃO GERAL,1.7071
+3200300,Alfredo Chaves,Município,2026,subfuncao,13,13392,CULTURA,DIFUSÃO CULTURAL,0.0657
+3200300,Alfredo Chaves,Município,2026,funcao_completa,06,,SEGURANÇA PÚBLICA,,0.0023
+3200300,Alfredo Chaves,Município,2026,subfuncao,06,06182,SEGURANÇA PÚBLICA,DEFESA CIVIL,0.0023
+3200300,Alfredo Chaves,Município,2026,funcao_completa,15,,URBANISMO,,9.9203
+3200300,Alfredo Chaves,Município,2026,subfuncao,15,15452,URBANISMO,SERVIÇOS URBANOS,3.3419
+3200300,Alfredo Chaves,Município,2026,subfuncao,15,15451,URBANISMO,INFRA-ESTRUTURA URBANA,6.5784
+3200300,Alfredo Chaves,Município,2026,funcao_completa,25,,ENERGIA,,1.8018
+3200300,Alfredo Chaves,Município,2026,subfuncao,25,25752,ENERGIA,ENERGIA ELÉTRICA,1.8018
+3200300,Alfredo Chaves,Município,2026,funcao_completa,01,,LEGISLATIVA,,3.4155
+3200300,Alfredo Chaves,Município,2026,subfuncao,01,01031,LEGISLATIVA,AÇÃO LEGISLATIVA,3.4155
+3200300,Alfredo Chaves,Município,2026,funcao_completa,23,,COMÉRCIO E SERVIÇOS,,4.6009
+3200300,Alfredo Chaves,Município,2026,subfuncao,23,23695,COMÉRCIO E SERVIÇOS,TURISMO,4.6009
+3200300,Alfredo Chaves,Município,2026,funcao_completa,27,,DESPORTO E LAZER,,1.7765
+3200300,Alfredo Chaves,Município,2026,subfuncao,27,27122,DESPORTO E LAZER,ADMINISTRAÇÃO GERAL,1.1797
+3200300,Alfredo Chaves,Município,2026,subfuncao,27,27812,DESPORTO E LAZER,DESPORTO COMUNITÁRIO,0.5967
+3200300,Alfredo Chaves,Município,2026,funcao_completa,12,,EDUCAÇÃO,,33.1887
+3200300,Alfredo Chaves,Município,2026,subfuncao,12,12122,EDUCAÇÃO,ADMINISTRAÇÃO GERAL,12.7983
+3200300,Alfredo Chaves,Município,2026,subfuncao,12,12364,EDUCAÇÃO,ENSINO SUPERIOR,0.4358
+3200300,Alfredo Chaves,Município,2026,subfuncao,12,12367,EDUCAÇÃO,EDUCAÇÃO ESPECIAL,0.0505
+3200300,Alfredo Chaves,Município,2026,subfuncao,12,12365,EDUCAÇÃO,EDUCAÇÃO INFANTIL,4.8213
+3200300,Alfredo Chaves,Município,2026,subfuncao,12,12361,EDUCAÇÃO,ENSINO FUNDAMENTAL,15.0827
 3200359,Alto Rio Novo,Município,2019,funcao_destaque,,,Educação,,7.8967
 3200359,Alto Rio Novo,Município,2019,funcao_destaque,,,Administração,,6.4615
 3200359,Alto Rio Novo,Município,2019,funcao_destaque,,,Saúde,,5.9616
@@ -5474,60 +5577,6 @@
 3200904,Barra de São Francisco,Município,2026,funcao_destaque,,,Previdência Social,,27.3006
 3200904,Barra de São Francisco,Município,2026,funcao_destaque,,,Urbanismo,,18.5329
 3200904,Barra de São Francisco,Município,2026,funcao_destaque,,,Outras Despesas,,38.1457
-3200904,Barra de São Francisco,Município,2026,funcao_completa,09,,PREVIDÊNCIA SOCIAL,,27.3006
-3200904,Barra de São Francisco,Município,2026,subfuncao,09,09272,PREVIDÊNCIA SOCIAL,PREVIDÊNCIA DO REGIME ESTATUTÁRIO,27.3006
-3200904,Barra de São Francisco,Município,2026,funcao_completa,08,,ASSISTÊNCIA SOCIAL,,5.0717
-3200904,Barra de São Francisco,Município,2026,subfuncao,08,08122,ASSISTÊNCIA SOCIAL,ADMINISTRAÇÃO GERAL,1.7135
-3200904,Barra de São Francisco,Município,2026,subfuncao,08,08241,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA À PESSOA IDOSA,0.7997
-3200904,Barra de São Francisco,Município,2026,subfuncao,08,08242,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA À PESSOA COM DEFICIÊNCIA,0.7478
-3200904,Barra de São Francisco,Município,2026,subfuncao,08,08244,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA COMUNITÁRIA,1.1308
-3200904,Barra de São Francisco,Município,2026,subfuncao,08,08243,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA À CRIANÇA E AO ADOLESCENTE,0.6798
-3200904,Barra de São Francisco,Município,2026,funcao_completa,20,,AGRICULTURA,,2.9833
-3200904,Barra de São Francisco,Município,2026,subfuncao,20,20122,AGRICULTURA,ADMINISTRAÇÃO GERAL,2.8708
-3200904,Barra de São Francisco,Município,2026,subfuncao,20,20606,AGRICULTURA,EXTENSÃO RURAL,0.1125
-3200904,Barra de São Francisco,Município,2026,funcao_completa,16,,HABITAÇÃO,,1.8917
-3200904,Barra de São Francisco,Município,2026,subfuncao,16,16122,HABITAÇÃO,ADMINISTRAÇÃO GERAL,0.4895
-3200904,Barra de São Francisco,Município,2026,subfuncao,16,16482,HABITAÇÃO,HABITAÇÃO URBANA,1.4022
-3200904,Barra de São Francisco,Município,2026,funcao_completa,04,,ADMINISTRAÇÃO,,59.8119
-3200904,Barra de São Francisco,Município,2026,subfuncao,04,04123,ADMINISTRAÇÃO,ADMINISTRAÇÃO FINANCEIRA,11.9286
-3200904,Barra de São Francisco,Município,2026,subfuncao,04,04121,ADMINISTRAÇÃO,PLANEJAMENTO E ORÇAMENTO,0.9902
-3200904,Barra de São Francisco,Município,2026,subfuncao,04,04124,ADMINISTRAÇÃO,CONTROLE INTERNO,0.4997
-3200904,Barra de São Francisco,Município,2026,subfuncao,04,04122,ADMINISTRAÇÃO,ADMINISTRAÇÃO GERAL,45.4237
-3200904,Barra de São Francisco,Município,2026,subfuncao,04,04422,ADMINISTRAÇÃO,"DIREITOS INDIVIDUAIS, COLETIVOS E DIFUSOS",0.902
-3200904,Barra de São Francisco,Município,2026,subfuncao,04,04243,ADMINISTRAÇÃO,ASSISTÊNCIA À CRIANÇA E AO ADOLESCENTE,0.0678
-3200904,Barra de São Francisco,Município,2026,funcao_completa,18,,GESTÃO AMBIENTAL,,2.2704
-3200904,Barra de São Francisco,Município,2026,subfuncao,18,18541,GESTÃO AMBIENTAL,PRESERVAÇÃO E CONSERVAÇÃO AMBIENTAL,0.0034
-3200904,Barra de São Francisco,Município,2026,subfuncao,18,18122,GESTÃO AMBIENTAL,ADMINISTRAÇÃO GERAL,2.267
-3200904,Barra de São Francisco,Município,2026,funcao_completa,10,,SAÚDE,,47.0062
-3200904,Barra de São Francisco,Município,2026,subfuncao,10,10304,SAÚDE,VIGILÂNCIA SANITÁRIA,0.2275
-3200904,Barra de São Francisco,Município,2026,subfuncao,10,10305,SAÚDE,VIGILÂNCIA EPIDEMIOLÓGICA,1.2483
-3200904,Barra de São Francisco,Município,2026,subfuncao,10,10301,SAÚDE,ATENÇÃO BÁSICA,42.4938
-3200904,Barra de São Francisco,Município,2026,subfuncao,10,10302,SAÚDE,ASSISTÊNCIA HOSPITALAR E AMBULATORIAL,3.0366
-3200904,Barra de São Francisco,Município,2026,funcao_completa,17,,SANEAMENTO,,0.088
-3200904,Barra de São Francisco,Município,2026,subfuncao,17,17512,SANEAMENTO,SANEAMENTO BÁSICO URBANO,0.088
-3200904,Barra de São Francisco,Município,2026,funcao_completa,13,,CULTURA,,3.0754
-3200904,Barra de São Francisco,Município,2026,subfuncao,13,13392,CULTURA,DIFUSÃO CULTURAL,3.0754
-3200904,Barra de São Francisco,Município,2026,funcao_completa,15,,URBANISMO,,18.5329
-3200904,Barra de São Francisco,Município,2026,subfuncao,15,15512,URBANISMO,SANEAMENTO BÁSICO URBANO,0.3405
-3200904,Barra de São Francisco,Município,2026,subfuncao,15,15452,URBANISMO,SERVIÇOS URBANOS,4.8635
-3200904,Barra de São Francisco,Município,2026,subfuncao,15,15451,URBANISMO,INFRA-ESTRUTURA URBANA,13.3288
-3200904,Barra de São Francisco,Município,2026,funcao_completa,03,,ESSENCIAL À JUSTIÇA,,5.7917
-3200904,Barra de São Francisco,Município,2026,subfuncao,03,03092,ESSENCIAL À JUSTIÇA,REPRESENTAÇÃO JUDICIAL E EXTRAJUDICIAL,5.7917
-3200904,Barra de São Francisco,Município,2026,funcao_completa,01,,LEGISLATIVA,,8.2116
-3200904,Barra de São Francisco,Município,2026,subfuncao,01,01031,LEGISLATIVA,AÇÃO LEGISLATIVA,8.2116
-3200904,Barra de São Francisco,Município,2026,funcao_completa,26,,TRANSPORTE,,4.6132
-3200904,Barra de São Francisco,Município,2026,subfuncao,26,26782,TRANSPORTE,TRANSPORTE RODOVIÁRIO,2.5292
-3200904,Barra de São Francisco,Município,2026,subfuncao,26,26122,TRANSPORTE,ADMINISTRAÇÃO GERAL,2.0841
-3200904,Barra de São Francisco,Município,2026,funcao_completa,23,,COMÉRCIO E SERVIÇOS,,0.9975
-3200904,Barra de São Francisco,Município,2026,subfuncao,23,23392,COMÉRCIO E SERVIÇOS,DIFUSÃO CULTURAL,0.9975
-3200904,Barra de São Francisco,Município,2026,funcao_completa,27,,DESPORTO E LAZER,,3.1513
-3200904,Barra de São Francisco,Município,2026,subfuncao,27,27812,DESPORTO E LAZER,DESPORTO COMUNITÁRIO,3.1513
-3200904,Barra de São Francisco,Município,2026,funcao_completa,12,,EDUCAÇÃO,,79.0717
-3200904,Barra de São Francisco,Município,2026,subfuncao,12,12122,EDUCAÇÃO,ADMINISTRAÇÃO GERAL,6.3491
-3200904,Barra de São Francisco,Município,2026,subfuncao,12,12364,EDUCAÇÃO,ENSINO SUPERIOR,0.6553
-3200904,Barra de São Francisco,Município,2026,subfuncao,12,12367,EDUCAÇÃO,EDUCAÇÃO ESPECIAL,1.4803
-3200904,Barra de São Francisco,Município,2026,subfuncao,12,12365,EDUCAÇÃO,EDUCAÇÃO INFANTIL,19.2731
-3200904,Barra de São Francisco,Município,2026,subfuncao,12,12361,EDUCAÇÃO,ENSINO FUNDAMENTAL,51.314
 3201001,Boa Esperança,Município,2019,funcao_destaque,,,Educação,,14.1711
 3201001,Boa Esperança,Município,2019,funcao_destaque,,,Saúde,,10.3004
 3201001,Boa Esperança,Município,2019,funcao_destaque,,,Urbanismo,,7.6471
@@ -10075,49 +10124,49 @@
 3201803,Divino de São Lourenço,Município,2025,funcao_completa,12,,EDUCAÇÃO,,13.2734
 3201803,Divino de São Lourenço,Município,2025,subfuncao,12,12365,EDUCAÇÃO,EDUCAÇÃO INFANTIL,1.6281
 3201803,Divino de São Lourenço,Município,2025,subfuncao,12,12361,EDUCAÇÃO,ENSINO FUNDAMENTAL,11.6453
-3201803,Divino de São Lourenço,Município,2026,funcao_destaque,,,Educação,,11.8209
-3201803,Divino de São Lourenço,Município,2026,funcao_destaque,,,Saúde,,10.612
-3201803,Divino de São Lourenço,Município,2026,funcao_destaque,,,Urbanismo,,6.6781
-3201803,Divino de São Lourenço,Município,2026,funcao_destaque,,,Agricultura,,5.3161
-3201803,Divino de São Lourenço,Município,2026,funcao_destaque,,,Administração,,4.6708
-3201803,Divino de São Lourenço,Município,2026,funcao_destaque,,,Outras Despesas,,6.7077
-3201803,Divino de São Lourenço,Município,2026,funcao_completa,28,,ENCARGOS ESPECIAIS,,0.7222
-3201803,Divino de São Lourenço,Município,2026,subfuncao,28,28846,ENCARGOS ESPECIAIS,OUTROS ENCARGOS ESPECIAIS,0.3336
-3201803,Divino de São Lourenço,Município,2026,subfuncao,28,28845,ENCARGOS ESPECIAIS,OUTRAS TRANSFERÊNCIAS,0.3885
-3201803,Divino de São Lourenço,Município,2026,funcao_completa,08,,ASSISTÊNCIA SOCIAL,,1.6175
-3201803,Divino de São Lourenço,Município,2026,subfuncao,08,08241,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA À PESSOA IDOSA,0.0078
-3201803,Divino de São Lourenço,Município,2026,subfuncao,08,08244,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA COMUNITÁRIA,1.4766
-3201803,Divino de São Lourenço,Município,2026,subfuncao,08,08243,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA À CRIANÇA E AO ADOLESCENTE,0.133
-3201803,Divino de São Lourenço,Município,2026,funcao_completa,20,,AGRICULTURA,,5.3161
-3201803,Divino de São Lourenço,Município,2026,subfuncao,20,20606,AGRICULTURA,EXTENSÃO RURAL,5.3161
-3201803,Divino de São Lourenço,Município,2026,funcao_completa,02,,JUDICIÁRIA,,0.2015
-3201803,Divino de São Lourenço,Município,2026,subfuncao,02,02062,JUDICIÁRIA,DEFESA DO INTERESSE PÚBLICO NO PROCESSO  JUDICIÁRIO,0.2015
-3201803,Divino de São Lourenço,Município,2026,funcao_completa,10,,SAÚDE,,10.612
-3201803,Divino de São Lourenço,Município,2026,subfuncao,10,10305,SAÚDE,VIGILÂNCIA EPIDEMIOLÓGICA,0.174
-3201803,Divino de São Lourenço,Município,2026,subfuncao,10,10301,SAÚDE,ATENÇÃO BÁSICA,9.1916
-3201803,Divino de São Lourenço,Município,2026,subfuncao,10,10302,SAÚDE,ASSISTÊNCIA HOSPITALAR E AMBULATORIAL,1.2464
-3201803,Divino de São Lourenço,Município,2026,funcao_completa,04,,ADMINISTRAÇÃO,,4.6708
-3201803,Divino de São Lourenço,Município,2026,subfuncao,04,04123,ADMINISTRAÇÃO,ADMINISTRAÇÃO FINANCEIRA,0.9656
-3201803,Divino de São Lourenço,Município,2026,subfuncao,04,04121,ADMINISTRAÇÃO,PLANEJAMENTO E ORÇAMENTO,0.104
-3201803,Divino de São Lourenço,Município,2026,subfuncao,04,04124,ADMINISTRAÇÃO,CONTROLE INTERNO,0.04
-3201803,Divino de São Lourenço,Município,2026,subfuncao,04,04122,ADMINISTRAÇÃO,ADMINISTRAÇÃO GERAL,3.5612
-3201803,Divino de São Lourenço,Município,2026,funcao_completa,18,,GESTÃO AMBIENTAL,,0.1726
-3201803,Divino de São Lourenço,Município,2026,subfuncao,18,18541,GESTÃO AMBIENTAL,PRESERVAÇÃO E CONSERVAÇÃO AMBIENTAL,0.1726
-3201803,Divino de São Lourenço,Município,2026,funcao_completa,13,,CULTURA,,1.6486
-3201803,Divino de São Lourenço,Município,2026,subfuncao,13,13392,CULTURA,DIFUSÃO CULTURAL,1.6486
-3201803,Divino de São Lourenço,Município,2026,funcao_completa,15,,URBANISMO,,6.6781
-3201803,Divino de São Lourenço,Município,2026,subfuncao,15,15452,URBANISMO,SERVIÇOS URBANOS,6.6781
-3201803,Divino de São Lourenço,Município,2026,funcao_completa,25,,ENERGIA,,0.2902
-3201803,Divino de São Lourenço,Município,2026,subfuncao,25,25752,ENERGIA,ENERGIA ELÉTRICA,0.2902
-3201803,Divino de São Lourenço,Município,2026,funcao_completa,01,,LEGISLATIVA,,1.6839
-3201803,Divino de São Lourenço,Município,2026,subfuncao,01,01031,LEGISLATIVA,AÇÃO LEGISLATIVA,1.6839
-3201803,Divino de São Lourenço,Município,2026,funcao_completa,23,,COMÉRCIO E SERVIÇOS,,0.1343
-3201803,Divino de São Lourenço,Município,2026,subfuncao,23,23695,COMÉRCIO E SERVIÇOS,TURISMO,0.1343
-3201803,Divino de São Lourenço,Município,2026,funcao_completa,27,,DESPORTO E LAZER,,0.2371
-3201803,Divino de São Lourenço,Município,2026,subfuncao,27,27813,DESPORTO E LAZER,LAZER,0.2371
-3201803,Divino de São Lourenço,Município,2026,funcao_completa,12,,EDUCAÇÃO,,11.8209
-3201803,Divino de São Lourenço,Município,2026,subfuncao,12,12365,EDUCAÇÃO,EDUCAÇÃO INFANTIL,1.2979
-3201803,Divino de São Lourenço,Município,2026,subfuncao,12,12361,EDUCAÇÃO,ENSINO FUNDAMENTAL,10.5229
+3201803,Divino de São Lourenço,Município,2026,funcao_destaque,,,Educação,,13.0063
+3201803,Divino de São Lourenço,Município,2026,funcao_destaque,,,Saúde,,11.5837
+3201803,Divino de São Lourenço,Município,2026,funcao_destaque,,,Urbanismo,,7.9528
+3201803,Divino de São Lourenço,Município,2026,funcao_destaque,,,Agricultura,,5.8673
+3201803,Divino de São Lourenço,Município,2026,funcao_destaque,,,Administração,,5.2127
+3201803,Divino de São Lourenço,Município,2026,funcao_destaque,,,Outras Despesas,,7.2843
+3201803,Divino de São Lourenço,Município,2026,funcao_completa,28,,ENCARGOS ESPECIAIS,,0.7647
+3201803,Divino de São Lourenço,Município,2026,subfuncao,28,28846,ENCARGOS ESPECIAIS,OUTROS ENCARGOS ESPECIAIS,0.3375
+3201803,Divino de São Lourenço,Município,2026,subfuncao,28,28845,ENCARGOS ESPECIAIS,OUTRAS TRANSFERÊNCIAS,0.4272
+3201803,Divino de São Lourenço,Município,2026,funcao_completa,08,,ASSISTÊNCIA SOCIAL,,1.775
+3201803,Divino de São Lourenço,Município,2026,subfuncao,08,08241,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA À PESSOA IDOSA,0.0086
+3201803,Divino de São Lourenço,Município,2026,subfuncao,08,08244,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA COMUNITÁRIA,1.6218
+3201803,Divino de São Lourenço,Município,2026,subfuncao,08,08243,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA À CRIANÇA E AO ADOLESCENTE,0.1446
+3201803,Divino de São Lourenço,Município,2026,funcao_completa,20,,AGRICULTURA,,5.8673
+3201803,Divino de São Lourenço,Município,2026,subfuncao,20,20606,AGRICULTURA,EXTENSÃO RURAL,5.8673
+3201803,Divino de São Lourenço,Município,2026,funcao_completa,02,,JUDICIÁRIA,,0.2211
+3201803,Divino de São Lourenço,Município,2026,subfuncao,02,02062,JUDICIÁRIA,DEFESA DO INTERESSE PÚBLICO NO PROCESSO  JUDICIÁRIO,0.2211
+3201803,Divino de São Lourenço,Município,2026,funcao_completa,10,,SAÚDE,,11.5837
+3201803,Divino de São Lourenço,Município,2026,subfuncao,10,10305,SAÚDE,VIGILÂNCIA EPIDEMIOLÓGICA,0.1908
+3201803,Divino de São Lourenço,Município,2026,subfuncao,10,10301,SAÚDE,ATENÇÃO BÁSICA,10.0118
+3201803,Divino de São Lourenço,Município,2026,subfuncao,10,10302,SAÚDE,ASSISTÊNCIA HOSPITALAR E AMBULATORIAL,1.3811
+3201803,Divino de São Lourenço,Município,2026,funcao_completa,04,,ADMINISTRAÇÃO,,5.2127
+3201803,Divino de São Lourenço,Município,2026,subfuncao,04,04123,ADMINISTRAÇÃO,ADMINISTRAÇÃO FINANCEIRA,1.0732
+3201803,Divino de São Lourenço,Município,2026,subfuncao,04,04121,ADMINISTRAÇÃO,PLANEJAMENTO E ORÇAMENTO,0.1113
+3201803,Divino de São Lourenço,Município,2026,subfuncao,04,04124,ADMINISTRAÇÃO,CONTROLE INTERNO,0.0437
+3201803,Divino de São Lourenço,Município,2026,subfuncao,04,04122,ADMINISTRAÇÃO,ADMINISTRAÇÃO GERAL,3.9846
+3201803,Divino de São Lourenço,Município,2026,funcao_completa,18,,GESTÃO AMBIENTAL,,0.1939
+3201803,Divino de São Lourenço,Município,2026,subfuncao,18,18541,GESTÃO AMBIENTAL,PRESERVAÇÃO E CONSERVAÇÃO AMBIENTAL,0.1939
+3201803,Divino de São Lourenço,Município,2026,funcao_completa,13,,CULTURA,,1.6848
+3201803,Divino de São Lourenço,Município,2026,subfuncao,13,13392,CULTURA,DIFUSÃO CULTURAL,1.6848
+3201803,Divino de São Lourenço,Município,2026,funcao_completa,15,,URBANISMO,,7.9528
+3201803,Divino de São Lourenço,Município,2026,subfuncao,15,15452,URBANISMO,SERVIÇOS URBANOS,7.9528
+3201803,Divino de São Lourenço,Município,2026,funcao_completa,25,,ENERGIA,,0.3218
+3201803,Divino de São Lourenço,Município,2026,subfuncao,25,25752,ENERGIA,ENERGIA ELÉTRICA,0.3218
+3201803,Divino de São Lourenço,Município,2026,funcao_completa,01,,LEGISLATIVA,,1.9115
+3201803,Divino de São Lourenço,Município,2026,subfuncao,01,01031,LEGISLATIVA,AÇÃO LEGISLATIVA,1.9115
+3201803,Divino de São Lourenço,Município,2026,funcao_completa,23,,COMÉRCIO E SERVIÇOS,,0.1455
+3201803,Divino de São Lourenço,Município,2026,subfuncao,23,23695,COMÉRCIO E SERVIÇOS,TURISMO,0.1455
+3201803,Divino de São Lourenço,Município,2026,funcao_completa,27,,DESPORTO E LAZER,,0.2658
+3201803,Divino de São Lourenço,Município,2026,subfuncao,27,27813,DESPORTO E LAZER,LAZER,0.2658
+3201803,Divino de São Lourenço,Município,2026,funcao_completa,12,,EDUCAÇÃO,,13.0063
+3201803,Divino de São Lourenço,Município,2026,subfuncao,12,12365,EDUCAÇÃO,EDUCAÇÃO INFANTIL,1.6736
+3201803,Divino de São Lourenço,Município,2026,subfuncao,12,12361,EDUCAÇÃO,ENSINO FUNDAMENTAL,11.3327
 3201902,Domingos Martins,Município,2019,funcao_destaque,,,Educação,,41.982
 3201902,Domingos Martins,Município,2019,funcao_destaque,,,Saúde,,27.5242
 3201902,Domingos Martins,Município,2019,funcao_destaque,,,Administração,,13.6153
@@ -10583,6 +10632,70 @@
 3201902,Domingos Martins,Município,2026,funcao_destaque,,,Transporte,,18.3412
 3201902,Domingos Martins,Município,2026,funcao_destaque,,,Urbanismo,,16.8969
 3201902,Domingos Martins,Município,2026,funcao_destaque,,,Outras Despesas,,46.2541
+3201902,Domingos Martins,Município,2026,funcao_completa,09,,PREVIDÊNCIA SOCIAL,,13.0769
+3201902,Domingos Martins,Município,2026,subfuncao,09,09272,PREVIDÊNCIA SOCIAL,PREVIDÊNCIA DO REGIME ESTATUTÁRIO,13.0769
+3201902,Domingos Martins,Município,2026,funcao_completa,28,,ENCARGOS ESPECIAIS,,0.0728
+3201902,Domingos Martins,Município,2026,subfuncao,28,28843,ENCARGOS ESPECIAIS,SERVIÇO DA DÍVIDA INTERNA,0.0728
+3201902,Domingos Martins,Município,2026,funcao_completa,08,,ASSISTÊNCIA SOCIAL,,6.2055
+3201902,Domingos Martins,Município,2026,subfuncao,08,08122,ASSISTÊNCIA SOCIAL,ADMINISTRAÇÃO GERAL,1.8252
+3201902,Domingos Martins,Município,2026,subfuncao,08,08241,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA À PESSOA IDOSA,0.6768
+3201902,Domingos Martins,Município,2026,subfuncao,08,08245,ASSISTÊNCIA SOCIAL,SERVIÇOS SOCIOASSISTENCIAIS,0.0055
+3201902,Domingos Martins,Município,2026,subfuncao,08,08242,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA À PESSOA COM DEFICIÊNCIA,0.8042
+3201902,Domingos Martins,Município,2026,subfuncao,08,08244,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA COMUNITÁRIA,2.0741
+3201902,Domingos Martins,Município,2026,subfuncao,08,08333,ASSISTÊNCIA SOCIAL,EMPREGABILIDADE,0.1086
+3201902,Domingos Martins,Município,2026,subfuncao,08,08243,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA À CRIANÇA E AO ADOLESCENTE,0.7112
+3201902,Domingos Martins,Município,2026,funcao_completa,24,,COMUNICAÇÕES,,0.5023
+3201902,Domingos Martins,Município,2026,subfuncao,24,24722,COMUNICAÇÕES,TELECOMUNICAÇÕES,0.5023
+3201902,Domingos Martins,Município,2026,funcao_completa,20,,AGRICULTURA,,3.7219
+3201902,Domingos Martins,Município,2026,subfuncao,20,20122,AGRICULTURA,ADMINISTRAÇÃO GERAL,2.6534
+3201902,Domingos Martins,Município,2026,subfuncao,20,20606,AGRICULTURA,EXTENSÃO RURAL,1.0685
+3201902,Domingos Martins,Município,2026,funcao_completa,02,,JUDICIÁRIA,,2.0986
+3201902,Domingos Martins,Município,2026,subfuncao,02,02061,JUDICIÁRIA,AÇÃO JUDICIÁRIA,2.0986
+3201902,Domingos Martins,Município,2026,funcao_completa,10,,SAÚDE,,48.1253
+3201902,Domingos Martins,Município,2026,subfuncao,10,10122,SAÚDE,ADMINISTRAÇÃO GERAL,5.3548
+3201902,Domingos Martins,Município,2026,subfuncao,10,10304,SAÚDE,VIGILÂNCIA SANITÁRIA,0.3337
+3201902,Domingos Martins,Município,2026,subfuncao,10,10305,SAÚDE,VIGILÂNCIA EPIDEMIOLÓGICA,0.8873
+3201902,Domingos Martins,Município,2026,subfuncao,10,10301,SAÚDE,ATENÇÃO BÁSICA,22.3099
+3201902,Domingos Martins,Município,2026,subfuncao,10,10302,SAÚDE,ASSISTÊNCIA HOSPITALAR E AMBULATORIAL,17.6654
+3201902,Domingos Martins,Município,2026,subfuncao,10,10303,SAÚDE,SUPORTE PROFILÁTICO E TERAPÊUTICO,1.5742
+3201902,Domingos Martins,Município,2026,funcao_completa,04,,ADMINISTRAÇÃO,,23.2346
+3201902,Domingos Martins,Município,2026,subfuncao,04,04124,ADMINISTRAÇÃO,CONTROLE INTERNO,0.4268
+3201902,Domingos Martins,Município,2026,subfuncao,04,04122,ADMINISTRAÇÃO,ADMINISTRAÇÃO GERAL,21.2253
+3201902,Domingos Martins,Município,2026,subfuncao,04,04127,ADMINISTRAÇÃO,ORDENAMENTO TERRITORIAL,0.4242
+3201902,Domingos Martins,Município,2026,subfuncao,04,04129,ADMINISTRAÇÃO,ADMINISTRAÇÃO DE RECEITAS,1.1583
+3201902,Domingos Martins,Município,2026,funcao_completa,18,,GESTÃO AMBIENTAL,,1.7869
+3201902,Domingos Martins,Município,2026,subfuncao,18,18541,GESTÃO AMBIENTAL,PRESERVAÇÃO E CONSERVAÇÃO AMBIENTAL,0.2387
+3201902,Domingos Martins,Município,2026,subfuncao,18,18122,GESTÃO AMBIENTAL,ADMINISTRAÇÃO GERAL,1.5482
+3201902,Domingos Martins,Município,2026,funcao_completa,17,,SANEAMENTO,,1.5319
+3201902,Domingos Martins,Município,2026,subfuncao,17,17512,SANEAMENTO,SANEAMENTO BÁSICO URBANO,1.5319
+3201902,Domingos Martins,Município,2026,funcao_completa,13,,CULTURA,,8.9407
+3201902,Domingos Martins,Município,2026,subfuncao,13,13122,CULTURA,ADMINISTRAÇÃO GERAL,1.391
+3201902,Domingos Martins,Município,2026,subfuncao,13,13392,CULTURA,DIFUSÃO CULTURAL,7.5498
+3201902,Domingos Martins,Município,2026,funcao_completa,06,,SEGURANÇA PÚBLICA,,0.1624
+3201902,Domingos Martins,Município,2026,subfuncao,06,06182,SEGURANÇA PÚBLICA,DEFESA CIVIL,0.1624
+3201902,Domingos Martins,Município,2026,funcao_completa,15,,URBANISMO,,16.8969
+3201902,Domingos Martins,Município,2026,subfuncao,15,15452,URBANISMO,SERVIÇOS URBANOS,9.2084
+3201902,Domingos Martins,Município,2026,subfuncao,15,15451,URBANISMO,INFRA-ESTRUTURA URBANA,7.6885
+3201902,Domingos Martins,Município,2026,funcao_completa,25,,ENERGIA,,1.6524
+3201902,Domingos Martins,Município,2026,subfuncao,25,25752,ENERGIA,ENERGIA ELÉTRICA,1.6524
+3201902,Domingos Martins,Município,2026,funcao_completa,01,,LEGISLATIVA,,4.9045
+3201902,Domingos Martins,Município,2026,subfuncao,01,01031,LEGISLATIVA,AÇÃO LEGISLATIVA,4.9045
+3201902,Domingos Martins,Município,2026,funcao_completa,26,,TRANSPORTE,,18.3412
+3201902,Domingos Martins,Município,2026,subfuncao,26,26122,TRANSPORTE,ADMINISTRAÇÃO GERAL,2.2414
+3201902,Domingos Martins,Município,2026,subfuncao,26,26451,TRANSPORTE,INFRA-ESTRUTURA URBANA,16.0999
+3201902,Domingos Martins,Município,2026,funcao_completa,23,,COMÉRCIO E SERVIÇOS,,0.0495
+3201902,Domingos Martins,Município,2026,subfuncao,23,23695,COMÉRCIO E SERVIÇOS,TURISMO,0.0495
+3201902,Domingos Martins,Município,2026,funcao_completa,27,,DESPORTO E LAZER,,1.5479
+3201902,Domingos Martins,Município,2026,subfuncao,27,27812,DESPORTO E LAZER,DESPORTO COMUNITÁRIO,1.5479
+3201902,Domingos Martins,Município,2026,funcao_completa,12,,EDUCAÇÃO,,87.2109
+3201902,Domingos Martins,Município,2026,subfuncao,12,12122,EDUCAÇÃO,ADMINISTRAÇÃO GERAL,12.9782
+3201902,Domingos Martins,Município,2026,subfuncao,12,12364,EDUCAÇÃO,ENSINO SUPERIOR,0.768
+3201902,Domingos Martins,Município,2026,subfuncao,12,12367,EDUCAÇÃO,EDUCAÇÃO ESPECIAL,0.1601
+3201902,Domingos Martins,Município,2026,subfuncao,12,12306,EDUCAÇÃO,ALIMENTAÇÃO E NUTRIÇÃO,2.0251
+3201902,Domingos Martins,Município,2026,subfuncao,12,12365,EDUCAÇÃO,EDUCAÇÃO INFANTIL,18.1334
+3201902,Domingos Martins,Município,2026,subfuncao,12,12363,EDUCAÇÃO,ENSINO PROFISSIONAL,0.0338
+3201902,Domingos Martins,Município,2026,subfuncao,12,12361,EDUCAÇÃO,ENSINO FUNDAMENTAL,53.0734
+3201902,Domingos Martins,Município,2026,subfuncao,12,12128,EDUCAÇÃO,FORMAÇÃO DE RECURSOS HUMANOS,0.039
 3202009,Dores do Rio Preto,Município,2019,funcao_destaque,,,Educação,,6.7364
 3202009,Dores do Rio Preto,Município,2019,funcao_destaque,,,Saúde,,6.0961
 3202009,Dores do Rio Preto,Município,2019,funcao_destaque,,,Urbanismo,,4.0547
@@ -14513,6 +14626,69 @@
 3202405,Guarapari,Município,2026,funcao_destaque,,,Previdência Social,,61.4503
 3202405,Guarapari,Município,2026,funcao_destaque,,,Administração,,49.3401
 3202405,Guarapari,Município,2026,funcao_destaque,,,Outras Despesas,,103.6796
+3202405,Guarapari,Município,2026,funcao_completa,09,,PREVIDÊNCIA SOCIAL,,61.4503
+3202405,Guarapari,Município,2026,subfuncao,09,09272,PREVIDÊNCIA SOCIAL,PREVIDÊNCIA DO REGIME ESTATUTÁRIO,59.0006
+3202405,Guarapari,Município,2026,subfuncao,09,09122,PREVIDÊNCIA SOCIAL,ADMINISTRAÇÃO GERAL,2.4498
+3202405,Guarapari,Município,2026,funcao_completa,28,,ENCARGOS ESPECIAIS,,21.1856
+3202405,Guarapari,Município,2026,subfuncao,28,28846,ENCARGOS ESPECIAIS,OUTROS ENCARGOS ESPECIAIS,8.047
+3202405,Guarapari,Município,2026,subfuncao,28,28844,ENCARGOS ESPECIAIS,SERVIÇO DA DÍVIDA EXTERNA,13.1386
+3202405,Guarapari,Município,2026,funcao_completa,08,,ASSISTÊNCIA SOCIAL,,17.5895
+3202405,Guarapari,Município,2026,subfuncao,08,08246,ASSISTÊNCIA SOCIAL,SEGURANÇA DE RENDA,1.1061
+3202405,Guarapari,Município,2026,subfuncao,08,08122,ASSISTÊNCIA SOCIAL,ADMINISTRAÇÃO GERAL,7.6929
+3202405,Guarapari,Município,2026,subfuncao,08,08244,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA COMUNITÁRIA,8.7841
+3202405,Guarapari,Município,2026,subfuncao,08,08243,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA À CRIANÇA E AO ADOLESCENTE,0.0063
+3202405,Guarapari,Município,2026,funcao_completa,20,,AGRICULTURA,,1.3853
+3202405,Guarapari,Município,2026,subfuncao,20,20122,AGRICULTURA,ADMINISTRAÇÃO GERAL,1.2038
+3202405,Guarapari,Município,2026,subfuncao,20,20609,AGRICULTURA,DEFESA AGROPECUÁRIA,0.1815
+3202405,Guarapari,Município,2026,funcao_completa,16,,HABITAÇÃO,,0.0843
+3202405,Guarapari,Município,2026,subfuncao,16,16482,HABITAÇÃO,HABITAÇÃO URBANA,0.0843
+3202405,Guarapari,Município,2026,funcao_completa,02,,JUDICIÁRIA,,13.7677
+3202405,Guarapari,Município,2026,subfuncao,02,02061,JUDICIÁRIA,AÇÃO JUDICIÁRIA,13.7677
+3202405,Guarapari,Município,2026,funcao_completa,10,,SAÚDE,,115.6533
+3202405,Guarapari,Município,2026,subfuncao,10,10122,SAÚDE,ADMINISTRAÇÃO GERAL,34.9228
+3202405,Guarapari,Município,2026,subfuncao,10,10304,SAÚDE,VIGILÂNCIA SANITÁRIA,0.0525
+3202405,Guarapari,Município,2026,subfuncao,10,10305,SAÚDE,VIGILÂNCIA EPIDEMIOLÓGICA,14.0278
+3202405,Guarapari,Município,2026,subfuncao,10,10301,SAÚDE,ATENÇÃO BÁSICA,31.7648
+3202405,Guarapari,Município,2026,subfuncao,10,10302,SAÚDE,ASSISTÊNCIA HOSPITALAR E AMBULATORIAL,27.4854
+3202405,Guarapari,Município,2026,subfuncao,10,10303,SAÚDE,SUPORTE PROFILÁTICO E TERAPÊUTICO,5.1517
+3202405,Guarapari,Município,2026,subfuncao,10,10126,SAÚDE,TECNOLOGIA DA INFORMAÇÃO,2.2484
+3202405,Guarapari,Município,2026,funcao_completa,04,,ADMINISTRAÇÃO,,49.3401
+3202405,Guarapari,Município,2026,subfuncao,04,04126,ADMINISTRAÇÃO,TECNOLOGIA DA INFORMAÇÃO,4.3606
+3202405,Guarapari,Município,2026,subfuncao,04,04123,ADMINISTRAÇÃO,ADMINISTRAÇÃO FINANCEIRA,5.9186
+3202405,Guarapari,Município,2026,subfuncao,04,04131,ADMINISTRAÇÃO,COMUNICAÇÃO SOCIAL,0.7163
+3202405,Guarapari,Município,2026,subfuncao,04,04124,ADMINISTRAÇÃO,CONTROLE INTERNO,0.3564
+3202405,Guarapari,Município,2026,subfuncao,04,04122,ADMINISTRAÇÃO,ADMINISTRAÇÃO GERAL,35.8963
+3202405,Guarapari,Município,2026,subfuncao,04,04125,ADMINISTRAÇÃO,NORMATIZAÇÃO E FISCALIZAÇÃO,2.092
+3202405,Guarapari,Município,2026,funcao_completa,18,,GESTÃO AMBIENTAL,,4.6511
+3202405,Guarapari,Município,2026,subfuncao,18,18541,GESTÃO AMBIENTAL,PRESERVAÇÃO E CONSERVAÇÃO AMBIENTAL,2.5439
+3202405,Guarapari,Município,2026,subfuncao,18,18544,GESTÃO AMBIENTAL,RECURSOS HÍDRICOS,0.261
+3202405,Guarapari,Município,2026,subfuncao,18,18122,GESTÃO AMBIENTAL,ADMINISTRAÇÃO GERAL,1.6216
+3202405,Guarapari,Município,2026,subfuncao,18,18542,GESTÃO AMBIENTAL,CONTROLE AMBIENTAL,0.2245
+3202405,Guarapari,Município,2026,funcao_completa,13,,CULTURA,,22.3772
+3202405,Guarapari,Município,2026,subfuncao,13,13122,CULTURA,ADMINISTRAÇÃO GERAL,0.3838
+3202405,Guarapari,Município,2026,subfuncao,13,13392,CULTURA,DIFUSÃO CULTURAL,21.9529
+3202405,Guarapari,Município,2026,subfuncao,13,13391,CULTURA,"PATRIMÔNIO HISTÓRICO, ARTÍSTICO E ARQUEOLÓGICO",0.0405
+3202405,Guarapari,Município,2026,funcao_completa,06,,SEGURANÇA PÚBLICA,,0.0436
+3202405,Guarapari,Município,2026,subfuncao,06,06182,SEGURANÇA PÚBLICA,DEFESA CIVIL,0.0279
+3202405,Guarapari,Município,2026,subfuncao,06,06181,SEGURANÇA PÚBLICA,POLICIAMENTO,0.0157
+3202405,Guarapari,Município,2026,funcao_completa,15,,URBANISMO,,129.8372
+3202405,Guarapari,Município,2026,subfuncao,15,15122,URBANISMO,ADMINISTRAÇÃO GERAL,41.003
+3202405,Guarapari,Município,2026,subfuncao,15,15452,URBANISMO,SERVIÇOS URBANOS,41.9182
+3202405,Guarapari,Município,2026,subfuncao,15,15451,URBANISMO,INFRA-ESTRUTURA URBANA,46.9161
+3202405,Guarapari,Município,2026,funcao_completa,01,,LEGISLATIVA,,19.7953
+3202405,Guarapari,Município,2026,subfuncao,01,01031,LEGISLATIVA,AÇÃO LEGISLATIVA,19.7953
+3202405,Guarapari,Município,2026,funcao_completa,23,,COMÉRCIO E SERVIÇOS,,1.7619
+3202405,Guarapari,Município,2026,subfuncao,23,23334,COMÉRCIO E SERVIÇOS,FOMENTO AO TRABALHO,0.0288
+3202405,Guarapari,Município,2026,subfuncao,23,23695,COMÉRCIO E SERVIÇOS,TURISMO,1.7331
+3202405,Guarapari,Município,2026,funcao_completa,27,,DESPORTO E LAZER,,1.038
+3202405,Guarapari,Município,2026,subfuncao,27,27122,DESPORTO E LAZER,ADMINISTRAÇÃO GERAL,0.3319
+3202405,Guarapari,Município,2026,subfuncao,27,27812,DESPORTO E LAZER,DESPORTO COMUNITÁRIO,0.7062
+3202405,Guarapari,Município,2026,funcao_completa,12,,EDUCAÇÃO,,274.872
+3202405,Guarapari,Município,2026,subfuncao,12,12122,EDUCAÇÃO,ADMINISTRAÇÃO GERAL,45.489
+3202405,Guarapari,Município,2026,subfuncao,12,12367,EDUCAÇÃO,EDUCAÇÃO ESPECIAL,17.3758
+3202405,Guarapari,Município,2026,subfuncao,12,12365,EDUCAÇÃO,EDUCAÇÃO INFANTIL,56.9824
+3202405,Guarapari,Município,2026,subfuncao,12,12361,EDUCAÇÃO,ENSINO FUNDAMENTAL,152.7347
+3202405,Guarapari,Município,2026,subfuncao,12,12366,EDUCAÇÃO,EDUCAÇÃO DE JOVENS E ADULTOS,2.2902
 3202454,Ibatiba,Município,2019,funcao_destaque,,,Educação,,24.1423
 3202454,Ibatiba,Município,2019,funcao_destaque,,,Saúde,,15.0063
 3202454,Ibatiba,Município,2019,funcao_destaque,,,Administração,,8.1486
@@ -16166,6 +16342,55 @@
 3202603,Iconha,Município,2026,funcao_destaque,,,Urbanismo,,13.353
 3202603,Iconha,Município,2026,funcao_destaque,,,Administração,,11.973
 3202603,Iconha,Município,2026,funcao_destaque,,,Outras Despesas,,22.5129
+3202603,Iconha,Município,2026,funcao_completa,09,,PREVIDÊNCIA SOCIAL,,16.4257
+3202603,Iconha,Município,2026,subfuncao,09,09272,PREVIDÊNCIA SOCIAL,PREVIDÊNCIA DO REGIME ESTATUTÁRIO,16.1714
+3202603,Iconha,Município,2026,subfuncao,09,09122,PREVIDÊNCIA SOCIAL,ADMINISTRAÇÃO GERAL,0.2543
+3202603,Iconha,Município,2026,funcao_completa,08,,ASSISTÊNCIA SOCIAL,,4.0415
+3202603,Iconha,Município,2026,subfuncao,08,08122,ASSISTÊNCIA SOCIAL,ADMINISTRAÇÃO GERAL,0.7245
+3202603,Iconha,Município,2026,subfuncao,08,08244,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA COMUNITÁRIA,3.1513
+3202603,Iconha,Município,2026,subfuncao,08,08243,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA À CRIANÇA E AO ADOLESCENTE,0.1657
+3202603,Iconha,Município,2026,funcao_completa,20,,AGRICULTURA,,2.31
+3202603,Iconha,Município,2026,subfuncao,20,20606,AGRICULTURA,EXTENSÃO RURAL,2.31
+3202603,Iconha,Município,2026,funcao_completa,02,,JUDICIÁRIA,,0.5022
+3202603,Iconha,Município,2026,subfuncao,02,02061,JUDICIÁRIA,AÇÃO JUDICIÁRIA,0.5022
+3202603,Iconha,Município,2026,funcao_completa,04,,ADMINISTRAÇÃO,,11.973
+3202603,Iconha,Município,2026,subfuncao,04,04123,ADMINISTRAÇÃO,ADMINISTRAÇÃO FINANCEIRA,2.2516
+3202603,Iconha,Município,2026,subfuncao,04,04124,ADMINISTRAÇÃO,CONTROLE INTERNO,0.3531
+3202603,Iconha,Município,2026,subfuncao,04,04122,ADMINISTRAÇÃO,ADMINISTRAÇÃO GERAL,8.1345
+3202603,Iconha,Município,2026,subfuncao,04,04843,ADMINISTRAÇÃO,SERVIÇO DA DÍVIDA INTERNA,1.2338
+3202603,Iconha,Município,2026,funcao_completa,10,,SAÚDE,,38.0374
+3202603,Iconha,Município,2026,subfuncao,10,10122,SAÚDE,ADMINISTRAÇÃO GERAL,2.3841
+3202603,Iconha,Município,2026,subfuncao,10,10304,SAÚDE,VIGILÂNCIA SANITÁRIA,1.0764
+3202603,Iconha,Município,2026,subfuncao,10,10305,SAÚDE,VIGILÂNCIA EPIDEMIOLÓGICA,0.1755
+3202603,Iconha,Município,2026,subfuncao,10,10301,SAÚDE,ATENÇÃO BÁSICA,17.078
+3202603,Iconha,Município,2026,subfuncao,10,10302,SAÚDE,ASSISTÊNCIA HOSPITALAR E AMBULATORIAL,16.9831
+3202603,Iconha,Município,2026,subfuncao,10,10303,SAÚDE,SUPORTE PROFILÁTICO E TERAPÊUTICO,0.3402
+3202603,Iconha,Município,2026,funcao_completa,18,,GESTÃO AMBIENTAL,,0.6085
+3202603,Iconha,Município,2026,subfuncao,18,18541,GESTÃO AMBIENTAL,PRESERVAÇÃO E CONSERVAÇÃO AMBIENTAL,0.6085
+3202603,Iconha,Município,2026,funcao_completa,17,,SANEAMENTO,,3.738
+3202603,Iconha,Município,2026,subfuncao,17,17122,SANEAMENTO,ADMINISTRAÇÃO GERAL,1.2888
+3202603,Iconha,Município,2026,subfuncao,17,17512,SANEAMENTO,SANEAMENTO BÁSICO URBANO,2.4491
+3202603,Iconha,Município,2026,funcao_completa,13,,CULTURA,,3.3879
+3202603,Iconha,Município,2026,subfuncao,13,13392,CULTURA,DIFUSÃO CULTURAL,3.3879
+3202603,Iconha,Município,2026,funcao_completa,06,,SEGURANÇA PÚBLICA,,0.2762
+3202603,Iconha,Município,2026,subfuncao,06,06182,SEGURANÇA PÚBLICA,DEFESA CIVIL,0.2762
+3202603,Iconha,Município,2026,funcao_completa,15,,URBANISMO,,13.353
+3202603,Iconha,Município,2026,subfuncao,15,15122,URBANISMO,ADMINISTRAÇÃO GERAL,4.5977
+3202603,Iconha,Município,2026,subfuncao,15,15452,URBANISMO,SERVIÇOS URBANOS,8.3378
+3202603,Iconha,Município,2026,subfuncao,15,15451,URBANISMO,INFRA-ESTRUTURA URBANA,0.4175
+3202603,Iconha,Município,2026,funcao_completa,25,,ENERGIA,,2.8637
+3202603,Iconha,Município,2026,subfuncao,25,25751,ENERGIA,CONSERVAÇÃO DE ENERGIA,2.8637
+3202603,Iconha,Município,2026,funcao_completa,01,,LEGISLATIVA,,2.794
+3202603,Iconha,Município,2026,subfuncao,01,01031,LEGISLATIVA,AÇÃO LEGISLATIVA,2.794
+3202603,Iconha,Município,2026,funcao_completa,26,,TRANSPORTE,,1.194
+3202603,Iconha,Município,2026,subfuncao,26,26782,TRANSPORTE,TRANSPORTE RODOVIÁRIO,1.194
+3202603,Iconha,Município,2026,funcao_completa,27,,DESPORTO E LAZER,,0.7967
+3202603,Iconha,Município,2026,subfuncao,27,27813,DESPORTO E LAZER,LAZER,0.7967
+3202603,Iconha,Município,2026,funcao_completa,12,,EDUCAÇÃO,,24.344
+3202603,Iconha,Município,2026,subfuncao,12,12122,EDUCAÇÃO,ADMINISTRAÇÃO GERAL,1.3476
+3202603,Iconha,Município,2026,subfuncao,12,12306,EDUCAÇÃO,ALIMENTAÇÃO E NUTRIÇÃO,0.5383
+3202603,Iconha,Município,2026,subfuncao,12,12365,EDUCAÇÃO,EDUCAÇÃO INFANTIL,7.0878
+3202603,Iconha,Município,2026,subfuncao,12,12361,EDUCAÇÃO,ENSINO FUNDAMENTAL,15.3703
 3202652,Irupi,Município,2019,funcao_destaque,,,Educação,,12.4811
 3202652,Irupi,Município,2019,funcao_destaque,,,Saúde,,9.3514
 3202652,Irupi,Município,2019,funcao_destaque,,,Administração,,4.3396
@@ -16538,61 +16763,6 @@
 3202652,Irupi,Município,2025,subfuncao,12,12365,EDUCAÇÃO,EDUCAÇÃO INFANTIL,5.5494
 3202652,Irupi,Município,2025,subfuncao,12,12361,EDUCAÇÃO,ENSINO FUNDAMENTAL,21.0689
 3202652,Irupi,Município,2025,subfuncao,12,12366,EDUCAÇÃO,EDUCAÇÃO DE JOVENS E ADULTOS,0.0024
-3202652,Irupi,Município,2026,funcao_destaque,,,Educação,,32.45
-3202652,Irupi,Município,2026,funcao_destaque,,,Saúde,,21.558
-3202652,Irupi,Município,2026,funcao_destaque,,,Urbanismo,,13.1285
-3202652,Irupi,Município,2026,funcao_destaque,,,Administração,,9.2626
-3202652,Irupi,Município,2026,funcao_destaque,,,Assistência Social,,6.3106
-3202652,Irupi,Município,2026,funcao_destaque,,,Outras Despesas,,13.4413
-3202652,Irupi,Município,2026,funcao_completa,08,,ASSISTÊNCIA SOCIAL,,6.3106
-3202652,Irupi,Município,2026,subfuncao,08,08245,ASSISTÊNCIA SOCIAL,SERVIÇOS SOCIOASSISTENCIAIS,0.3872
-3202652,Irupi,Município,2026,subfuncao,08,08122,ASSISTÊNCIA SOCIAL,ADMINISTRAÇÃO GERAL,1.158
-3202652,Irupi,Município,2026,subfuncao,08,08241,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA À PESSOA IDOSA,1.2323
-3202652,Irupi,Município,2026,subfuncao,08,08242,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA À PESSOA COM DEFICIÊNCIA,0.8781
-3202652,Irupi,Município,2026,subfuncao,08,08244,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA COMUNITÁRIA,2.1352
-3202652,Irupi,Município,2026,subfuncao,08,08243,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA À CRIANÇA E AO ADOLESCENTE,0.5198
-3202652,Irupi,Município,2026,funcao_completa,24,,COMUNICAÇÕES,,0.3711
-3202652,Irupi,Município,2026,subfuncao,24,24122,COMUNICAÇÕES,ADMINISTRAÇÃO GERAL,0.3711
-3202652,Irupi,Município,2026,funcao_completa,20,,AGRICULTURA,,2.5355
-3202652,Irupi,Município,2026,subfuncao,20,20608,AGRICULTURA,PROMOÇÃO DA PRODUÇÃO AGROPECUÁRIA,2.5355
-3202652,Irupi,Município,2026,funcao_completa,10,,SAÚDE,,21.558
-3202652,Irupi,Município,2026,subfuncao,10,10122,SAÚDE,ADMINISTRAÇÃO GERAL,0.3924
-3202652,Irupi,Município,2026,subfuncao,10,10304,SAÚDE,VIGILÂNCIA SANITÁRIA,0.1818
-3202652,Irupi,Município,2026,subfuncao,10,10305,SAÚDE,VIGILÂNCIA EPIDEMIOLÓGICA,0.4844
-3202652,Irupi,Município,2026,subfuncao,10,10301,SAÚDE,ATENÇÃO BÁSICA,12.6176
-3202652,Irupi,Município,2026,subfuncao,10,10302,SAÚDE,ASSISTÊNCIA HOSPITALAR E AMBULATORIAL,7.8818
-3202652,Irupi,Município,2026,funcao_completa,04,,ADMINISTRAÇÃO,,9.2626
-3202652,Irupi,Município,2026,subfuncao,04,04123,ADMINISTRAÇÃO,ADMINISTRAÇÃO FINANCEIRA,3.5323
-3202652,Irupi,Município,2026,subfuncao,04,04122,ADMINISTRAÇÃO,ADMINISTRAÇÃO GERAL,5.7302
-3202652,Irupi,Município,2026,funcao_completa,18,,GESTÃO AMBIENTAL,,0.2461
-3202652,Irupi,Município,2026,subfuncao,18,18542,GESTÃO AMBIENTAL,CONTROLE AMBIENTAL,0.2461
-3202652,Irupi,Município,2026,funcao_completa,17,,SANEAMENTO,,0.2159
-3202652,Irupi,Município,2026,subfuncao,17,17512,SANEAMENTO,SANEAMENTO BÁSICO URBANO,0.2159
-3202652,Irupi,Município,2026,funcao_completa,13,,CULTURA,,2.0212
-3202652,Irupi,Município,2026,subfuncao,13,13392,CULTURA,DIFUSÃO CULTURAL,2.0212
-3202652,Irupi,Município,2026,funcao_completa,06,,SEGURANÇA PÚBLICA,,0.2267
-3202652,Irupi,Município,2026,subfuncao,06,06182,SEGURANÇA PÚBLICA,DEFESA CIVIL,0.2267
-3202652,Irupi,Município,2026,funcao_completa,15,,URBANISMO,,13.1285
-3202652,Irupi,Município,2026,subfuncao,15,15122,URBANISMO,ADMINISTRAÇÃO GERAL,0.9005
-3202652,Irupi,Município,2026,subfuncao,15,15452,URBANISMO,SERVIÇOS URBANOS,4.2556
-3202652,Irupi,Município,2026,subfuncao,15,15451,URBANISMO,INFRA-ESTRUTURA URBANA,7.9723
-3202652,Irupi,Município,2026,funcao_completa,01,,LEGISLATIVA,,2.99
-3202652,Irupi,Município,2026,subfuncao,01,01031,LEGISLATIVA,AÇÃO LEGISLATIVA,2.99
-3202652,Irupi,Município,2026,funcao_completa,26,,TRANSPORTE,,3.1167
-3202652,Irupi,Município,2026,subfuncao,26,26782,TRANSPORTE,TRANSPORTE RODOVIÁRIO,2.4563
-3202652,Irupi,Município,2026,subfuncao,26,26122,TRANSPORTE,ADMINISTRAÇÃO GERAL,0.6604
-3202652,Irupi,Município,2026,funcao_completa,23,,COMÉRCIO E SERVIÇOS,,0.5008
-3202652,Irupi,Município,2026,subfuncao,23,23695,COMÉRCIO E SERVIÇOS,TURISMO,0.5008
-3202652,Irupi,Município,2026,funcao_completa,27,,DESPORTO E LAZER,,1.2175
-3202652,Irupi,Município,2026,subfuncao,27,27812,DESPORTO E LAZER,DESPORTO COMUNITÁRIO,1.2175
-3202652,Irupi,Município,2026,funcao_completa,12,,EDUCAÇÃO,,32.45
-3202652,Irupi,Município,2026,subfuncao,12,12122,EDUCAÇÃO,ADMINISTRAÇÃO GERAL,1.9743
-3202652,Irupi,Município,2026,subfuncao,12,12367,EDUCAÇÃO,EDUCAÇÃO ESPECIAL,0.8696
-3202652,Irupi,Município,2026,subfuncao,12,12362,EDUCAÇÃO,ENSINO MÉDIO,4.0367
-3202652,Irupi,Município,2026,subfuncao,12,12306,EDUCAÇÃO,ALIMENTAÇÃO E NUTRIÇÃO,0.9345
-3202652,Irupi,Município,2026,subfuncao,12,12365,EDUCAÇÃO,EDUCAÇÃO INFANTIL,5.9001
-3202652,Irupi,Município,2026,subfuncao,12,12361,EDUCAÇÃO,ENSINO FUNDAMENTAL,18.7328
-3202652,Irupi,Município,2026,subfuncao,12,12366,EDUCAÇÃO,EDUCAÇÃO DE JOVENS E ADULTOS,0.0022
 3202702,Itaguaçu,Município,2019,funcao_destaque,,,Educação,,12.6386
 3202702,Itaguaçu,Município,2019,funcao_destaque,,,Saúde,,9.3218
 3202702,Itaguaçu,Município,2019,funcao_destaque,,,Administração,,9.2228
@@ -17832,51 +18002,6 @@
 3202900,Itarana,Município,2026,funcao_destaque,,,Urbanismo,,3.8623
 3202900,Itarana,Município,2026,funcao_destaque,,,Agricultura,,3.0826
 3202900,Itarana,Município,2026,funcao_destaque,,,Outras Despesas,,11.0546
-3202900,Itarana,Município,2026,funcao_completa,28,,ENCARGOS ESPECIAIS,,0.1815
-3202900,Itarana,Município,2026,subfuncao,28,28843,ENCARGOS ESPECIAIS,SERVIÇO DA DÍVIDA INTERNA,0.1815
-3202900,Itarana,Município,2026,funcao_completa,08,,ASSISTÊNCIA SOCIAL,,3.033
-3202900,Itarana,Município,2026,subfuncao,08,08122,ASSISTÊNCIA SOCIAL,ADMINISTRAÇÃO GERAL,0.5588
-3202900,Itarana,Município,2026,subfuncao,08,08242,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA À PESSOA COM DEFICIÊNCIA,0.5011
-3202900,Itarana,Município,2026,subfuncao,08,08244,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA COMUNITÁRIA,1.1465
-3202900,Itarana,Município,2026,subfuncao,08,08243,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA À CRIANÇA E AO ADOLESCENTE,0.8266
-3202900,Itarana,Município,2026,funcao_completa,20,,AGRICULTURA,,3.0826
-3202900,Itarana,Município,2026,subfuncao,20,20605,AGRICULTURA,ABASTECIMENTO,1.5942
-3202900,Itarana,Município,2026,subfuncao,20,20122,AGRICULTURA,ADMINISTRAÇÃO GERAL,1.4884
-3202900,Itarana,Município,2026,funcao_completa,02,,JUDICIÁRIA,,0.2814
-3202900,Itarana,Município,2026,subfuncao,02,02062,JUDICIÁRIA,DEFESA DO INTERESSE PÚBLICO NO PROCESSO  JUDICIÁRIO,0.2814
-3202900,Itarana,Município,2026,funcao_completa,10,,SAÚDE,,26.4074
-3202900,Itarana,Município,2026,subfuncao,10,10122,SAÚDE,ADMINISTRAÇÃO GERAL,5.2434
-3202900,Itarana,Município,2026,subfuncao,10,10304,SAÚDE,VIGILÂNCIA SANITÁRIA,0.2192
-3202900,Itarana,Município,2026,subfuncao,10,10305,SAÚDE,VIGILÂNCIA EPIDEMIOLÓGICA,0.5046
-3202900,Itarana,Município,2026,subfuncao,10,10301,SAÚDE,ATENÇÃO BÁSICA,13.697
-3202900,Itarana,Município,2026,subfuncao,10,10302,SAÚDE,ASSISTÊNCIA HOSPITALAR E AMBULATORIAL,6.7432
-3202900,Itarana,Município,2026,funcao_completa,04,,ADMINISTRAÇÃO,,9.6341
-3202900,Itarana,Município,2026,subfuncao,04,04124,ADMINISTRAÇÃO,CONTROLE INTERNO,0.2162
-3202900,Itarana,Município,2026,subfuncao,04,04122,ADMINISTRAÇÃO,ADMINISTRAÇÃO GERAL,9.0776
-3202900,Itarana,Município,2026,subfuncao,04,04129,ADMINISTRAÇÃO,ADMINISTRAÇÃO DE RECEITAS,0.3404
-3202900,Itarana,Município,2026,funcao_completa,18,,GESTÃO AMBIENTAL,,0.1272
-3202900,Itarana,Município,2026,subfuncao,18,18541,GESTÃO AMBIENTAL,PRESERVAÇÃO E CONSERVAÇÃO AMBIENTAL,0.1272
-3202900,Itarana,Município,2026,funcao_completa,17,,SANEAMENTO,,2.6867
-3202900,Itarana,Município,2026,subfuncao,17,17122,SANEAMENTO,ADMINISTRAÇÃO GERAL,1.4954
-3202900,Itarana,Município,2026,subfuncao,17,17512,SANEAMENTO,SANEAMENTO BÁSICO URBANO,1.1913
-3202900,Itarana,Município,2026,funcao_completa,13,,CULTURA,,2.0982
-3202900,Itarana,Município,2026,subfuncao,13,13122,CULTURA,ADMINISTRAÇÃO GERAL,0.007
-3202900,Itarana,Município,2026,subfuncao,13,13392,CULTURA,DIFUSÃO CULTURAL,2.0912
-3202900,Itarana,Município,2026,funcao_completa,06,,SEGURANÇA PÚBLICA,,0.0528
-3202900,Itarana,Município,2026,subfuncao,06,06182,SEGURANÇA PÚBLICA,DEFESA CIVIL,0.0528
-3202900,Itarana,Município,2026,funcao_completa,15,,URBANISMO,,3.8623
-3202900,Itarana,Município,2026,subfuncao,15,15122,URBANISMO,ADMINISTRAÇÃO GERAL,1.5858
-3202900,Itarana,Município,2026,subfuncao,15,15452,URBANISMO,SERVIÇOS URBANOS,1.477
-3202900,Itarana,Município,2026,subfuncao,15,15451,URBANISMO,INFRA-ESTRUTURA URBANA,0.7995
-3202900,Itarana,Município,2026,funcao_completa,01,,LEGISLATIVA,,2.2576
-3202900,Itarana,Município,2026,subfuncao,01,01031,LEGISLATIVA,AÇÃO LEGISLATIVA,2.2576
-3202900,Itarana,Município,2026,funcao_completa,27,,DESPORTO E LAZER,,0.3361
-3202900,Itarana,Município,2026,subfuncao,27,27812,DESPORTO E LAZER,DESPORTO COMUNITÁRIO,0.3361
-3202900,Itarana,Município,2026,funcao_completa,12,,EDUCAÇÃO,,22.0512
-3202900,Itarana,Município,2026,subfuncao,12,12122,EDUCAÇÃO,ADMINISTRAÇÃO GERAL,1.7483
-3202900,Itarana,Município,2026,subfuncao,12,12306,EDUCAÇÃO,ALIMENTAÇÃO E NUTRIÇÃO,0.4101
-3202900,Itarana,Município,2026,subfuncao,12,12365,EDUCAÇÃO,EDUCAÇÃO INFANTIL,7.8472
-3202900,Itarana,Município,2026,subfuncao,12,12361,EDUCAÇÃO,ENSINO FUNDAMENTAL,12.0456
 3203007,Iúna,Município,2019,funcao_destaque,,,Educação,,25.9767
 3203007,Iúna,Município,2019,funcao_destaque,,,Saúde,,14.3673
 3203007,Iúna,Município,2019,funcao_destaque,,,Administração,,10.0506
@@ -20878,49 +21003,6 @@
 3203304,Mantenópolis,Município,2026,funcao_destaque,,,Urbanismo,,10.1629
 3203304,Mantenópolis,Município,2026,funcao_destaque,,,Administração,,8.5414
 3203304,Mantenópolis,Município,2026,funcao_destaque,,,Outras Despesas,,13.3006
-3203304,Mantenópolis,Município,2026,funcao_completa,09,,PREVIDÊNCIA SOCIAL,,12.7678
-3203304,Mantenópolis,Município,2026,subfuncao,09,09272,PREVIDÊNCIA SOCIAL,PREVIDÊNCIA DO REGIME ESTATUTÁRIO,12.2619
-3203304,Mantenópolis,Município,2026,subfuncao,09,09122,PREVIDÊNCIA SOCIAL,ADMINISTRAÇÃO GERAL,0.5059
-3203304,Mantenópolis,Município,2026,funcao_completa,28,,ENCARGOS ESPECIAIS,,1.2002
-3203304,Mantenópolis,Município,2026,subfuncao,28,28843,ENCARGOS ESPECIAIS,SERVIÇO DA DÍVIDA INTERNA,1.2002
-3203304,Mantenópolis,Município,2026,funcao_completa,08,,ASSISTÊNCIA SOCIAL,,5.487
-3203304,Mantenópolis,Município,2026,subfuncao,08,08241,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA À PESSOA IDOSA,0.0235
-3203304,Mantenópolis,Município,2026,subfuncao,08,08244,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA COMUNITÁRIA,5.4603
-3203304,Mantenópolis,Município,2026,subfuncao,08,08243,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA À CRIANÇA E AO ADOLESCENTE,0.0032
-3203304,Mantenópolis,Município,2026,funcao_completa,20,,AGRICULTURA,,1.7188
-3203304,Mantenópolis,Município,2026,subfuncao,20,20608,AGRICULTURA,PROMOÇÃO DA PRODUÇÃO AGROPECUÁRIA,0.1549
-3203304,Mantenópolis,Município,2026,subfuncao,20,20122,AGRICULTURA,ADMINISTRAÇÃO GERAL,1.5639
-3203304,Mantenópolis,Município,2026,funcao_completa,10,,SAÚDE,,18.1764
-3203304,Mantenópolis,Município,2026,subfuncao,10,10122,SAÚDE,ADMINISTRAÇÃO GERAL,3.5489
-3203304,Mantenópolis,Município,2026,subfuncao,10,10304,SAÚDE,VIGILÂNCIA SANITÁRIA,0.0813
-3203304,Mantenópolis,Município,2026,subfuncao,10,10305,SAÚDE,VIGILÂNCIA EPIDEMIOLÓGICA,0.4039
-3203304,Mantenópolis,Município,2026,subfuncao,10,10301,SAÚDE,ATENÇÃO BÁSICA,6.5224
-3203304,Mantenópolis,Município,2026,subfuncao,10,10302,SAÚDE,ASSISTÊNCIA HOSPITALAR E AMBULATORIAL,7.5265
-3203304,Mantenópolis,Município,2026,subfuncao,10,10303,SAÚDE,SUPORTE PROFILÁTICO E TERAPÊUTICO,0.0935
-3203304,Mantenópolis,Município,2026,funcao_completa,04,,ADMINISTRAÇÃO,,8.5414
-3203304,Mantenópolis,Município,2026,subfuncao,04,04123,ADMINISTRAÇÃO,ADMINISTRAÇÃO FINANCEIRA,0.98
-3203304,Mantenópolis,Município,2026,subfuncao,04,04124,ADMINISTRAÇÃO,CONTROLE INTERNO,0.1822
-3203304,Mantenópolis,Município,2026,subfuncao,04,04122,ADMINISTRAÇÃO,ADMINISTRAÇÃO GERAL,7.3792
-3203304,Mantenópolis,Município,2026,funcao_completa,18,,GESTÃO AMBIENTAL,,1.0518
-3203304,Mantenópolis,Município,2026,subfuncao,18,18122,GESTÃO AMBIENTAL,ADMINISTRAÇÃO GERAL,1.0518
-3203304,Mantenópolis,Município,2026,funcao_completa,13,,CULTURA,,0.1682
-3203304,Mantenópolis,Município,2026,subfuncao,13,13392,CULTURA,DIFUSÃO CULTURAL,0.1682
-3203304,Mantenópolis,Município,2026,funcao_completa,15,,URBANISMO,,10.1629
-3203304,Mantenópolis,Município,2026,subfuncao,15,15122,URBANISMO,ADMINISTRAÇÃO GERAL,8.3071
-3203304,Mantenópolis,Município,2026,subfuncao,15,15452,URBANISMO,SERVIÇOS URBANOS,1.6333
-3203304,Mantenópolis,Município,2026,subfuncao,15,15451,URBANISMO,INFRA-ESTRUTURA URBANA,0.2225
-3203304,Mantenópolis,Município,2026,funcao_completa,01,,LEGISLATIVA,,2.9702
-3203304,Mantenópolis,Município,2026,subfuncao,01,01031,LEGISLATIVA,AÇÃO LEGISLATIVA,2.9702
-3203304,Mantenópolis,Município,2026,funcao_completa,26,,TRANSPORTE,,0.0363
-3203304,Mantenópolis,Município,2026,subfuncao,26,26782,TRANSPORTE,TRANSPORTE RODOVIÁRIO,0.0363
-3203304,Mantenópolis,Município,2026,funcao_completa,27,,DESPORTO E LAZER,,0.6682
-3203304,Mantenópolis,Município,2026,subfuncao,27,27812,DESPORTO E LAZER,DESPORTO COMUNITÁRIO,0.6682
-3203304,Mantenópolis,Município,2026,funcao_completa,12,,EDUCAÇÃO,,27.8297
-3203304,Mantenópolis,Município,2026,subfuncao,12,12122,EDUCAÇÃO,ADMINISTRAÇÃO GERAL,1.6648
-3203304,Mantenópolis,Município,2026,subfuncao,12,12364,EDUCAÇÃO,ENSINO SUPERIOR,0.5391
-3203304,Mantenópolis,Município,2026,subfuncao,12,12306,EDUCAÇÃO,ALIMENTAÇÃO E NUTRIÇÃO,1.0483
-3203304,Mantenópolis,Município,2026,subfuncao,12,12365,EDUCAÇÃO,EDUCAÇÃO INFANTIL,2.6722
-3203304,Mantenópolis,Município,2026,subfuncao,12,12361,EDUCAÇÃO,ENSINO FUNDAMENTAL,21.9053
 3203320,Marataízes,Município,2019,funcao_destaque,,,Educação,,91.4092
 3203320,Marataízes,Município,2019,funcao_destaque,,,Saúde,,54.4589
 3203320,Marataízes,Município,2019,funcao_destaque,,,Administração,,49.7188
@@ -22675,52 +22757,6 @@
 3203403,Mimoso do Sul,Município,2026,funcao_destaque,,,Previdência Social,,17.2144
 3203403,Mimoso do Sul,Município,2026,funcao_destaque,,,Assistência Social,,8.1254
 3203403,Mimoso do Sul,Município,2026,funcao_destaque,,,Outras Despesas,,26.4092
-3203403,Mimoso do Sul,Município,2026,funcao_completa,28,,ENCARGOS ESPECIAIS,,4.3015
-3203403,Mimoso do Sul,Município,2026,subfuncao,28,28846,ENCARGOS ESPECIAIS,OUTROS ENCARGOS ESPECIAIS,3.4018
-3203403,Mimoso do Sul,Município,2026,subfuncao,28,28843,ENCARGOS ESPECIAIS,SERVIÇO DA DÍVIDA INTERNA,0.8997
-3203403,Mimoso do Sul,Município,2026,funcao_completa,09,,PREVIDÊNCIA SOCIAL,,17.2144
-3203403,Mimoso do Sul,Município,2026,subfuncao,09,09272,PREVIDÊNCIA SOCIAL,PREVIDÊNCIA DO REGIME ESTATUTÁRIO,17.2144
-3203403,Mimoso do Sul,Município,2026,funcao_completa,08,,ASSISTÊNCIA SOCIAL,,8.1254
-3203403,Mimoso do Sul,Município,2026,subfuncao,08,08245,ASSISTÊNCIA SOCIAL,SERVIÇOS SOCIOASSISTENCIAIS,2.3405
-3203403,Mimoso do Sul,Município,2026,subfuncao,08,08122,ASSISTÊNCIA SOCIAL,ADMINISTRAÇÃO GERAL,4.0303
-3203403,Mimoso do Sul,Município,2026,subfuncao,08,08241,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA À PESSOA IDOSA,0.0113
-3203403,Mimoso do Sul,Município,2026,subfuncao,08,08244,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA COMUNITÁRIA,1.4102
-3203403,Mimoso do Sul,Município,2026,subfuncao,08,08243,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA À CRIANÇA E AO ADOLESCENTE,0.3331
-3203403,Mimoso do Sul,Município,2026,funcao_completa,20,,AGRICULTURA,,2.9222
-3203403,Mimoso do Sul,Município,2026,subfuncao,20,20606,AGRICULTURA,EXTENSÃO RURAL,2.9222
-3203403,Mimoso do Sul,Município,2026,funcao_completa,02,,JUDICIÁRIA,,0.2382
-3203403,Mimoso do Sul,Município,2026,subfuncao,02,02061,JUDICIÁRIA,AÇÃO JUDICIÁRIA,0.2382
-3203403,Mimoso do Sul,Município,2026,funcao_completa,04,,ADMINISTRAÇÃO,,33.4838
-3203403,Mimoso do Sul,Município,2026,subfuncao,04,04121,ADMINISTRAÇÃO,PLANEJAMENTO E ORÇAMENTO,0.1332
-3203403,Mimoso do Sul,Município,2026,subfuncao,04,04122,ADMINISTRAÇÃO,ADMINISTRAÇÃO GERAL,31.4606
-3203403,Mimoso do Sul,Município,2026,subfuncao,04,04127,ADMINISTRAÇÃO,ORDENAMENTO TERRITORIAL,1.89
-3203403,Mimoso do Sul,Município,2026,funcao_completa,10,,SAÚDE,,45.8269
-3203403,Mimoso do Sul,Município,2026,subfuncao,10,10122,SAÚDE,ADMINISTRAÇÃO GERAL,14.2517
-3203403,Mimoso do Sul,Município,2026,subfuncao,10,10304,SAÚDE,VIGILÂNCIA SANITÁRIA,0.4766
-3203403,Mimoso do Sul,Município,2026,subfuncao,10,10301,SAÚDE,ATENÇÃO BÁSICA,17.0318
-3203403,Mimoso do Sul,Município,2026,subfuncao,10,10302,SAÚDE,ASSISTÊNCIA HOSPITALAR E AMBULATORIAL,14.0667
-3203403,Mimoso do Sul,Município,2026,funcao_completa,18,,GESTÃO AMBIENTAL,,0.6165
-3203403,Mimoso do Sul,Município,2026,subfuncao,18,18541,GESTÃO AMBIENTAL,PRESERVAÇÃO E CONSERVAÇÃO AMBIENTAL,0.6165
-3203403,Mimoso do Sul,Município,2026,funcao_completa,17,,SANEAMENTO,,2.5191
-3203403,Mimoso do Sul,Município,2026,subfuncao,17,17512,SANEAMENTO,SANEAMENTO BÁSICO URBANO,2.5191
-3203403,Mimoso do Sul,Município,2026,funcao_completa,13,,CULTURA,,3.6712
-3203403,Mimoso do Sul,Município,2026,subfuncao,13,13392,CULTURA,DIFUSÃO CULTURAL,3.6712
-3203403,Mimoso do Sul,Município,2026,funcao_completa,15,,URBANISMO,,7.9231
-3203403,Mimoso do Sul,Município,2026,subfuncao,15,15452,URBANISMO,SERVIÇOS URBANOS,5.3563
-3203403,Mimoso do Sul,Município,2026,subfuncao,15,15752,URBANISMO,ENERGIA ELÉTRICA,2.4926
-3203403,Mimoso do Sul,Município,2026,subfuncao,15,15451,URBANISMO,INFRA-ESTRUTURA URBANA,0.0742
-3203403,Mimoso do Sul,Município,2026,funcao_completa,01,,LEGISLATIVA,,3.5249
-3203403,Mimoso do Sul,Município,2026,subfuncao,01,01031,LEGISLATIVA,AÇÃO LEGISLATIVA,3.5249
-3203403,Mimoso do Sul,Município,2026,funcao_completa,23,,COMÉRCIO E SERVIÇOS,,0.1406
-3203403,Mimoso do Sul,Município,2026,subfuncao,23,23695,COMÉRCIO E SERVIÇOS,TURISMO,0.1406
-3203403,Mimoso do Sul,Município,2026,funcao_completa,27,,DESPORTO E LAZER,,0.552
-3203403,Mimoso do Sul,Município,2026,subfuncao,27,27812,DESPORTO E LAZER,DESPORTO COMUNITÁRIO,0.552
-3203403,Mimoso do Sul,Município,2026,funcao_completa,12,,EDUCAÇÃO,,38.5714
-3203403,Mimoso do Sul,Município,2026,subfuncao,12,12122,EDUCAÇÃO,ADMINISTRAÇÃO GERAL,3.4722
-3203403,Mimoso do Sul,Município,2026,subfuncao,12,12364,EDUCAÇÃO,ENSINO SUPERIOR,0.2486
-3203403,Mimoso do Sul,Município,2026,subfuncao,12,12306,EDUCAÇÃO,ALIMENTAÇÃO E NUTRIÇÃO,1.4606
-3203403,Mimoso do Sul,Município,2026,subfuncao,12,12365,EDUCAÇÃO,EDUCAÇÃO INFANTIL,6.9057
-3203403,Mimoso do Sul,Município,2026,subfuncao,12,12361,EDUCAÇÃO,ENSINO FUNDAMENTAL,26.4844
 3203502,Montanha,Município,2019,funcao_destaque,,,Educação,,21.0519
 3203502,Montanha,Município,2019,funcao_destaque,,,Saúde,,15.1993
 3203502,Montanha,Município,2019,funcao_destaque,,,Urbanismo,,7.6561
@@ -23547,6 +23583,50 @@
 3203601,Mucurici,Município,2026,funcao_destaque,,,Urbanismo,,5.4753
 3203601,Mucurici,Município,2026,funcao_destaque,,,Comércio E Serviços,,3.6461
 3203601,Mucurici,Município,2026,funcao_destaque,,,Outras Despesas,,9.1589
+3203601,Mucurici,Município,2026,funcao_completa,28,,ENCARGOS ESPECIAIS,,0.4464
+3203601,Mucurici,Município,2026,subfuncao,28,28846,ENCARGOS ESPECIAIS,OUTROS ENCARGOS ESPECIAIS,0.009
+3203601,Mucurici,Município,2026,subfuncao,28,28843,ENCARGOS ESPECIAIS,SERVIÇO DA DÍVIDA INTERNA,0.4374
+3203601,Mucurici,Município,2026,funcao_completa,08,,ASSISTÊNCIA SOCIAL,,2.7511
+3203601,Mucurici,Município,2026,subfuncao,08,08122,ASSISTÊNCIA SOCIAL,ADMINISTRAÇÃO GERAL,0.4583
+3203601,Mucurici,Município,2026,subfuncao,08,08241,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA À PESSOA IDOSA,0.5824
+3203601,Mucurici,Município,2026,subfuncao,08,08245,ASSISTÊNCIA SOCIAL,SERVIÇOS SOCIOASSISTENCIAIS,0.0007
+3203601,Mucurici,Município,2026,subfuncao,08,08244,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA COMUNITÁRIA,1.677
+3203601,Mucurici,Município,2026,subfuncao,08,08243,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA À CRIANÇA E AO ADOLESCENTE,0.0327
+3203601,Mucurici,Município,2026,funcao_completa,20,,AGRICULTURA,,2.2097
+3203601,Mucurici,Município,2026,subfuncao,20,20122,AGRICULTURA,ADMINISTRAÇÃO GERAL,0.1424
+3203601,Mucurici,Município,2026,subfuncao,20,20606,AGRICULTURA,EXTENSÃO RURAL,2.0673
+3203601,Mucurici,Município,2026,funcao_completa,04,,ADMINISTRAÇÃO,,6.0914
+3203601,Mucurici,Município,2026,subfuncao,04,04061,ADMINISTRAÇÃO,AÇÃO JUDICIÁRIA,0.0611
+3203601,Mucurici,Município,2026,subfuncao,04,04124,ADMINISTRAÇÃO,CONTROLE INTERNO,0.0049
+3203601,Mucurici,Município,2026,subfuncao,04,04122,ADMINISTRAÇÃO,ADMINISTRAÇÃO GERAL,6.0255
+3203601,Mucurici,Município,2026,funcao_completa,10,,SAÚDE,,16.6654
+3203601,Mucurici,Município,2026,subfuncao,10,10122,SAÚDE,ADMINISTRAÇÃO GERAL,1.4671
+3203601,Mucurici,Município,2026,subfuncao,10,10304,SAÚDE,VIGILÂNCIA SANITÁRIA,0.0115
+3203601,Mucurici,Município,2026,subfuncao,10,10301,SAÚDE,ATENÇÃO BÁSICA,5.1526
+3203601,Mucurici,Município,2026,subfuncao,10,10302,SAÚDE,ASSISTÊNCIA HOSPITALAR E AMBULATORIAL,9.6265
+3203601,Mucurici,Município,2026,subfuncao,10,10303,SAÚDE,SUPORTE PROFILÁTICO E TERAPÊUTICO,0.4077
+3203601,Mucurici,Município,2026,funcao_completa,18,,GESTÃO AMBIENTAL,,0.7188
+3203601,Mucurici,Município,2026,subfuncao,18,18122,GESTÃO AMBIENTAL,ADMINISTRAÇÃO GERAL,0.2701
+3203601,Mucurici,Município,2026,subfuncao,18,18542,GESTÃO AMBIENTAL,CONTROLE AMBIENTAL,0.4487
+3203601,Mucurici,Município,2026,funcao_completa,13,,CULTURA,,0.0859
+3203601,Mucurici,Município,2026,subfuncao,13,13392,CULTURA,DIFUSÃO CULTURAL,0.0859
+3203601,Mucurici,Município,2026,funcao_completa,15,,URBANISMO,,5.4753
+3203601,Mucurici,Município,2026,subfuncao,15,15452,URBANISMO,SERVIÇOS URBANOS,5.0207
+3203601,Mucurici,Município,2026,subfuncao,15,15451,URBANISMO,INFRA-ESTRUTURA URBANA,0.4546
+3203601,Mucurici,Município,2026,funcao_completa,01,,LEGISLATIVA,,1.6063
+3203601,Mucurici,Município,2026,subfuncao,01,01031,LEGISLATIVA,AÇÃO LEGISLATIVA,1.6063
+3203601,Mucurici,Município,2026,funcao_completa,26,,TRANSPORTE,,0.7757
+3203601,Mucurici,Município,2026,subfuncao,26,26782,TRANSPORTE,TRANSPORTE RODOVIÁRIO,0.7757
+3203601,Mucurici,Município,2026,funcao_completa,23,,COMÉRCIO E SERVIÇOS,,3.6461
+3203601,Mucurici,Município,2026,subfuncao,23,23695,COMÉRCIO E SERVIÇOS,TURISMO,3.1863
+3203601,Mucurici,Município,2026,subfuncao,23,23122,COMÉRCIO E SERVIÇOS,ADMINISTRAÇÃO GERAL,0.4598
+3203601,Mucurici,Município,2026,funcao_completa,27,,DESPORTO E LAZER,,0.5652
+3203601,Mucurici,Município,2026,subfuncao,27,27812,DESPORTO E LAZER,DESPORTO COMUNITÁRIO,0.5652
+3203601,Mucurici,Município,2026,funcao_completa,12,,EDUCAÇÃO,,17.6417
+3203601,Mucurici,Município,2026,subfuncao,12,12122,EDUCAÇÃO,ADMINISTRAÇÃO GERAL,0.4727
+3203601,Mucurici,Município,2026,subfuncao,12,12364,EDUCAÇÃO,ENSINO SUPERIOR,0.1543
+3203601,Mucurici,Município,2026,subfuncao,12,12365,EDUCAÇÃO,EDUCAÇÃO INFANTIL,3.9373
+3203601,Mucurici,Município,2026,subfuncao,12,12361,EDUCAÇÃO,ENSINO FUNDAMENTAL,13.0774
 3203700,Muniz Freire,Município,2019,funcao_destaque,,,Educação,,22.282
 3203700,Muniz Freire,Município,2019,funcao_destaque,,,Saúde,,15.4609
 3203700,Muniz Freire,Município,2019,funcao_destaque,,,Administração,,9.5546
@@ -25131,6 +25211,47 @@
 3204005,Pancas,Município,2026,funcao_destaque,,,Agricultura,,5.4598
 3204005,Pancas,Município,2026,funcao_destaque,,,Legislativa,,3.7077
 3204005,Pancas,Município,2026,funcao_destaque,,,Outras Despesas,,6.3077
+3204005,Pancas,Município,2026,funcao_completa,08,,ASSISTÊNCIA SOCIAL,,3.6013
+3204005,Pancas,Município,2026,subfuncao,08,08122,ASSISTÊNCIA SOCIAL,ADMINISTRAÇÃO GERAL,2.7264
+3204005,Pancas,Município,2026,subfuncao,08,08241,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA À PESSOA IDOSA,0.1328
+3204005,Pancas,Município,2026,subfuncao,08,08242,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA À PESSOA COM DEFICIÊNCIA,0.0533
+3204005,Pancas,Município,2026,subfuncao,08,08244,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA COMUNITÁRIA,0.3888
+3204005,Pancas,Município,2026,subfuncao,08,08243,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA À CRIANÇA E AO ADOLESCENTE,0.3
+3204005,Pancas,Município,2026,funcao_completa,20,,AGRICULTURA,,5.4598
+3204005,Pancas,Município,2026,subfuncao,20,20608,AGRICULTURA,PROMOÇÃO DA PRODUÇÃO AGROPECUÁRIA,0.2
+3204005,Pancas,Município,2026,subfuncao,20,20122,AGRICULTURA,ADMINISTRAÇÃO GERAL,5.2599
+3204005,Pancas,Município,2026,funcao_completa,02,,JUDICIÁRIA,,0.1682
+3204005,Pancas,Município,2026,subfuncao,02,02062,JUDICIÁRIA,DEFESA DO INTERESSE PÚBLICO NO PROCESSO  JUDICIÁRIO,0.1682
+3204005,Pancas,Município,2026,funcao_completa,04,,ADMINISTRAÇÃO,,25.6016
+3204005,Pancas,Município,2026,subfuncao,04,04126,ADMINISTRAÇÃO,TECNOLOGIA DA INFORMAÇÃO,0.688
+3204005,Pancas,Município,2026,subfuncao,04,04123,ADMINISTRAÇÃO,ADMINISTRAÇÃO FINANCEIRA,2.4402
+3204005,Pancas,Município,2026,subfuncao,04,04121,ADMINISTRAÇÃO,PLANEJAMENTO E ORÇAMENTO,14.9345
+3204005,Pancas,Município,2026,subfuncao,04,04124,ADMINISTRAÇÃO,CONTROLE INTERNO,0.0081
+3204005,Pancas,Município,2026,subfuncao,04,04122,ADMINISTRAÇÃO,ADMINISTRAÇÃO GERAL,5.6214
+3204005,Pancas,Município,2026,subfuncao,04,04695,ADMINISTRAÇÃO,TURISMO,1.9092
+3204005,Pancas,Município,2026,funcao_completa,10,,SAÚDE,,40.9992
+3204005,Pancas,Município,2026,subfuncao,10,10122,SAÚDE,ADMINISTRAÇÃO GERAL,0.01
+3204005,Pancas,Município,2026,subfuncao,10,10304,SAÚDE,VIGILÂNCIA SANITÁRIA,0.03
+3204005,Pancas,Município,2026,subfuncao,10,10305,SAÚDE,VIGILÂNCIA EPIDEMIOLÓGICA,0.3618
+3204005,Pancas,Município,2026,subfuncao,10,10301,SAÚDE,ATENÇÃO BÁSICA,36.3805
+3204005,Pancas,Município,2026,subfuncao,10,10302,SAÚDE,ASSISTÊNCIA HOSPITALAR E AMBULATORIAL,3.6775
+3204005,Pancas,Município,2026,subfuncao,10,10303,SAÚDE,SUPORTE PROFILÁTICO E TERAPÊUTICO,0.5395
+3204005,Pancas,Município,2026,funcao_completa,15,,URBANISMO,,1.3306
+3204005,Pancas,Município,2026,subfuncao,15,15451,URBANISMO,INFRA-ESTRUTURA URBANA,1.3306
+3204005,Pancas,Município,2026,funcao_completa,01,,LEGISLATIVA,,3.7077
+3204005,Pancas,Município,2026,subfuncao,01,01271,LEGISLATIVA,PREVIDÊNCIA BÁSICA,0.4454
+3204005,Pancas,Município,2026,subfuncao,01,01128,LEGISLATIVA,FORMAÇÃO DE RECURSOS HUMANOS,0.0112
+3204005,Pancas,Município,2026,subfuncao,01,01031,LEGISLATIVA,AÇÃO LEGISLATIVA,3.2511
+3204005,Pancas,Município,2026,funcao_completa,26,,TRANSPORTE,,0.2305
+3204005,Pancas,Município,2026,subfuncao,26,26122,TRANSPORTE,ADMINISTRAÇÃO GERAL,0.2305
+3204005,Pancas,Município,2026,funcao_completa,27,,DESPORTO E LAZER,,0.9771
+3204005,Pancas,Município,2026,subfuncao,27,27812,DESPORTO E LAZER,DESPORTO COMUNITÁRIO,0.9771
+3204005,Pancas,Município,2026,funcao_completa,12,,EDUCAÇÃO,,39.6346
+3204005,Pancas,Município,2026,subfuncao,12,12122,EDUCAÇÃO,ADMINISTRAÇÃO GERAL,0.3402
+3204005,Pancas,Município,2026,subfuncao,12,12364,EDUCAÇÃO,ENSINO SUPERIOR,0.7109
+3204005,Pancas,Município,2026,subfuncao,12,12306,EDUCAÇÃO,ALIMENTAÇÃO E NUTRIÇÃO,0.9612
+3204005,Pancas,Município,2026,subfuncao,12,12365,EDUCAÇÃO,EDUCAÇÃO INFANTIL,10.4368
+3204005,Pancas,Município,2026,subfuncao,12,12361,EDUCAÇÃO,ENSINO FUNDAMENTAL,27.1856
 3204054,Pedro Canário,Município,2019,funcao_destaque,,,Educação,,18.4484
 3204054,Pedro Canário,Município,2019,funcao_destaque,,,Saúde,,14.9464
 3204054,Pedro Canário,Município,2019,funcao_destaque,,,Administração,,14.9423
@@ -25509,53 +25630,6 @@
 3204054,Pedro Canário,Município,2026,funcao_destaque,,,Previdência Social,,9.8938
 3204054,Pedro Canário,Município,2026,funcao_destaque,,,Assistência Social,,9.1831
 3204054,Pedro Canário,Município,2026,funcao_destaque,,,Outras Despesas,,29.8459
-3204054,Pedro Canário,Município,2026,funcao_completa,09,,PREVIDÊNCIA SOCIAL,,9.8938
-3204054,Pedro Canário,Município,2026,subfuncao,09,09272,PREVIDÊNCIA SOCIAL,PREVIDÊNCIA DO REGIME ESTATUTÁRIO,9.6245
-3204054,Pedro Canário,Município,2026,subfuncao,09,09122,PREVIDÊNCIA SOCIAL,ADMINISTRAÇÃO GERAL,0.2693
-3204054,Pedro Canário,Município,2026,funcao_completa,28,,ENCARGOS ESPECIAIS,,0.8638
-3204054,Pedro Canário,Município,2026,subfuncao,28,28846,ENCARGOS ESPECIAIS,OUTROS ENCARGOS ESPECIAIS,0.6306
-3204054,Pedro Canário,Município,2026,subfuncao,28,28843,ENCARGOS ESPECIAIS,SERVIÇO DA DÍVIDA INTERNA,0.2332
-3204054,Pedro Canário,Município,2026,funcao_completa,08,,ASSISTÊNCIA SOCIAL,,9.1831
-3204054,Pedro Canário,Município,2026,subfuncao,08,08122,ASSISTÊNCIA SOCIAL,ADMINISTRAÇÃO GERAL,0.0093
-3204054,Pedro Canário,Município,2026,subfuncao,08,08244,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA COMUNITÁRIA,8.8433
-3204054,Pedro Canário,Município,2026,subfuncao,08,08243,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA À CRIANÇA E AO ADOLESCENTE,0.3305
-3204054,Pedro Canário,Município,2026,funcao_completa,20,,AGRICULTURA,,6.8774
-3204054,Pedro Canário,Município,2026,subfuncao,20,20606,AGRICULTURA,EXTENSÃO RURAL,6.8774
-3204054,Pedro Canário,Município,2026,funcao_completa,02,,JUDICIÁRIA,,1.6522
-3204054,Pedro Canário,Município,2026,subfuncao,02,02061,JUDICIÁRIA,AÇÃO JUDICIÁRIA,1.6522
-3204054,Pedro Canário,Município,2026,funcao_completa,10,,SAÚDE,,33.4813
-3204054,Pedro Canário,Município,2026,subfuncao,10,10305,SAÚDE,VIGILÂNCIA EPIDEMIOLÓGICA,0.2687
-3204054,Pedro Canário,Município,2026,subfuncao,10,10301,SAÚDE,ATENÇÃO BÁSICA,25.1199
-3204054,Pedro Canário,Município,2026,subfuncao,10,10302,SAÚDE,ASSISTÊNCIA HOSPITALAR E AMBULATORIAL,8.0927
-3204054,Pedro Canário,Município,2026,funcao_completa,04,,ADMINISTRAÇÃO,,26.8874
-3204054,Pedro Canário,Município,2026,subfuncao,04,04123,ADMINISTRAÇÃO,ADMINISTRAÇÃO FINANCEIRA,4.2846
-3204054,Pedro Canário,Município,2026,subfuncao,04,04121,ADMINISTRAÇÃO,PLANEJAMENTO E ORÇAMENTO,0.2505
-3204054,Pedro Canário,Município,2026,subfuncao,04,04124,ADMINISTRAÇÃO,CONTROLE INTERNO,0.121
-3204054,Pedro Canário,Município,2026,subfuncao,04,04122,ADMINISTRAÇÃO,ADMINISTRAÇÃO GERAL,22.2313
-3204054,Pedro Canário,Município,2026,funcao_completa,18,,GESTÃO AMBIENTAL,,0.2107
-3204054,Pedro Canário,Município,2026,subfuncao,18,18541,GESTÃO AMBIENTAL,PRESERVAÇÃO E CONSERVAÇÃO AMBIENTAL,0.2107
-3204054,Pedro Canário,Município,2026,funcao_completa,17,,SANEAMENTO,,1.6751
-3204054,Pedro Canário,Município,2026,subfuncao,17,17512,SANEAMENTO,SANEAMENTO BÁSICO URBANO,0.058
-3204054,Pedro Canário,Município,2026,subfuncao,17,17452,SANEAMENTO,SERVIÇOS URBANOS,1.6171
-3204054,Pedro Canário,Município,2026,funcao_completa,13,,CULTURA,,0.1977
-3204054,Pedro Canário,Município,2026,subfuncao,13,13392,CULTURA,DIFUSÃO CULTURAL,0.1977
-3204054,Pedro Canário,Município,2026,funcao_completa,25,,ENERGIA,,1.814
-3204054,Pedro Canário,Município,2026,subfuncao,25,25752,ENERGIA,ENERGIA ELÉTRICA,1.814
-3204054,Pedro Canário,Município,2026,funcao_completa,15,,URBANISMO,,8.4655
-3204054,Pedro Canário,Município,2026,subfuncao,15,15451,URBANISMO,INFRA-ESTRUTURA URBANA,8.4655
-3204054,Pedro Canário,Município,2026,funcao_completa,01,,LEGISLATIVA,,3.7641
-3204054,Pedro Canário,Município,2026,subfuncao,01,01031,LEGISLATIVA,AÇÃO LEGISLATIVA,3.7641
-3204054,Pedro Canário,Município,2026,funcao_completa,26,,TRANSPORTE,,4.1725
-3204054,Pedro Canário,Município,2026,subfuncao,26,26782,TRANSPORTE,TRANSPORTE RODOVIÁRIO,4.1725
-3204054,Pedro Canário,Município,2026,funcao_completa,27,,DESPORTO E LAZER,,0.1529
-3204054,Pedro Canário,Município,2026,subfuncao,27,27812,DESPORTO E LAZER,DESPORTO COMUNITÁRIO,0.1529
-3204054,Pedro Canário,Município,2026,funcao_completa,12,,EDUCAÇÃO,,38.2942
-3204054,Pedro Canário,Município,2026,subfuncao,12,12367,EDUCAÇÃO,EDUCAÇÃO ESPECIAL,2.3663
-3204054,Pedro Canário,Município,2026,subfuncao,12,12364,EDUCAÇÃO,ENSINO SUPERIOR,0.23
-3204054,Pedro Canário,Município,2026,subfuncao,12,12306,EDUCAÇÃO,ALIMENTAÇÃO E NUTRIÇÃO,1.4
-3204054,Pedro Canário,Município,2026,subfuncao,12,12365,EDUCAÇÃO,EDUCAÇÃO INFANTIL,15.4272
-3204054,Pedro Canário,Município,2026,subfuncao,12,12361,EDUCAÇÃO,ENSINO FUNDAMENTAL,18.821
-3204054,Pedro Canário,Município,2026,subfuncao,12,12366,EDUCAÇÃO,EDUCAÇÃO DE JOVENS E ADULTOS,0.0496
 3204104,Pinheiros,Município,2019,funcao_destaque,,,Educação,,26.4057
 3204104,Pinheiros,Município,2019,funcao_destaque,,,Saúde,,17.9497
 3204104,Pinheiros,Município,2019,funcao_destaque,,,Administração,,11.3142
@@ -26696,6 +26770,53 @@
 3204252,Ponto Belo,Município,2026,funcao_destaque,,,Assistência Social,,5.0315
 3204252,Ponto Belo,Município,2026,funcao_destaque,,,Urbanismo,,5.0231
 3204252,Ponto Belo,Município,2026,funcao_destaque,,,Outras Despesas,,13.8958
+3204252,Ponto Belo,Município,2026,funcao_completa,08,,ASSISTÊNCIA SOCIAL,,5.0315
+3204252,Ponto Belo,Município,2026,subfuncao,08,08122,ASSISTÊNCIA SOCIAL,ADMINISTRAÇÃO GERAL,2.7156
+3204252,Ponto Belo,Município,2026,subfuncao,08,08241,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA À PESSOA IDOSA,1.0932
+3204252,Ponto Belo,Município,2026,subfuncao,08,08245,ASSISTÊNCIA SOCIAL,SERVIÇOS SOCIOASSISTENCIAIS,0.0009
+3204252,Ponto Belo,Município,2026,subfuncao,08,08244,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA COMUNITÁRIA,0.8902
+3204252,Ponto Belo,Município,2026,subfuncao,08,08243,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA À CRIANÇA E AO ADOLESCENTE,0.3316
+3204252,Ponto Belo,Município,2026,funcao_completa,20,,AGRICULTURA,,2.0591
+3204252,Ponto Belo,Município,2026,subfuncao,20,20608,AGRICULTURA,PROMOÇÃO DA PRODUÇÃO AGROPECUÁRIA,0.225
+3204252,Ponto Belo,Município,2026,subfuncao,20,20122,AGRICULTURA,ADMINISTRAÇÃO GERAL,0.0914
+3204252,Ponto Belo,Município,2026,subfuncao,20,20606,AGRICULTURA,EXTENSÃO RURAL,1.7428
+3204252,Ponto Belo,Município,2026,funcao_completa,04,,ADMINISTRAÇÃO,,6.0748
+3204252,Ponto Belo,Município,2026,subfuncao,04,04123,ADMINISTRAÇÃO,ADMINISTRAÇÃO FINANCEIRA,0.3197
+3204252,Ponto Belo,Município,2026,subfuncao,04,04121,ADMINISTRAÇÃO,PLANEJAMENTO E ORÇAMENTO,0.0243
+3204252,Ponto Belo,Município,2026,subfuncao,04,04122,ADMINISTRAÇÃO,ADMINISTRAÇÃO GERAL,5.7308
+3204252,Ponto Belo,Município,2026,funcao_completa,10,,SAÚDE,,17.7286
+3204252,Ponto Belo,Município,2026,subfuncao,10,10122,SAÚDE,ADMINISTRAÇÃO GERAL,0.3201
+3204252,Ponto Belo,Município,2026,subfuncao,10,10304,SAÚDE,VIGILÂNCIA SANITÁRIA,0.1591
+3204252,Ponto Belo,Município,2026,subfuncao,10,10301,SAÚDE,ATENÇÃO BÁSICA,11.963
+3204252,Ponto Belo,Município,2026,subfuncao,10,10302,SAÚDE,ASSISTÊNCIA HOSPITALAR E AMBULATORIAL,5.0314
+3204252,Ponto Belo,Município,2026,subfuncao,10,10303,SAÚDE,SUPORTE PROFILÁTICO E TERAPÊUTICO,0.2549
+3204252,Ponto Belo,Município,2026,funcao_completa,18,,GESTÃO AMBIENTAL,,1.671
+3204252,Ponto Belo,Município,2026,subfuncao,18,18541,GESTÃO AMBIENTAL,PRESERVAÇÃO E CONSERVAÇÃO AMBIENTAL,1.4995
+3204252,Ponto Belo,Município,2026,subfuncao,18,18122,GESTÃO AMBIENTAL,ADMINISTRAÇÃO GERAL,0.1715
+3204252,Ponto Belo,Município,2026,funcao_completa,17,,SANEAMENTO,,2.7615
+3204252,Ponto Belo,Município,2026,subfuncao,17,17512,SANEAMENTO,SANEAMENTO BÁSICO URBANO,2.7615
+3204252,Ponto Belo,Município,2026,funcao_completa,13,,CULTURA,,0.0325
+3204252,Ponto Belo,Município,2026,subfuncao,13,13392,CULTURA,DIFUSÃO CULTURAL,0.0325
+3204252,Ponto Belo,Município,2026,funcao_completa,06,,SEGURANÇA PÚBLICA,,0.004
+3204252,Ponto Belo,Município,2026,subfuncao,06,06182,SEGURANÇA PÚBLICA,DEFESA CIVIL,0.004
+3204252,Ponto Belo,Município,2026,funcao_completa,15,,URBANISMO,,5.0231
+3204252,Ponto Belo,Município,2026,subfuncao,15,15452,URBANISMO,SERVIÇOS URBANOS,2.5513
+3204252,Ponto Belo,Município,2026,subfuncao,15,15451,URBANISMO,INFRA-ESTRUTURA URBANA,2.4719
+3204252,Ponto Belo,Município,2026,funcao_completa,01,,LEGISLATIVA,,1.8113
+3204252,Ponto Belo,Município,2026,subfuncao,01,01122,LEGISLATIVA,ADMINISTRAÇÃO GERAL,1.8113
+3204252,Ponto Belo,Município,2026,funcao_completa,26,,TRANSPORTE,,1.2484
+3204252,Ponto Belo,Município,2026,subfuncao,26,26782,TRANSPORTE,TRANSPORTE RODOVIÁRIO,1.2484
+3204252,Ponto Belo,Município,2026,funcao_completa,23,,COMÉRCIO E SERVIÇOS,,1.8508
+3204252,Ponto Belo,Município,2026,subfuncao,23,23695,COMÉRCIO E SERVIÇOS,TURISMO,1.8508
+3204252,Ponto Belo,Município,2026,funcao_completa,27,,DESPORTO E LAZER,,2.4572
+3204252,Ponto Belo,Município,2026,subfuncao,27,27122,DESPORTO E LAZER,ADMINISTRAÇÃO GERAL,0.1174
+3204252,Ponto Belo,Município,2026,subfuncao,27,27812,DESPORTO E LAZER,DESPORTO COMUNITÁRIO,2.3397
+3204252,Ponto Belo,Município,2026,funcao_completa,12,,EDUCAÇÃO,,16.7264
+3204252,Ponto Belo,Município,2026,subfuncao,12,12122,EDUCAÇÃO,ADMINISTRAÇÃO GERAL,0.6657
+3204252,Ponto Belo,Município,2026,subfuncao,12,12362,EDUCAÇÃO,ENSINO MÉDIO,1.2859
+3204252,Ponto Belo,Município,2026,subfuncao,12,12364,EDUCAÇÃO,ENSINO SUPERIOR,0.12
+3204252,Ponto Belo,Município,2026,subfuncao,12,12365,EDUCAÇÃO,EDUCAÇÃO INFANTIL,7.8251
+3204252,Ponto Belo,Município,2026,subfuncao,12,12361,EDUCAÇÃO,ENSINO FUNDAMENTAL,6.8298
 3204302,Presidente Kennedy,Município,2019,funcao_destaque,,,Educação,,70.896
 3204302,Presidente Kennedy,Município,2019,funcao_destaque,,,Administração,,55.6694
 3204302,Presidente Kennedy,Município,2019,funcao_destaque,,,Saúde,,44.3189
@@ -28014,6 +28135,55 @@
 3204401,Rio Novo do Sul,Município,2025,subfuncao,12,12365,EDUCAÇÃO,EDUCAÇÃO INFANTIL,5.5708
 3204401,Rio Novo do Sul,Município,2025,subfuncao,12,12361,EDUCAÇÃO,ENSINO FUNDAMENTAL,13.9338
 3204401,Rio Novo do Sul,Município,2025,subfuncao,12,12128,EDUCAÇÃO,FORMAÇÃO DE RECURSOS HUMANOS,0.037
+3204401,Rio Novo do Sul,Município,2026,funcao_destaque,,,Educação,,19.4523
+3204401,Rio Novo do Sul,Município,2026,funcao_destaque,,,Saúde,,19.2599
+3204401,Rio Novo do Sul,Município,2026,funcao_destaque,,,Administração,,16.664
+3204401,Rio Novo do Sul,Município,2026,funcao_destaque,,,Previdência Social,,6.1085
+3204401,Rio Novo do Sul,Município,2026,funcao_destaque,,,Assistência Social,,4.9618
+3204401,Rio Novo do Sul,Município,2026,funcao_destaque,,,Outras Despesas,,9.576
+3204401,Rio Novo do Sul,Município,2026,funcao_completa,09,,PREVIDÊNCIA SOCIAL,,6.1085
+3204401,Rio Novo do Sul,Município,2026,subfuncao,09,09272,PREVIDÊNCIA SOCIAL,PREVIDÊNCIA DO REGIME ESTATUTÁRIO,5.9296
+3204401,Rio Novo do Sul,Município,2026,subfuncao,09,09122,PREVIDÊNCIA SOCIAL,ADMINISTRAÇÃO GERAL,0.1789
+3204401,Rio Novo do Sul,Município,2026,funcao_completa,28,,ENCARGOS ESPECIAIS,,0.6101
+3204401,Rio Novo do Sul,Município,2026,subfuncao,28,28062,ENCARGOS ESPECIAIS,DEFESA DO INTERESSE PÚBLICO NO PROCESSO  JUDICIÁRIO,0.6101
+3204401,Rio Novo do Sul,Município,2026,funcao_completa,08,,ASSISTÊNCIA SOCIAL,,4.9618
+3204401,Rio Novo do Sul,Município,2026,subfuncao,08,08122,ASSISTÊNCIA SOCIAL,ADMINISTRAÇÃO GERAL,2.7625
+3204401,Rio Novo do Sul,Município,2026,subfuncao,08,08244,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA COMUNITÁRIA,2.1993
+3204401,Rio Novo do Sul,Município,2026,funcao_completa,20,,AGRICULTURA,,1.6687
+3204401,Rio Novo do Sul,Município,2026,subfuncao,20,20608,AGRICULTURA,PROMOÇÃO DA PRODUÇÃO AGROPECUÁRIA,1.6687
+3204401,Rio Novo do Sul,Município,2026,funcao_completa,04,,ADMINISTRAÇÃO,,16.664
+3204401,Rio Novo do Sul,Município,2026,subfuncao,04,04123,ADMINISTRAÇÃO,ADMINISTRAÇÃO FINANCEIRA,2.1671
+3204401,Rio Novo do Sul,Município,2026,subfuncao,04,04121,ADMINISTRAÇÃO,PLANEJAMENTO E ORÇAMENTO,0.9826
+3204401,Rio Novo do Sul,Município,2026,subfuncao,04,04122,ADMINISTRAÇÃO,ADMINISTRAÇÃO GERAL,13.3152
+3204401,Rio Novo do Sul,Município,2026,subfuncao,04,04843,ADMINISTRAÇÃO,SERVIÇO DA DÍVIDA INTERNA,0.199
+3204401,Rio Novo do Sul,Município,2026,funcao_completa,10,,SAÚDE,,19.2599
+3204401,Rio Novo do Sul,Município,2026,subfuncao,10,10122,SAÚDE,ADMINISTRAÇÃO GERAL,3.0122
+3204401,Rio Novo do Sul,Município,2026,subfuncao,10,10304,SAÚDE,VIGILÂNCIA SANITÁRIA,0.0001
+3204401,Rio Novo do Sul,Município,2026,subfuncao,10,10305,SAÚDE,VIGILÂNCIA EPIDEMIOLÓGICA,0.8318
+3204401,Rio Novo do Sul,Município,2026,subfuncao,10,10301,SAÚDE,ATENÇÃO BÁSICA,8.4098
+3204401,Rio Novo do Sul,Município,2026,subfuncao,10,10302,SAÚDE,ASSISTÊNCIA HOSPITALAR E AMBULATORIAL,7.0059
+3204401,Rio Novo do Sul,Município,2026,funcao_completa,17,,SANEAMENTO,,0.118
+3204401,Rio Novo do Sul,Município,2026,subfuncao,17,17512,SANEAMENTO,SANEAMENTO BÁSICO URBANO,0.118
+3204401,Rio Novo do Sul,Município,2026,funcao_completa,06,,SEGURANÇA PÚBLICA,,0.0966
+3204401,Rio Novo do Sul,Município,2026,subfuncao,06,06182,SEGURANÇA PÚBLICA,DEFESA CIVIL,0.0966
+3204401,Rio Novo do Sul,Município,2026,funcao_completa,13,,CULTURA,,0.7954
+3204401,Rio Novo do Sul,Município,2026,subfuncao,13,13392,CULTURA,DIFUSÃO CULTURAL,0.7954
+3204401,Rio Novo do Sul,Município,2026,funcao_completa,15,,URBANISMO,,1.902
+3204401,Rio Novo do Sul,Município,2026,subfuncao,15,15452,URBANISMO,SERVIÇOS URBANOS,1.7118
+3204401,Rio Novo do Sul,Município,2026,subfuncao,15,15451,URBANISMO,INFRA-ESTRUTURA URBANA,0.1902
+3204401,Rio Novo do Sul,Município,2026,funcao_completa,01,,LEGISLATIVA,,2.966
+3204401,Rio Novo do Sul,Município,2026,subfuncao,01,01031,LEGISLATIVA,AÇÃO LEGISLATIVA,2.966
+3204401,Rio Novo do Sul,Município,2026,funcao_completa,26,,TRANSPORTE,,0.6465
+3204401,Rio Novo do Sul,Município,2026,subfuncao,26,26451,TRANSPORTE,INFRA-ESTRUTURA URBANA,0.6465
+3204401,Rio Novo do Sul,Município,2026,funcao_completa,23,,COMÉRCIO E SERVIÇOS,,0.0349
+3204401,Rio Novo do Sul,Município,2026,subfuncao,23,23695,COMÉRCIO E SERVIÇOS,TURISMO,0.0349
+3204401,Rio Novo do Sul,Município,2026,funcao_completa,27,,DESPORTO E LAZER,,0.738
+3204401,Rio Novo do Sul,Município,2026,subfuncao,27,27812,DESPORTO E LAZER,DESPORTO COMUNITÁRIO,0.738
+3204401,Rio Novo do Sul,Município,2026,funcao_completa,12,,EDUCAÇÃO,,19.4523
+3204401,Rio Novo do Sul,Município,2026,subfuncao,12,12122,EDUCAÇÃO,ADMINISTRAÇÃO GERAL,2.9532
+3204401,Rio Novo do Sul,Município,2026,subfuncao,12,12365,EDUCAÇÃO,EDUCAÇÃO INFANTIL,2.8104
+3204401,Rio Novo do Sul,Município,2026,subfuncao,12,12361,EDUCAÇÃO,ENSINO FUNDAMENTAL,13.675
+3204401,Rio Novo do Sul,Município,2026,subfuncao,12,12128,EDUCAÇÃO,FORMAÇÃO DE RECURSOS HUMANOS,0.0138
 3204500,Santa Leopoldina,Município,2019,funcao_destaque,,,Educação,,13.0902
 3204500,Santa Leopoldina,Município,2019,funcao_destaque,,,Administração,,9.8231
 3204500,Santa Leopoldina,Município,2019,funcao_destaque,,,Saúde,,8.1487
@@ -28372,6 +28542,71 @@
 3204500,Santa Leopoldina,Município,2026,funcao_destaque,,,Previdência Social,,9.6593
 3204500,Santa Leopoldina,Município,2026,funcao_destaque,,,Transporte,,7.1509
 3204500,Santa Leopoldina,Município,2026,funcao_destaque,,,Outras Despesas,,17.2056
+3204500,Santa Leopoldina,Município,2026,funcao_completa,09,,PREVIDÊNCIA SOCIAL,,9.6593
+3204500,Santa Leopoldina,Município,2026,subfuncao,09,09272,PREVIDÊNCIA SOCIAL,PREVIDÊNCIA DO REGIME ESTATUTÁRIO,9.6593
+3204500,Santa Leopoldina,Município,2026,funcao_completa,28,,ENCARGOS ESPECIAIS,,0.3674
+3204500,Santa Leopoldina,Município,2026,subfuncao,28,28843,ENCARGOS ESPECIAIS,SERVIÇO DA DÍVIDA INTERNA,0.3674
+3204500,Santa Leopoldina,Município,2026,funcao_completa,08,,ASSISTÊNCIA SOCIAL,,4.5433
+3204500,Santa Leopoldina,Município,2026,subfuncao,08,08122,ASSISTÊNCIA SOCIAL,ADMINISTRAÇÃO GERAL,1.6206
+3204500,Santa Leopoldina,Município,2026,subfuncao,08,08245,ASSISTÊNCIA SOCIAL,SERVIÇOS SOCIOASSISTENCIAIS,0.1
+3204500,Santa Leopoldina,Município,2026,subfuncao,08,08334,ASSISTÊNCIA SOCIAL,FOMENTO AO TRABALHO,0.1525
+3204500,Santa Leopoldina,Município,2026,subfuncao,08,08242,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA À PESSOA COM DEFICIÊNCIA,0.4083
+3204500,Santa Leopoldina,Município,2026,subfuncao,08,08244,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA COMUNITÁRIA,1.73
+3204500,Santa Leopoldina,Município,2026,subfuncao,08,08243,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA À CRIANÇA E AO ADOLESCENTE,0.5318
+3204500,Santa Leopoldina,Município,2026,funcao_completa,24,,COMUNICAÇÕES,,0.3308
+3204500,Santa Leopoldina,Município,2026,subfuncao,24,24131,COMUNICAÇÕES,COMUNICAÇÃO SOCIAL,0.3308
+3204500,Santa Leopoldina,Município,2026,funcao_completa,20,,AGRICULTURA,,2.4451
+3204500,Santa Leopoldina,Município,2026,subfuncao,20,20608,AGRICULTURA,PROMOÇÃO DA PRODUÇÃO AGROPECUÁRIA,0.02
+3204500,Santa Leopoldina,Município,2026,subfuncao,20,20122,AGRICULTURA,ADMINISTRAÇÃO GERAL,2.0161
+3204500,Santa Leopoldina,Município,2026,subfuncao,20,20606,AGRICULTURA,EXTENSÃO RURAL,0.409
+3204500,Santa Leopoldina,Município,2026,funcao_completa,04,,ADMINISTRAÇÃO,,19.3239
+3204500,Santa Leopoldina,Município,2026,subfuncao,04,04123,ADMINISTRAÇÃO,ADMINISTRAÇÃO FINANCEIRA,2.2042
+3204500,Santa Leopoldina,Município,2026,subfuncao,04,04121,ADMINISTRAÇÃO,PLANEJAMENTO E ORÇAMENTO,0.3967
+3204500,Santa Leopoldina,Município,2026,subfuncao,04,04061,ADMINISTRAÇÃO,AÇÃO JUDICIÁRIA,0.0964
+3204500,Santa Leopoldina,Município,2026,subfuncao,04,04124,ADMINISTRAÇÃO,CONTROLE INTERNO,0.471
+3204500,Santa Leopoldina,Município,2026,subfuncao,04,04122,ADMINISTRAÇÃO,ADMINISTRAÇÃO GERAL,8.3512
+3204500,Santa Leopoldina,Município,2026,subfuncao,04,04812,ADMINISTRAÇÃO,DESPORTO COMUNITÁRIO,0.5815
+3204500,Santa Leopoldina,Município,2026,subfuncao,04,04451,ADMINISTRAÇÃO,INFRA-ESTRUTURA URBANA,0.8997
+3204500,Santa Leopoldina,Município,2026,subfuncao,04,04182,ADMINISTRAÇÃO,DEFESA CIVIL,0.1822
+3204500,Santa Leopoldina,Município,2026,subfuncao,04,04606,ADMINISTRAÇÃO,EXTENSÃO RURAL,2.6689
+3204500,Santa Leopoldina,Município,2026,subfuncao,04,04452,ADMINISTRAÇÃO,SERVIÇOS URBANOS,3.0021
+3204500,Santa Leopoldina,Município,2026,subfuncao,04,04695,ADMINISTRAÇÃO,TURISMO,0.0432
+3204500,Santa Leopoldina,Município,2026,subfuncao,04,04129,ADMINISTRAÇÃO,ADMINISTRAÇÃO DE RECEITAS,0.4268
+3204500,Santa Leopoldina,Município,2026,funcao_completa,10,,SAÚDE,,20.2322
+3204500,Santa Leopoldina,Município,2026,subfuncao,10,10122,SAÚDE,ADMINISTRAÇÃO GERAL,0.1939
+3204500,Santa Leopoldina,Município,2026,subfuncao,10,10304,SAÚDE,VIGILÂNCIA SANITÁRIA,0.396
+3204500,Santa Leopoldina,Município,2026,subfuncao,10,10301,SAÚDE,ATENÇÃO BÁSICA,12.6714
+3204500,Santa Leopoldina,Município,2026,subfuncao,10,10302,SAÚDE,ASSISTÊNCIA HOSPITALAR E AMBULATORIAL,6.6061
+3204500,Santa Leopoldina,Município,2026,subfuncao,10,10303,SAÚDE,SUPORTE PROFILÁTICO E TERAPÊUTICO,0.3647
+3204500,Santa Leopoldina,Município,2026,funcao_completa,18,,GESTÃO AMBIENTAL,,0.0846
+3204500,Santa Leopoldina,Município,2026,subfuncao,18,18541,GESTÃO AMBIENTAL,PRESERVAÇÃO E CONSERVAÇÃO AMBIENTAL,0.0006
+3204500,Santa Leopoldina,Município,2026,subfuncao,18,18542,GESTÃO AMBIENTAL,CONTROLE AMBIENTAL,0.084
+3204500,Santa Leopoldina,Município,2026,funcao_completa,17,,SANEAMENTO,,0.011
+3204500,Santa Leopoldina,Município,2026,subfuncao,17,17452,SANEAMENTO,SERVIÇOS URBANOS,0.011
+3204500,Santa Leopoldina,Município,2026,funcao_completa,13,,CULTURA,,4.2717
+3204500,Santa Leopoldina,Município,2026,subfuncao,13,13122,CULTURA,ADMINISTRAÇÃO GERAL,0.0689
+3204500,Santa Leopoldina,Município,2026,subfuncao,13,13813,CULTURA,LAZER,2.7918
+3204500,Santa Leopoldina,Município,2026,subfuncao,13,13392,CULTURA,DIFUSÃO CULTURAL,1.411
+3204500,Santa Leopoldina,Município,2026,funcao_completa,19,,CIÊNCIA E TECNOLOGIA,,0.4577
+3204500,Santa Leopoldina,Município,2026,subfuncao,19,19122,CIÊNCIA E TECNOLOGIA,ADMINISTRAÇÃO GERAL,0.4577
+3204500,Santa Leopoldina,Município,2026,funcao_completa,15,,URBANISMO,,0.7104
+3204500,Santa Leopoldina,Município,2026,subfuncao,15,15182,URBANISMO,DEFESA CIVIL,0.1646
+3204500,Santa Leopoldina,Município,2026,subfuncao,15,15452,URBANISMO,SERVIÇOS URBANOS,0.5459
+3204500,Santa Leopoldina,Município,2026,funcao_completa,01,,LEGISLATIVA,,3.4236
+3204500,Santa Leopoldina,Município,2026,subfuncao,01,01031,LEGISLATIVA,AÇÃO LEGISLATIVA,3.4236
+3204500,Santa Leopoldina,Município,2026,funcao_completa,26,,TRANSPORTE,,7.1509
+3204500,Santa Leopoldina,Município,2026,subfuncao,26,26782,TRANSPORTE,TRANSPORTE RODOVIÁRIO,2.279
+3204500,Santa Leopoldina,Município,2026,subfuncao,26,26122,TRANSPORTE,ADMINISTRAÇÃO GERAL,4.8719
+3204500,Santa Leopoldina,Município,2026,funcao_completa,22,,INDÚSTRIA,,0.0675
+3204500,Santa Leopoldina,Município,2026,subfuncao,22,22125,INDÚSTRIA,NORMATIZAÇÃO E FISCALIZAÇÃO,0.0675
+3204500,Santa Leopoldina,Município,2026,funcao_completa,27,,DESPORTO E LAZER,,0.4925
+3204500,Santa Leopoldina,Município,2026,subfuncao,27,27122,DESPORTO E LAZER,ADMINISTRAÇÃO GERAL,0.0428
+3204500,Santa Leopoldina,Município,2026,subfuncao,27,27812,DESPORTO E LAZER,DESPORTO COMUNITÁRIO,0.4497
+3204500,Santa Leopoldina,Município,2026,funcao_completa,12,,EDUCAÇÃO,,29.0149
+3204500,Santa Leopoldina,Município,2026,subfuncao,12,12364,EDUCAÇÃO,ENSINO SUPERIOR,0.7073
+3204500,Santa Leopoldina,Município,2026,subfuncao,12,12306,EDUCAÇÃO,ALIMENTAÇÃO E NUTRIÇÃO,0.7164
+3204500,Santa Leopoldina,Município,2026,subfuncao,12,12365,EDUCAÇÃO,EDUCAÇÃO INFANTIL,5.9507
+3204500,Santa Leopoldina,Município,2026,subfuncao,12,12361,EDUCAÇÃO,ENSINO FUNDAMENTAL,21.6405
 3204559,Santa Maria de Jetibá,Município,2019,funcao_destaque,,,Educação,,40.887
 3204559,Santa Maria de Jetibá,Município,2019,funcao_destaque,,,Saúde,,30.7739
 3204559,Santa Maria de Jetibá,Município,2019,funcao_destaque,,,Urbanismo,,24.0306
@@ -28818,6 +29053,73 @@
 3204559,Santa Maria de Jetibá,Município,2025,subfuncao,12,12122,EDUCAÇÃO,ADMINISTRAÇÃO GERAL,13.1929
 3204559,Santa Maria de Jetibá,Município,2025,subfuncao,12,12365,EDUCAÇÃO,EDUCAÇÃO INFANTIL,22.1328
 3204559,Santa Maria de Jetibá,Município,2025,subfuncao,12,12361,EDUCAÇÃO,ENSINO FUNDAMENTAL,52.4007
+3204559,Santa Maria de Jetibá,Município,2026,funcao_destaque,,,Educação,,76.9015
+3204559,Santa Maria de Jetibá,Município,2026,funcao_destaque,,,Saúde,,76.032
+3204559,Santa Maria de Jetibá,Município,2026,funcao_destaque,,,Administração,,27.2019
+3204559,Santa Maria de Jetibá,Município,2026,funcao_destaque,,,Urbanismo,,26.1098
+3204559,Santa Maria de Jetibá,Município,2026,funcao_destaque,,,Previdência Social,,22.1739
+3204559,Santa Maria de Jetibá,Município,2026,funcao_destaque,,,Outras Despesas,,57.855
+3204559,Santa Maria de Jetibá,Município,2026,funcao_completa,09,,PREVIDÊNCIA SOCIAL,,22.1739
+3204559,Santa Maria de Jetibá,Município,2026,subfuncao,09,09272,PREVIDÊNCIA SOCIAL,PREVIDÊNCIA DO REGIME ESTATUTÁRIO,22.1409
+3204559,Santa Maria de Jetibá,Município,2026,subfuncao,09,09122,PREVIDÊNCIA SOCIAL,ADMINISTRAÇÃO GERAL,0.033
+3204559,Santa Maria de Jetibá,Município,2026,funcao_completa,28,,ENCARGOS ESPECIAIS,,5.2955
+3204559,Santa Maria de Jetibá,Município,2026,subfuncao,28,28843,ENCARGOS ESPECIAIS,SERVIÇO DA DÍVIDA INTERNA,5.2955
+3204559,Santa Maria de Jetibá,Município,2026,funcao_completa,08,,ASSISTÊNCIA SOCIAL,,10.5646
+3204559,Santa Maria de Jetibá,Município,2026,subfuncao,08,08122,ASSISTÊNCIA SOCIAL,ADMINISTRAÇÃO GERAL,6.9829
+3204559,Santa Maria de Jetibá,Município,2026,subfuncao,08,08245,ASSISTÊNCIA SOCIAL,SERVIÇOS SOCIOASSISTENCIAIS,0.5407
+3204559,Santa Maria de Jetibá,Município,2026,subfuncao,08,08244,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA COMUNITÁRIA,3.0411
+3204559,Santa Maria de Jetibá,Município,2026,funcao_completa,20,,AGRICULTURA,,2.9438
+3204559,Santa Maria de Jetibá,Município,2026,subfuncao,20,20122,AGRICULTURA,ADMINISTRAÇÃO GERAL,2.143
+3204559,Santa Maria de Jetibá,Município,2026,subfuncao,20,20606,AGRICULTURA,EXTENSÃO RURAL,0.8008
+3204559,Santa Maria de Jetibá,Município,2026,funcao_completa,16,,HABITAÇÃO,,0.0762
+3204559,Santa Maria de Jetibá,Município,2026,subfuncao,16,16244,HABITAÇÃO,ASSISTÊNCIA COMUNITÁRIA,0.0762
+3204559,Santa Maria de Jetibá,Município,2026,funcao_completa,04,,ADMINISTRAÇÃO,,27.2019
+3204559,Santa Maria de Jetibá,Município,2026,subfuncao,04,04121,ADMINISTRAÇÃO,PLANEJAMENTO E ORÇAMENTO,3.3528
+3204559,Santa Maria de Jetibá,Município,2026,subfuncao,04,04273,ADMINISTRAÇÃO,PREVIDÊNCIA COMPLEMENTAR,0.0002
+3204559,Santa Maria de Jetibá,Município,2026,subfuncao,04,04124,ADMINISTRAÇÃO,CONTROLE INTERNO,1.2262
+3204559,Santa Maria de Jetibá,Município,2026,subfuncao,04,04122,ADMINISTRAÇÃO,ADMINISTRAÇÃO GERAL,21.8666
+3204559,Santa Maria de Jetibá,Município,2026,subfuncao,04,04129,ADMINISTRAÇÃO,ADMINISTRAÇÃO DE RECEITAS,0.7561
+3204559,Santa Maria de Jetibá,Município,2026,funcao_completa,10,,SAÚDE,,76.032
+3204559,Santa Maria de Jetibá,Município,2026,subfuncao,10,10122,SAÚDE,ADMINISTRAÇÃO GERAL,10.084
+3204559,Santa Maria de Jetibá,Município,2026,subfuncao,10,10304,SAÚDE,VIGILÂNCIA SANITÁRIA,0.8939
+3204559,Santa Maria de Jetibá,Município,2026,subfuncao,10,10305,SAÚDE,VIGILÂNCIA EPIDEMIOLÓGICA,1.5528
+3204559,Santa Maria de Jetibá,Município,2026,subfuncao,10,10301,SAÚDE,ATENÇÃO BÁSICA,24.2343
+3204559,Santa Maria de Jetibá,Município,2026,subfuncao,10,10273,SAÚDE,PREVIDÊNCIA COMPLEMENTAR,0.005
+3204559,Santa Maria de Jetibá,Município,2026,subfuncao,10,10302,SAÚDE,ASSISTÊNCIA HOSPITALAR E AMBULATORIAL,37.1175
+3204559,Santa Maria de Jetibá,Município,2026,subfuncao,10,10303,SAÚDE,SUPORTE PROFILÁTICO E TERAPÊUTICO,2.1445
+3204559,Santa Maria de Jetibá,Município,2026,funcao_completa,18,,GESTÃO AMBIENTAL,,2.4123
+3204559,Santa Maria de Jetibá,Município,2026,subfuncao,18,18541,GESTÃO AMBIENTAL,PRESERVAÇÃO E CONSERVAÇÃO AMBIENTAL,0.3364
+3204559,Santa Maria de Jetibá,Município,2026,subfuncao,18,18122,GESTÃO AMBIENTAL,ADMINISTRAÇÃO GERAL,2.0759
+3204559,Santa Maria de Jetibá,Município,2026,funcao_completa,06,,SEGURANÇA PÚBLICA,,2.0795
+3204559,Santa Maria de Jetibá,Município,2026,subfuncao,06,06183,SEGURANÇA PÚBLICA,INFORMAÇÃO E INTELIGÊNCIA,0.0252
+3204559,Santa Maria de Jetibá,Município,2026,subfuncao,06,06122,SEGURANÇA PÚBLICA,ADMINISTRAÇÃO GERAL,1.0093
+3204559,Santa Maria de Jetibá,Município,2026,subfuncao,06,06182,SEGURANÇA PÚBLICA,DEFESA CIVIL,1.045
+3204559,Santa Maria de Jetibá,Município,2026,funcao_completa,13,,CULTURA,,6.3818
+3204559,Santa Maria de Jetibá,Município,2026,subfuncao,13,13122,CULTURA,ADMINISTRAÇÃO GERAL,2.188
+3204559,Santa Maria de Jetibá,Município,2026,subfuncao,13,13695,CULTURA,TURISMO,0.539
+3204559,Santa Maria de Jetibá,Município,2026,subfuncao,13,13392,CULTURA,DIFUSÃO CULTURAL,3.6548
+3204559,Santa Maria de Jetibá,Município,2026,funcao_completa,15,,URBANISMO,,26.1098
+3204559,Santa Maria de Jetibá,Município,2026,subfuncao,15,15122,URBANISMO,ADMINISTRAÇÃO GERAL,13.089
+3204559,Santa Maria de Jetibá,Município,2026,subfuncao,15,15452,URBANISMO,SERVIÇOS URBANOS,8.1925
+3204559,Santa Maria de Jetibá,Município,2026,subfuncao,15,15451,URBANISMO,INFRA-ESTRUTURA URBANA,4.8284
+3204559,Santa Maria de Jetibá,Município,2026,funcao_completa,03,,ESSENCIAL À JUSTIÇA,,1.4972
+3204559,Santa Maria de Jetibá,Município,2026,subfuncao,03,03091,ESSENCIAL À JUSTIÇA,DEFESA DA ORDEM JURÍDICA,0.0569
+3204559,Santa Maria de Jetibá,Município,2026,subfuncao,03,03122,ESSENCIAL À JUSTIÇA,ADMINISTRAÇÃO GERAL,1.4404
+3204559,Santa Maria de Jetibá,Município,2026,funcao_completa,01,,LEGISLATIVA,,6.532
+3204559,Santa Maria de Jetibá,Município,2026,subfuncao,01,01031,LEGISLATIVA,AÇÃO LEGISLATIVA,6.532
+3204559,Santa Maria de Jetibá,Município,2026,funcao_completa,26,,TRANSPORTE,,15.2118
+3204559,Santa Maria de Jetibá,Município,2026,subfuncao,26,26782,TRANSPORTE,TRANSPORTE RODOVIÁRIO,0.0026
+3204559,Santa Maria de Jetibá,Município,2026,subfuncao,26,26122,TRANSPORTE,ADMINISTRAÇÃO GERAL,4.6583
+3204559,Santa Maria de Jetibá,Município,2026,subfuncao,26,26364,TRANSPORTE,ENSINO SUPERIOR,1.098
+3204559,Santa Maria de Jetibá,Município,2026,subfuncao,26,26453,TRANSPORTE,TRANSPORTES COLETIVOS URBANOS,0.1755
+3204559,Santa Maria de Jetibá,Município,2026,subfuncao,26,26606,TRANSPORTE,EXTENSÃO RURAL,9.2774
+3204559,Santa Maria de Jetibá,Município,2026,funcao_completa,27,,DESPORTO E LAZER,,4.8602
+3204559,Santa Maria de Jetibá,Município,2026,subfuncao,27,27122,DESPORTO E LAZER,ADMINISTRAÇÃO GERAL,1.9986
+3204559,Santa Maria de Jetibá,Município,2026,subfuncao,27,27812,DESPORTO E LAZER,DESPORTO COMUNITÁRIO,2.8616
+3204559,Santa Maria de Jetibá,Município,2026,funcao_completa,12,,EDUCAÇÃO,,76.9015
+3204559,Santa Maria de Jetibá,Município,2026,subfuncao,12,12122,EDUCAÇÃO,ADMINISTRAÇÃO GERAL,13.6739
+3204559,Santa Maria de Jetibá,Município,2026,subfuncao,12,12365,EDUCAÇÃO,EDUCAÇÃO INFANTIL,21.8007
+3204559,Santa Maria de Jetibá,Município,2026,subfuncao,12,12361,EDUCAÇÃO,ENSINO FUNDAMENTAL,41.4269
 3204609,Santa Teresa,Município,2019,funcao_destaque,,,Saúde,,27.8709
 3204609,Santa Teresa,Município,2019,funcao_destaque,,,Educação,,22.5955
 3204609,Santa Teresa,Município,2019,funcao_destaque,,,Urbanismo,,13.0246
@@ -29796,71 +30098,6 @@
 3204658,São Domingos do Norte,Município,2025,subfuncao,12,12306,EDUCAÇÃO,ALIMENTAÇÃO E NUTRIÇÃO,0.7409
 3204658,São Domingos do Norte,Município,2025,subfuncao,12,12365,EDUCAÇÃO,EDUCAÇÃO INFANTIL,3.8489
 3204658,São Domingos do Norte,Município,2025,subfuncao,12,12361,EDUCAÇÃO,ENSINO FUNDAMENTAL,20.0331
-3204658,São Domingos do Norte,Município,2026,funcao_destaque,,,Educação,,24.3867
-3204658,São Domingos do Norte,Município,2026,funcao_destaque,,,Saúde,,18.4645
-3204658,São Domingos do Norte,Município,2026,funcao_destaque,,,Administração,,12.3153
-3204658,São Domingos do Norte,Município,2026,funcao_destaque,,,Transporte,,12.0035
-3204658,São Domingos do Norte,Município,2026,funcao_destaque,,,Urbanismo,,8.9152
-3204658,São Domingos do Norte,Município,2026,funcao_destaque,,,Outras Despesas,,14.6629
-3204658,São Domingos do Norte,Município,2026,funcao_completa,28,,ENCARGOS ESPECIAIS,,0.8228
-3204658,São Domingos do Norte,Município,2026,subfuncao,28,28846,ENCARGOS ESPECIAIS,OUTROS ENCARGOS ESPECIAIS,0.7974
-3204658,São Domingos do Norte,Município,2026,subfuncao,28,28845,ENCARGOS ESPECIAIS,OUTRAS TRANSFERÊNCIAS,0.0255
-3204658,São Domingos do Norte,Município,2026,funcao_completa,09,,PREVIDÊNCIA SOCIAL,,1.8292
-3204658,São Domingos do Norte,Município,2026,subfuncao,09,09272,PREVIDÊNCIA SOCIAL,PREVIDÊNCIA DO REGIME ESTATUTÁRIO,1.8292
-3204658,São Domingos do Norte,Município,2026,funcao_completa,08,,ASSISTÊNCIA SOCIAL,,3.2589
-3204658,São Domingos do Norte,Município,2026,subfuncao,08,08241,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA À PESSOA IDOSA,0.0294
-3204658,São Domingos do Norte,Município,2026,subfuncao,08,08245,ASSISTÊNCIA SOCIAL,SERVIÇOS SOCIOASSISTENCIAIS,0.4668
-3204658,São Domingos do Norte,Município,2026,subfuncao,08,08122,ASSISTÊNCIA SOCIAL,ADMINISTRAÇÃO GERAL,0.3885
-3204658,São Domingos do Norte,Município,2026,subfuncao,08,08244,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA COMUNITÁRIA,1.1173
-3204658,São Domingos do Norte,Município,2026,subfuncao,08,08243,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA À CRIANÇA E AO ADOLESCENTE,0.3148
-3204658,São Domingos do Norte,Município,2026,subfuncao,08,08482,ASSISTÊNCIA SOCIAL,HABITAÇÃO URBANA,0.9421
-3204658,São Domingos do Norte,Município,2026,funcao_completa,24,,COMUNICAÇÕES,,0.0075
-3204658,São Domingos do Norte,Município,2026,subfuncao,24,24722,COMUNICAÇÕES,TELECOMUNICAÇÕES,0.0075
-3204658,São Domingos do Norte,Município,2026,funcao_completa,20,,AGRICULTURA,,3.9714
-3204658,São Domingos do Norte,Município,2026,subfuncao,20,20608,AGRICULTURA,PROMOÇÃO DA PRODUÇÃO AGROPECUÁRIA,3.9714
-3204658,São Domingos do Norte,Município,2026,funcao_completa,04,,ADMINISTRAÇÃO,,12.3153
-3204658,São Domingos do Norte,Município,2026,subfuncao,04,04126,ADMINISTRAÇÃO,TECNOLOGIA DA INFORMAÇÃO,0.0747
-3204658,São Domingos do Norte,Município,2026,subfuncao,04,04813,ADMINISTRAÇÃO,LAZER,2.3508
-3204658,São Domingos do Norte,Município,2026,subfuncao,04,04124,ADMINISTRAÇÃO,CONTROLE INTERNO,0.2276
-3204658,São Domingos do Norte,Município,2026,subfuncao,04,04122,ADMINISTRAÇÃO,ADMINISTRAÇÃO GERAL,9.5088
-3204658,São Domingos do Norte,Município,2026,subfuncao,04,04782,ADMINISTRAÇÃO,TRANSPORTE RODOVIÁRIO,0.065
-3204658,São Domingos do Norte,Município,2026,subfuncao,04,04128,ADMINISTRAÇÃO,FORMAÇÃO DE RECURSOS HUMANOS,0.0849
-3204658,São Domingos do Norte,Município,2026,subfuncao,04,04129,ADMINISTRAÇÃO,ADMINISTRAÇÃO DE RECEITAS,0.0035
-3204658,São Domingos do Norte,Município,2026,funcao_completa,10,,SAÚDE,,18.4645
-3204658,São Domingos do Norte,Município,2026,subfuncao,10,10122,SAÚDE,ADMINISTRAÇÃO GERAL,2.2815
-3204658,São Domingos do Norte,Município,2026,subfuncao,10,10272,SAÚDE,PREVIDÊNCIA DO REGIME ESTATUTÁRIO,1.0232
-3204658,São Domingos do Norte,Município,2026,subfuncao,10,10244,SAÚDE,ASSISTÊNCIA COMUNITÁRIA,0.0315
-3204658,São Domingos do Norte,Município,2026,subfuncao,10,10304,SAÚDE,VIGILÂNCIA SANITÁRIA,0.1023
-3204658,São Domingos do Norte,Município,2026,subfuncao,10,10305,SAÚDE,VIGILÂNCIA EPIDEMIOLÓGICA,0.1745
-3204658,São Domingos do Norte,Município,2026,subfuncao,10,10301,SAÚDE,ATENÇÃO BÁSICA,12.9715
-3204658,São Domingos do Norte,Município,2026,subfuncao,10,10302,SAÚDE,ASSISTÊNCIA HOSPITALAR E AMBULATORIAL,1.247
-3204658,São Domingos do Norte,Município,2026,subfuncao,10,10303,SAÚDE,SUPORTE PROFILÁTICO E TERAPÊUTICO,0.6331
-3204658,São Domingos do Norte,Município,2026,funcao_completa,18,,GESTÃO AMBIENTAL,,0.2785
-3204658,São Domingos do Norte,Município,2026,subfuncao,18,18541,GESTÃO AMBIENTAL,PRESERVAÇÃO E CONSERVAÇÃO AMBIENTAL,0.056
-3204658,São Domingos do Norte,Município,2026,subfuncao,18,18542,GESTÃO AMBIENTAL,CONTROLE AMBIENTAL,0.2224
-3204658,São Domingos do Norte,Município,2026,funcao_completa,17,,SANEAMENTO,,1.8365
-3204658,São Domingos do Norte,Município,2026,subfuncao,17,17512,SANEAMENTO,SANEAMENTO BÁSICO URBANO,1.8365
-3204658,São Domingos do Norte,Município,2026,funcao_completa,13,,CULTURA,,0.129
-3204658,São Domingos do Norte,Município,2026,subfuncao,13,13392,CULTURA,DIFUSÃO CULTURAL,0.129
-3204658,São Domingos do Norte,Município,2026,funcao_completa,15,,URBANISMO,,8.9152
-3204658,São Domingos do Norte,Município,2026,subfuncao,15,15452,URBANISMO,SERVIÇOS URBANOS,1.4912
-3204658,São Domingos do Norte,Município,2026,subfuncao,15,15451,URBANISMO,INFRA-ESTRUTURA URBANA,7.424
-3204658,São Domingos do Norte,Município,2026,funcao_completa,03,,ESSENCIAL À JUSTIÇA,,0.0216
-3204658,São Domingos do Norte,Município,2026,subfuncao,03,03091,ESSENCIAL À JUSTIÇA,DEFESA DA ORDEM JURÍDICA,0.0023
-3204658,São Domingos do Norte,Município,2026,subfuncao,03,03122,ESSENCIAL À JUSTIÇA,ADMINISTRAÇÃO GERAL,0.0193
-3204658,São Domingos do Norte,Município,2026,funcao_completa,01,,LEGISLATIVA,,1.6197
-3204658,São Domingos do Norte,Município,2026,subfuncao,01,01031,LEGISLATIVA,AÇÃO LEGISLATIVA,1.5993
-3204658,São Domingos do Norte,Município,2026,subfuncao,01,01126,LEGISLATIVA,TECNOLOGIA DA INFORMAÇÃO,0.0204
-3204658,São Domingos do Norte,Município,2026,funcao_completa,26,,TRANSPORTE,,12.0035
-3204658,São Domingos do Norte,Município,2026,subfuncao,26,26782,TRANSPORTE,TRANSPORTE RODOVIÁRIO,12.0035
-3204658,São Domingos do Norte,Município,2026,funcao_completa,27,,DESPORTO E LAZER,,0.8877
-3204658,São Domingos do Norte,Município,2026,subfuncao,27,27812,DESPORTO E LAZER,DESPORTO COMUNITÁRIO,0.8877
-3204658,São Domingos do Norte,Município,2026,funcao_completa,12,,EDUCAÇÃO,,24.3867
-3204658,São Domingos do Norte,Município,2026,subfuncao,12,12122,EDUCAÇÃO,ADMINISTRAÇÃO GERAL,1.5908
-3204658,São Domingos do Norte,Município,2026,subfuncao,12,12364,EDUCAÇÃO,ENSINO SUPERIOR,0.3049
-3204658,São Domingos do Norte,Município,2026,subfuncao,12,12306,EDUCAÇÃO,ALIMENTAÇÃO E NUTRIÇÃO,0.7109
-3204658,São Domingos do Norte,Município,2026,subfuncao,12,12365,EDUCAÇÃO,EDUCAÇÃO INFANTIL,3.9352
-3204658,São Domingos do Norte,Município,2026,subfuncao,12,12361,EDUCAÇÃO,ENSINO FUNDAMENTAL,17.8449
 3204708,São Gabriel da Palha,Município,2019,funcao_destaque,,,Saúde,,25.0629
 3204708,São Gabriel da Palha,Município,2019,funcao_destaque,,,Educação,,24.8663
 3204708,São Gabriel da Palha,Município,2019,funcao_destaque,,,Administração,,12.6355
@@ -30372,70 +30609,6 @@
 3204708,São Gabriel da Palha,Município,2026,funcao_destaque,,,Administração,,18.9956
 3204708,São Gabriel da Palha,Município,2026,funcao_destaque,,,Urbanismo,,13.6966
 3204708,São Gabriel da Palha,Município,2026,funcao_destaque,,,Outras Despesas,,47.7663
-3204708,São Gabriel da Palha,Município,2026,funcao_completa,09,,PREVIDÊNCIA SOCIAL,,23.5026
-3204708,São Gabriel da Palha,Município,2026,subfuncao,09,09272,PREVIDÊNCIA SOCIAL,PREVIDÊNCIA DO REGIME ESTATUTÁRIO,23.1554
-3204708,São Gabriel da Palha,Município,2026,subfuncao,09,09122,PREVIDÊNCIA SOCIAL,ADMINISTRAÇÃO GERAL,0.3472
-3204708,São Gabriel da Palha,Município,2026,funcao_completa,28,,ENCARGOS ESPECIAIS,,6.6773
-3204708,São Gabriel da Palha,Município,2026,subfuncao,28,28846,ENCARGOS ESPECIAIS,OUTROS ENCARGOS ESPECIAIS,6.6773
-3204708,São Gabriel da Palha,Município,2026,funcao_completa,08,,ASSISTÊNCIA SOCIAL,,6.7037
-3204708,São Gabriel da Palha,Município,2026,subfuncao,08,08241,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA À PESSOA IDOSA,0.1392
-3204708,São Gabriel da Palha,Município,2026,subfuncao,08,08242,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA À PESSOA COM DEFICIÊNCIA,0.6425
-3204708,São Gabriel da Palha,Município,2026,subfuncao,08,08244,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA COMUNITÁRIA,4.6532
-3204708,São Gabriel da Palha,Município,2026,subfuncao,08,08243,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA À CRIANÇA E AO ADOLESCENTE,1.2688
-3204708,São Gabriel da Palha,Município,2026,funcao_completa,20,,AGRICULTURA,,3.4679
-3204708,São Gabriel da Palha,Município,2026,subfuncao,20,20608,AGRICULTURA,PROMOÇÃO DA PRODUÇÃO AGROPECUÁRIA,1.195
-3204708,São Gabriel da Palha,Município,2026,subfuncao,20,20122,AGRICULTURA,ADMINISTRAÇÃO GERAL,2.273
-3204708,São Gabriel da Palha,Município,2026,funcao_completa,16,,HABITAÇÃO,,0.1259
-3204708,São Gabriel da Palha,Município,2026,subfuncao,16,16482,HABITAÇÃO,HABITAÇÃO URBANA,0.1259
-3204708,São Gabriel da Palha,Município,2026,funcao_completa,04,,ADMINISTRAÇÃO,,18.9956
-3204708,São Gabriel da Palha,Município,2026,subfuncao,04,04123,ADMINISTRAÇÃO,ADMINISTRAÇÃO FINANCEIRA,2.1326
-3204708,São Gabriel da Palha,Município,2026,subfuncao,04,04092,ADMINISTRAÇÃO,REPRESENTAÇÃO JUDICIAL E EXTRAJUDICIAL,1.0581
-3204708,São Gabriel da Palha,Município,2026,subfuncao,04,04121,ADMINISTRAÇÃO,PLANEJAMENTO E ORÇAMENTO,0.5073
-3204708,São Gabriel da Palha,Município,2026,subfuncao,04,04061,ADMINISTRAÇÃO,AÇÃO JUDICIÁRIA,2.1531
-3204708,São Gabriel da Palha,Município,2026,subfuncao,04,04124,ADMINISTRAÇÃO,CONTROLE INTERNO,0.5943
-3204708,São Gabriel da Palha,Município,2026,subfuncao,04,04131,ADMINISTRAÇÃO,COMUNICAÇÃO SOCIAL,0.4011
-3204708,São Gabriel da Palha,Município,2026,subfuncao,04,04122,ADMINISTRAÇÃO,ADMINISTRAÇÃO GERAL,12.004
-3204708,São Gabriel da Palha,Município,2026,subfuncao,04,04183,ADMINISTRAÇÃO,INFORMAÇÃO E INTELIGÊNCIA,0.1421
-3204708,São Gabriel da Palha,Município,2026,subfuncao,04,04128,ADMINISTRAÇÃO,FORMAÇÃO DE RECURSOS HUMANOS,0.003
-3204708,São Gabriel da Palha,Município,2026,funcao_completa,10,,SAÚDE,,44.8534
-3204708,São Gabriel da Palha,Município,2026,subfuncao,10,10304,SAÚDE,VIGILÂNCIA SANITÁRIA,0.0106
-3204708,São Gabriel da Palha,Município,2026,subfuncao,10,10305,SAÚDE,VIGILÂNCIA EPIDEMIOLÓGICA,1.3481
-3204708,São Gabriel da Palha,Município,2026,subfuncao,10,10301,SAÚDE,ATENÇÃO BÁSICA,20.5617
-3204708,São Gabriel da Palha,Município,2026,subfuncao,10,10302,SAÚDE,ASSISTÊNCIA HOSPITALAR E AMBULATORIAL,20.5314
-3204708,São Gabriel da Palha,Município,2026,subfuncao,10,10303,SAÚDE,SUPORTE PROFILÁTICO E TERAPÊUTICO,2.4016
-3204708,São Gabriel da Palha,Município,2026,funcao_completa,18,,GESTÃO AMBIENTAL,,0.6086
-3204708,São Gabriel da Palha,Município,2026,subfuncao,18,18122,GESTÃO AMBIENTAL,ADMINISTRAÇÃO GERAL,0.3081
-3204708,São Gabriel da Palha,Município,2026,subfuncao,18,18542,GESTÃO AMBIENTAL,CONTROLE AMBIENTAL,0.3006
-3204708,São Gabriel da Palha,Município,2026,funcao_completa,17,,SANEAMENTO,,13.5349
-3204708,São Gabriel da Palha,Município,2026,subfuncao,17,17512,SANEAMENTO,SANEAMENTO BÁSICO URBANO,13.5349
-3204708,São Gabriel da Palha,Município,2026,funcao_completa,13,,CULTURA,,5.7578
-3204708,São Gabriel da Palha,Município,2026,subfuncao,13,13122,CULTURA,ADMINISTRAÇÃO GERAL,0.6393
-3204708,São Gabriel da Palha,Município,2026,subfuncao,13,13392,CULTURA,DIFUSÃO CULTURAL,5.1184
-3204708,São Gabriel da Palha,Município,2026,funcao_completa,06,,SEGURANÇA PÚBLICA,,0.1937
-3204708,São Gabriel da Palha,Município,2026,subfuncao,06,06182,SEGURANÇA PÚBLICA,DEFESA CIVIL,0.0525
-3204708,São Gabriel da Palha,Município,2026,subfuncao,06,06153,SEGURANÇA PÚBLICA,DEFESA TERRESTRE,0.1412
-3204708,São Gabriel da Palha,Município,2026,funcao_completa,11,,TRABALHO,,0.0056
-3204708,São Gabriel da Palha,Município,2026,subfuncao,11,11333,TRABALHO,EMPREGABILIDADE,0.0056
-3204708,São Gabriel da Palha,Município,2026,funcao_completa,15,,URBANISMO,,13.6966
-3204708,São Gabriel da Palha,Município,2026,subfuncao,15,15122,URBANISMO,ADMINISTRAÇÃO GERAL,2.7218
-3204708,São Gabriel da Palha,Município,2026,subfuncao,15,15452,URBANISMO,SERVIÇOS URBANOS,0.0803
-3204708,São Gabriel da Palha,Município,2026,subfuncao,15,15451,URBANISMO,INFRA-ESTRUTURA URBANA,10.8945
-3204708,São Gabriel da Palha,Município,2026,funcao_completa,01,,LEGISLATIVA,,6.8713
-3204708,São Gabriel da Palha,Município,2026,subfuncao,01,01031,LEGISLATIVA,AÇÃO LEGISLATIVA,6.8713
-3204708,São Gabriel da Palha,Município,2026,funcao_completa,26,,TRANSPORTE,,2.381
-3204708,São Gabriel da Palha,Município,2026,subfuncao,26,26782,TRANSPORTE,TRANSPORTE RODOVIÁRIO,2.381
-3204708,São Gabriel da Palha,Município,2026,funcao_completa,23,,COMÉRCIO E SERVIÇOS,,0.572
-3204708,São Gabriel da Palha,Município,2026,subfuncao,23,23691,COMÉRCIO E SERVIÇOS,PROMOÇÃO COMERCIAL,0.462
-3204708,São Gabriel da Palha,Município,2026,subfuncao,23,23122,COMÉRCIO E SERVIÇOS,ADMINISTRAÇÃO GERAL,0.11
-3204708,São Gabriel da Palha,Município,2026,funcao_completa,22,,INDÚSTRIA,,0.0009
-3204708,São Gabriel da Palha,Município,2026,subfuncao,22,22661,INDÚSTRIA,PROMOÇÃO INDUSTRIAL,0.0009
-3204708,São Gabriel da Palha,Município,2026,funcao_completa,27,,DESPORTO E LAZER,,0.8656
-3204708,São Gabriel da Palha,Município,2026,subfuncao,27,27122,DESPORTO E LAZER,ADMINISTRAÇÃO GERAL,0.793
-3204708,São Gabriel da Palha,Município,2026,subfuncao,27,27812,DESPORTO E LAZER,DESPORTO COMUNITÁRIO,0.0726
-3204708,São Gabriel da Palha,Município,2026,funcao_completa,12,,EDUCAÇÃO,,47.7991
-3204708,São Gabriel da Palha,Município,2026,subfuncao,12,12364,EDUCAÇÃO,ENSINO SUPERIOR,0.0493
-3204708,São Gabriel da Palha,Município,2026,subfuncao,12,12365,EDUCAÇÃO,EDUCAÇÃO INFANTIL,14.452
-3204708,São Gabriel da Palha,Município,2026,subfuncao,12,12361,EDUCAÇÃO,ENSINO FUNDAMENTAL,33.2979
 3204807,São José do Calçado,Município,2019,funcao_destaque,,,Educação,,9.2355
 3204807,São José do Calçado,Município,2019,funcao_destaque,,,Saúde,,6.7608
 3204807,São José do Calçado,Município,2019,funcao_destaque,,,Previdência Social,,5.461
