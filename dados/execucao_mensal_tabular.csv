@@ -4558,6 +4558,7 @@
 3203353,Marilândia,Município,2026,8,Ago,Ago/2026,,,,,8.7474,9.3342,10.4132,7.901,1.4332
 3203353,Marilândia,Município,2026,9,Set,Set/2026,,,,,18.33,14.4291,14.1631,12.4525,1.9766
 3203353,Marilândia,Município,2026,10,Out,Out/2026,,,,,9.232,8.4244,7.8281,7.8002,0.6242
+3203353,Marilândia,Município,2026,11,Nov,Nov/2026,,,,,10.4056,9.5046,10.1787,7.6616,1.843
 3203403,Mimoso do Sul,Município,2019,1,Jan,Jan/2019,,,,,22.0498,5.7081,3.7699,5.5569,0.1512
 3203403,Mimoso do Sul,Município,2019,2,Fev,Fev/2019,,,,,4.5551,5.1593,5.4834,4.7812,0.3782
 3203403,Mimoso do Sul,Município,2019,3,Mar,Mar/2019,,,,,4.2487,5.6815,5.0088,5.492,0.1895
@@ -6257,17 +6258,17 @@
 3204658,São Domingos do Norte,Município,2025,10,Out,Out/2025,,,,,6.4414,7.2382,7.9615,5.4401,1.7981
 3204658,São Domingos do Norte,Município,2025,11,Nov,Nov/2025,,,,,6.1445,6.6032,6.5486,5.3074,1.2959
 3204658,São Domingos do Norte,Município,2025,12,Dez,Dez/2025,,,,,7.3407,12.3425,12.6401,10.0988,2.2437
-3204658,São Domingos do Norte,Município,2026,1,Jan,Jan/2026,,,,,13.9452,3.3293,2.4778,,
-3204658,São Domingos do Norte,Município,2026,2,Fev,Fev/2026,,,,,6.5935,5.4681,4.2752,,
-3204658,São Domingos do Norte,Município,2026,3,Mar,Mar/2026,,,,,9.3217,9.5071,7.7425,,
-3204658,São Domingos do Norte,Município,2026,4,Abr,Abr/2026,,,,,9.5648,7.8881,8.8888,,
-3204658,São Domingos do Norte,Município,2026,5,Mai,Mai/2026,,,,,7.4112,8.9399,8.6003,,
-3204658,São Domingos do Norte,Município,2026,6,Jun,Jun/2026,,,,,10.1291,10.1455,8.8728,,
-3204658,São Domingos do Norte,Município,2026,7,Jul,Jul/2026,,,,,8.4859,8.2655,11.0764,,
-3204658,São Domingos do Norte,Município,2026,8,Ago,Ago/2026,,,,,10.1512,13.8083,12.1746,,
-3204658,São Domingos do Norte,Município,2026,9,Set,Set/2026,,,,,8.4166,9.0979,10.2869,,
-3204658,São Domingos do Norte,Município,2026,10,Out,Out/2026,,,,,6.1604,7.2434,7.7725,,
-3204658,São Domingos do Norte,Município,2026,11,Nov,Nov/2026,,,,,7.0405,7.0552,5.7803,,
+3204658,São Domingos do Norte,Município,2026,1,Jan,Jan/2026,,,,,13.9452,3.3293,2.4778,3.0563,0.273
+3204658,São Domingos do Norte,Município,2026,2,Fev,Fev/2026,,,,,6.5935,5.4681,4.2752,5.0378,0.4303
+3204658,São Domingos do Norte,Município,2026,3,Mar,Mar/2026,,,,,9.3217,9.5071,7.7425,5.7608,3.7462
+3204658,São Domingos do Norte,Município,2026,4,Abr,Abr/2026,,,,,9.5648,7.8881,8.8888,5.8469,2.0412
+3204658,São Domingos do Norte,Município,2026,5,Mai,Mai/2026,,,,,7.4112,8.9399,8.6003,6.3911,2.5488
+3204658,São Domingos do Norte,Município,2026,6,Jun,Jun/2026,,,,,10.1291,10.1455,8.8728,7.8632,2.2823
+3204658,São Domingos do Norte,Município,2026,7,Jul,Jul/2026,,,,,8.4859,8.2655,11.0764,6.321,1.9445
+3204658,São Domingos do Norte,Município,2026,8,Ago,Ago/2026,,,,,10.1512,13.8083,12.1746,8.2531,5.5552
+3204658,São Domingos do Norte,Município,2026,9,Set,Set/2026,,,,,8.4166,9.0979,10.2869,5.9141,3.1838
+3204658,São Domingos do Norte,Município,2026,10,Out,Out/2026,,,,,6.1604,7.2434,7.7725,5.9587,1.2847
+3204658,São Domingos do Norte,Município,2026,11,Nov,Nov/2026,,,,,7.0405,7.0552,5.7803,6.7017,0.3535
 3204708,São Gabriel da Palha,Município,2019,1,Jan,Jan/2019,,,,,39.3189,6.8368,5.9896,6.1865,0.6504
 3204708,São Gabriel da Palha,Município,2019,2,Fev,Fev/2019,,,,,5.2275,7.9155,7.2578,7.3298,0.5857
 3204708,São Gabriel da Palha,Município,2019,3,Mar,Mar/2019,,,,,6.1386,9.8109,9.8512,7.9461,1.8648
