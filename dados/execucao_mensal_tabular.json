@@ -27177,7 +27177,7 @@
     "despesa_liquidada_mensal_mi": 50.3261,
     "despesa_paga_mensal_mi": 47.7842,
     "despesa_corrente_mensal_mi": 49.1589,
-    "despesa_capital_mensal_mi": 1.1672
+    "despesa_capital_mensal_mi": null
   },
   {
     "codigo_ibge": "3201209",
@@ -27195,7 +27195,7 @@
     "despesa_liquidada_mensal_mi": 73.0356,
     "despesa_paga_mensal_mi": 65.5106,
     "despesa_corrente_mensal_mi": 71.0375,
-    "despesa_capital_mensal_mi": 1.998
+    "despesa_capital_mensal_mi": null
   },
   {
     "codigo_ibge": "3201209",
@@ -27213,7 +27213,7 @@
     "despesa_liquidada_mensal_mi": 82.2705,
     "despesa_paga_mensal_mi": 84.1735,
     "despesa_corrente_mensal_mi": 78.3328,
-    "despesa_capital_mensal_mi": 3.9376
+    "despesa_capital_mensal_mi": null
   },
   {
     "codigo_ibge": "3201209",
@@ -27231,7 +27231,7 @@
     "despesa_liquidada_mensal_mi": 77.1117,
     "despesa_paga_mensal_mi": 79.1199,
     "despesa_corrente_mensal_mi": 74.2708,
-    "despesa_capital_mensal_mi": 2.8409
+    "despesa_capital_mensal_mi": null
   },
   {
     "codigo_ibge": "3201209",
@@ -27249,7 +27249,7 @@
     "despesa_liquidada_mensal_mi": 83.695,
     "despesa_paga_mensal_mi": 83.9067,
     "despesa_corrente_mensal_mi": 79.0895,
-    "despesa_capital_mensal_mi": 4.6056
+    "despesa_capital_mensal_mi": null
   },
   {
     "codigo_ibge": "3201209",
@@ -27267,7 +27267,7 @@
     "despesa_liquidada_mensal_mi": 85.5718,
     "despesa_paga_mensal_mi": 83.6244,
     "despesa_corrente_mensal_mi": 82.9642,
-    "despesa_capital_mensal_mi": 2.6076
+    "despesa_capital_mensal_mi": null
   },
   {
     "codigo_ibge": "3201209",
@@ -27285,7 +27285,7 @@
     "despesa_liquidada_mensal_mi": 82.4908,
     "despesa_paga_mensal_mi": 83.0483,
     "despesa_corrente_mensal_mi": 77.1358,
-    "despesa_capital_mensal_mi": 5.355
+    "despesa_capital_mensal_mi": null
   },
   {
     "codigo_ibge": "3201209",
@@ -27303,7 +27303,7 @@
     "despesa_liquidada_mensal_mi": 92.7226,
     "despesa_paga_mensal_mi": 94.0047,
     "despesa_corrente_mensal_mi": 85.4249,
-    "despesa_capital_mensal_mi": 7.2976
+    "despesa_capital_mensal_mi": null
   },
   {
     "codigo_ibge": "3201209",
@@ -27321,7 +27321,7 @@
     "despesa_liquidada_mensal_mi": 97.4255,
     "despesa_paga_mensal_mi": 91.9777,
     "despesa_corrente_mensal_mi": 88.2925,
-    "despesa_capital_mensal_mi": 9.1331
+    "despesa_capital_mensal_mi": null
   },
   {
     "codigo_ibge": "3201209",
@@ -27339,7 +27339,7 @@
     "despesa_liquidada_mensal_mi": 85.4019,
     "despesa_paga_mensal_mi": 90.1295,
     "despesa_corrente_mensal_mi": 79.22,
-    "despesa_capital_mensal_mi": 6.182
+    "despesa_capital_mensal_mi": null
   },
   {
     "codigo_ibge": "3201209",
@@ -27357,7 +27357,7 @@
     "despesa_liquidada_mensal_mi": 82.3424,
     "despesa_paga_mensal_mi": 82.8224,
     "despesa_corrente_mensal_mi": 77.8554,
-    "despesa_capital_mensal_mi": 4.4869
+    "despesa_capital_mensal_mi": null
   },
   {
     "codigo_ibge": "3201308",
@@ -57957,7 +57957,7 @@
     "despesa_liquidada_mensal_mi": 8.3801,
     "despesa_paga_mensal_mi": 7.2435,
     "despesa_corrente_mensal_mi": 7.7152,
-    "despesa_capital_mensal_mi": 0.6649
+    "despesa_capital_mensal_mi": null
   },
   {
     "codigo_ibge": "3202603",
@@ -57975,7 +57975,7 @@
     "despesa_liquidada_mensal_mi": 8.6704,
     "despesa_paga_mensal_mi": 8.7388,
     "despesa_corrente_mensal_mi": 8.659,
-    "despesa_capital_mensal_mi": 0.0114
+    "despesa_capital_mensal_mi": null
   },
   {
     "codigo_ibge": "3202603",
@@ -57993,7 +57993,7 @@
     "despesa_liquidada_mensal_mi": 8.8163,
     "despesa_paga_mensal_mi": 8.7099,
     "despesa_corrente_mensal_mi": 8.2369,
-    "despesa_capital_mensal_mi": 0.5793
+    "despesa_capital_mensal_mi": null
   },
   {
     "codigo_ibge": "3202603",
@@ -58011,7 +58011,7 @@
     "despesa_liquidada_mensal_mi": 11.2854,
     "despesa_paga_mensal_mi": 11.2054,
     "despesa_corrente_mensal_mi": 9.8971,
-    "despesa_capital_mensal_mi": 1.3883
+    "despesa_capital_mensal_mi": null
   },
   {
     "codigo_ibge": "3202603",
@@ -58029,7 +58029,7 @@
     "despesa_liquidada_mensal_mi": 10.0924,
     "despesa_paga_mensal_mi": 9.7727,
     "despesa_corrente_mensal_mi": 9.1795,
-    "despesa_capital_mensal_mi": 0.9129
+    "despesa_capital_mensal_mi": null
   },
   {
     "codigo_ibge": "3202603",
@@ -58047,7 +58047,7 @@
     "despesa_liquidada_mensal_mi": 13.4133,
     "despesa_paga_mensal_mi": 13.1329,
     "despesa_corrente_mensal_mi": 11.4484,
-    "despesa_capital_mensal_mi": 1.9649
+    "despesa_capital_mensal_mi": null
   },
   {
     "codigo_ibge": "3202603",
@@ -58065,7 +58065,7 @@
     "despesa_liquidada_mensal_mi": 14.9386,
     "despesa_paga_mensal_mi": 14.785,
     "despesa_corrente_mensal_mi": 12.6686,
-    "despesa_capital_mensal_mi": 2.2699
+    "despesa_capital_mensal_mi": null
   },
   {
     "codigo_ibge": "3202603",
@@ -58083,7 +58083,7 @@
     "despesa_liquidada_mensal_mi": 12.0433,
     "despesa_paga_mensal_mi": 12.7564,
     "despesa_corrente_mensal_mi": 11.0402,
-    "despesa_capital_mensal_mi": 1.0031
+    "despesa_capital_mensal_mi": null
   },
   {
     "codigo_ibge": "3202603",
@@ -58101,7 +58101,7 @@
     "despesa_liquidada_mensal_mi": 12.8594,
     "despesa_paga_mensal_mi": 13.2293,
     "despesa_corrente_mensal_mi": 11.1108,
-    "despesa_capital_mensal_mi": 1.7486
+    "despesa_capital_mensal_mi": null
   },
   {
     "codigo_ibge": "3202603",
@@ -58119,7 +58119,7 @@
     "despesa_liquidada_mensal_mi": 13.5703,
     "despesa_paga_mensal_mi": 13.6153,
     "despesa_corrente_mensal_mi": 11.8815,
-    "despesa_capital_mensal_mi": 1.6888
+    "despesa_capital_mensal_mi": null
   },
   {
     "codigo_ibge": "3202603",
@@ -58137,7 +58137,7 @@
     "despesa_liquidada_mensal_mi": 12.5766,
     "despesa_paga_mensal_mi": 12.6044,
     "despesa_corrente_mensal_mi": 11.5635,
-    "despesa_capital_mensal_mi": 1.0131
+    "despesa_capital_mensal_mi": null
   },
   {
     "codigo_ibge": "3202652",
@@ -59666,7 +59666,7 @@
     "despesa_empenhada_mensal_mi": 35.2643,
     "despesa_liquidada_mensal_mi": 5.5443,
     "despesa_paga_mensal_mi": 4.6239,
-    "despesa_corrente_mensal_mi": null,
+    "despesa_corrente_mensal_mi": 5.4082,
     "despesa_capital_mensal_mi": 0.1361
   },
   {
@@ -59684,7 +59684,7 @@
     "despesa_empenhada_mensal_mi": 19.6771,
     "despesa_liquidada_mensal_mi": 7.2502,
     "despesa_paga_mensal_mi": 5.9912,
-    "despesa_corrente_mensal_mi": null,
+    "despesa_corrente_mensal_mi": 6.9961,
     "despesa_capital_mensal_mi": 0.2541
   },
   {
@@ -59702,7 +59702,7 @@
     "despesa_empenhada_mensal_mi": 12.6913,
     "despesa_liquidada_mensal_mi": 8.5986,
     "despesa_paga_mensal_mi": 7.3677,
-    "despesa_corrente_mensal_mi": null,
+    "despesa_corrente_mensal_mi": 7.7652,
     "despesa_capital_mensal_mi": 0.8334
   },
   {
@@ -59720,7 +59720,7 @@
     "despesa_empenhada_mensal_mi": 5.9939,
     "despesa_liquidada_mensal_mi": 9.8395,
     "despesa_paga_mensal_mi": 10.2419,
-    "despesa_corrente_mensal_mi": null,
+    "despesa_corrente_mensal_mi": 9.1281,
     "despesa_capital_mensal_mi": 0.7113
   },
   {
@@ -59738,7 +59738,7 @@
     "despesa_empenhada_mensal_mi": 0.8677,
     "despesa_liquidada_mensal_mi": 9.2736,
     "despesa_paga_mensal_mi": 7.9551,
-    "despesa_corrente_mensal_mi": null,
+    "despesa_corrente_mensal_mi": 8.1009,
     "despesa_capital_mensal_mi": 1.1728
   },
   {
@@ -59756,7 +59756,7 @@
     "despesa_empenhada_mensal_mi": 13.8077,
     "despesa_liquidada_mensal_mi": 9.4506,
     "despesa_paga_mensal_mi": 10.5959,
-    "despesa_corrente_mensal_mi": null,
+    "despesa_corrente_mensal_mi": 8.5114,
     "despesa_capital_mensal_mi": 0.9392
   },
   {
@@ -59774,7 +59774,7 @@
     "despesa_empenhada_mensal_mi": 6.3409,
     "despesa_liquidada_mensal_mi": 9.4691,
     "despesa_paga_mensal_mi": 9.3973,
-    "despesa_corrente_mensal_mi": null,
+    "despesa_corrente_mensal_mi": 8.2662,
     "despesa_capital_mensal_mi": 1.2029
   },
   {
@@ -59792,7 +59792,7 @@
     "despesa_empenhada_mensal_mi": 13.6915,
     "despesa_liquidada_mensal_mi": 9.048,
     "despesa_paga_mensal_mi": 9.7799,
-    "despesa_corrente_mensal_mi": null,
+    "despesa_corrente_mensal_mi": 8.0211,
     "despesa_capital_mensal_mi": 1.0269
   },
   {
@@ -59810,7 +59810,7 @@
     "despesa_empenhada_mensal_mi": 12.0512,
     "despesa_liquidada_mensal_mi": 9.6921,
     "despesa_paga_mensal_mi": 9.9653,
-    "despesa_corrente_mensal_mi": null,
+    "despesa_corrente_mensal_mi": 7.9412,
     "despesa_capital_mensal_mi": 1.7509
   },
   {
@@ -59828,7 +59828,7 @@
     "despesa_empenhada_mensal_mi": 2.2688,
     "despesa_liquidada_mensal_mi": 8.8914,
     "despesa_paga_mensal_mi": 8.9987,
-    "despesa_corrente_mensal_mi": null,
+    "despesa_corrente_mensal_mi": 8.1526,
     "despesa_capital_mensal_mi": 0.7388
   },
   {
@@ -59846,7 +59846,7 @@
     "despesa_empenhada_mensal_mi": 4.4178,
     "despesa_liquidada_mensal_mi": 9.0935,
     "despesa_paga_mensal_mi": 8.3296,
-    "despesa_corrente_mensal_mi": null,
+    "despesa_corrente_mensal_mi": 7.5722,
     "despesa_capital_mensal_mi": 1.5213
   },
   {
