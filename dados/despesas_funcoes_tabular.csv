@@ -414,55 +414,6 @@
 3200102,Afonso Cláudio,Município,2026,funcao_destaque,,,Administração,,18.1616
 3200102,Afonso Cláudio,Município,2026,funcao_destaque,,,Assistência Social,,9.3682
 3200102,Afonso Cláudio,Município,2026,funcao_destaque,,,Outras Despesas,,13.9294
-3200102,Afonso Cláudio,Município,2026,funcao_completa,28,,ENCARGOS ESPECIAIS,,1.8564
-3200102,Afonso Cláudio,Município,2026,subfuncao,28,28846,ENCARGOS ESPECIAIS,OUTROS ENCARGOS ESPECIAIS,1.8564
-3200102,Afonso Cláudio,Município,2026,funcao_completa,08,,ASSISTÊNCIA SOCIAL,,9.3682
-3200102,Afonso Cláudio,Município,2026,subfuncao,08,08246,ASSISTÊNCIA SOCIAL,SEGURANÇA DE RENDA,0.0262
-3200102,Afonso Cláudio,Município,2026,subfuncao,08,08245,ASSISTÊNCIA SOCIAL,SERVIÇOS SOCIOASSISTENCIAIS,2.1033
-3200102,Afonso Cláudio,Município,2026,subfuncao,08,08244,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA COMUNITÁRIA,6.8826
-3200102,Afonso Cláudio,Município,2026,subfuncao,08,08243,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA À CRIANÇA E AO ADOLESCENTE,0.1861
-3200102,Afonso Cláudio,Município,2026,subfuncao,08,08482,ASSISTÊNCIA SOCIAL,HABITAÇÃO URBANA,0.17
-3200102,Afonso Cláudio,Município,2026,funcao_completa,20,,AGRICULTURA,,2.2167
-3200102,Afonso Cláudio,Município,2026,subfuncao,20,20605,AGRICULTURA,ABASTECIMENTO,0.041
-3200102,Afonso Cláudio,Município,2026,subfuncao,20,20122,AGRICULTURA,ADMINISTRAÇÃO GERAL,2.1757
-3200102,Afonso Cláudio,Município,2026,funcao_completa,16,,HABITAÇÃO,,0.1286
-3200102,Afonso Cláudio,Município,2026,subfuncao,16,16482,HABITAÇÃO,HABITAÇÃO URBANA,0.1286
-3200102,Afonso Cláudio,Município,2026,funcao_completa,04,,ADMINISTRAÇÃO,,18.1616
-3200102,Afonso Cláudio,Município,2026,subfuncao,04,04126,ADMINISTRAÇÃO,TECNOLOGIA DA INFORMAÇÃO,0.5091
-3200102,Afonso Cláudio,Município,2026,subfuncao,04,04123,ADMINISTRAÇÃO,ADMINISTRAÇÃO FINANCEIRA,2.7459
-3200102,Afonso Cláudio,Município,2026,subfuncao,04,04124,ADMINISTRAÇÃO,CONTROLE INTERNO,0.4881
-3200102,Afonso Cláudio,Município,2026,subfuncao,04,04122,ADMINISTRAÇÃO,ADMINISTRAÇÃO GERAL,14.0872
-3200102,Afonso Cláudio,Município,2026,subfuncao,04,04695,ADMINISTRAÇÃO,TURISMO,0.3314
-3200102,Afonso Cláudio,Município,2026,funcao_completa,10,,SAÚDE,,44.0405
-3200102,Afonso Cláudio,Município,2026,subfuncao,10,10122,SAÚDE,ADMINISTRAÇÃO GERAL,9.2229
-3200102,Afonso Cláudio,Município,2026,subfuncao,10,10304,SAÚDE,VIGILÂNCIA SANITÁRIA,0.5709
-3200102,Afonso Cláudio,Município,2026,subfuncao,10,10305,SAÚDE,VIGILÂNCIA EPIDEMIOLÓGICA,1.1471
-3200102,Afonso Cláudio,Município,2026,subfuncao,10,10301,SAÚDE,ATENÇÃO BÁSICA,14.9385
-3200102,Afonso Cláudio,Município,2026,subfuncao,10,10302,SAÚDE,ASSISTÊNCIA HOSPITALAR E AMBULATORIAL,17.5414
-3200102,Afonso Cláudio,Município,2026,subfuncao,10,10303,SAÚDE,SUPORTE PROFILÁTICO E TERAPÊUTICO,0.6197
-3200102,Afonso Cláudio,Município,2026,funcao_completa,18,,GESTÃO AMBIENTAL,,1.0501
-3200102,Afonso Cláudio,Município,2026,subfuncao,18,18541,GESTÃO AMBIENTAL,PRESERVAÇÃO E CONSERVAÇÃO AMBIENTAL,1.0501
-3200102,Afonso Cláudio,Município,2026,funcao_completa,17,,SANEAMENTO,,0.3533
-3200102,Afonso Cláudio,Município,2026,subfuncao,17,17512,SANEAMENTO,SANEAMENTO BÁSICO URBANO,0.3533
-3200102,Afonso Cláudio,Município,2026,funcao_completa,13,,CULTURA,,0.298
-3200102,Afonso Cláudio,Município,2026,subfuncao,13,13392,CULTURA,DIFUSÃO CULTURAL,0.298
-3200102,Afonso Cláudio,Município,2026,funcao_completa,06,,SEGURANÇA PÚBLICA,,0.076
-3200102,Afonso Cláudio,Município,2026,subfuncao,06,06182,SEGURANÇA PÚBLICA,DEFESA CIVIL,0.076
-3200102,Afonso Cláudio,Município,2026,funcao_completa,15,,URBANISMO,,20.3695
-3200102,Afonso Cláudio,Município,2026,subfuncao,15,15122,URBANISMO,ADMINISTRAÇÃO GERAL,12.6225
-3200102,Afonso Cláudio,Município,2026,subfuncao,15,15451,URBANISMO,INFRA-ESTRUTURA URBANA,7.747
-3200102,Afonso Cláudio,Município,2026,funcao_completa,01,,LEGISLATIVA,,6.5922
-3200102,Afonso Cláudio,Município,2026,subfuncao,01,01031,LEGISLATIVA,AÇÃO LEGISLATIVA,6.5922
-3200102,Afonso Cláudio,Município,2026,funcao_completa,27,,DESPORTO E LAZER,,1.3581
-3200102,Afonso Cláudio,Município,2026,subfuncao,27,27122,DESPORTO E LAZER,ADMINISTRAÇÃO GERAL,0.723
-3200102,Afonso Cláudio,Município,2026,subfuncao,27,27812,DESPORTO E LAZER,DESPORTO COMUNITÁRIO,0.6351
-3200102,Afonso Cláudio,Município,2026,funcao_completa,12,,EDUCAÇÃO,,61.2758
-3200102,Afonso Cláudio,Município,2026,subfuncao,12,12122,EDUCAÇÃO,ADMINISTRAÇÃO GERAL,4.9391
-3200102,Afonso Cláudio,Município,2026,subfuncao,12,12364,EDUCAÇÃO,ENSINO SUPERIOR,0.1091
-3200102,Afonso Cláudio,Município,2026,subfuncao,12,12367,EDUCAÇÃO,EDUCAÇÃO ESPECIAL,0.1976
-3200102,Afonso Cláudio,Município,2026,subfuncao,12,12362,EDUCAÇÃO,ENSINO MÉDIO,1.394
-3200102,Afonso Cláudio,Município,2026,subfuncao,12,12365,EDUCAÇÃO,EDUCAÇÃO INFANTIL,20.6517
-3200102,Afonso Cláudio,Município,2026,subfuncao,12,12361,EDUCAÇÃO,ENSINO FUNDAMENTAL,33.9843
 3200169,Água Doce do Norte,Município,2019,funcao_destaque,,,Educação,,11.8271
 3200169,Água Doce do Norte,Município,2019,funcao_destaque,,,Saúde,,7.5756
 3200169,Água Doce do Norte,Município,2019,funcao_destaque,,,Administração,,6.5815
@@ -1748,61 +1699,6 @@
 3200201,Alegre,Município,2026,funcao_destaque,,,Previdência Social,,21.7258
 3200201,Alegre,Município,2026,funcao_destaque,,,Administração,,17.7429
 3200201,Alegre,Município,2026,funcao_destaque,,,Outras Despesas,,27.9609
-3200201,Alegre,Município,2026,funcao_completa,09,,PREVIDÊNCIA SOCIAL,,21.7258
-3200201,Alegre,Município,2026,subfuncao,09,09122,PREVIDÊNCIA SOCIAL,ADMINISTRAÇÃO GERAL,21.7258
-3200201,Alegre,Município,2026,funcao_completa,28,,ENCARGOS ESPECIAIS,,5.6085
-3200201,Alegre,Município,2026,subfuncao,28,28846,ENCARGOS ESPECIAIS,OUTROS ENCARGOS ESPECIAIS,1.1586
-3200201,Alegre,Município,2026,subfuncao,28,28843,ENCARGOS ESPECIAIS,SERVIÇO DA DÍVIDA INTERNA,4.4498
-3200201,Alegre,Município,2026,funcao_completa,08,,ASSISTÊNCIA SOCIAL,,5.6945
-3200201,Alegre,Município,2026,subfuncao,08,08122,ASSISTÊNCIA SOCIAL,ADMINISTRAÇÃO GERAL,1.8471
-3200201,Alegre,Município,2026,subfuncao,08,08245,ASSISTÊNCIA SOCIAL,SERVIÇOS SOCIOASSISTENCIAIS,1.4734
-3200201,Alegre,Município,2026,subfuncao,08,08244,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA COMUNITÁRIA,1.9694
-3200201,Alegre,Município,2026,subfuncao,08,08243,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA À CRIANÇA E AO ADOLESCENTE,0.4046
-3200201,Alegre,Município,2026,funcao_completa,20,,AGRICULTURA,,4.5821
-3200201,Alegre,Município,2026,subfuncao,20,20605,AGRICULTURA,ABASTECIMENTO,1.7817
-3200201,Alegre,Município,2026,subfuncao,20,20122,AGRICULTURA,ADMINISTRAÇÃO GERAL,1.8991
-3200201,Alegre,Município,2026,subfuncao,20,20606,AGRICULTURA,EXTENSÃO RURAL,0.3402
-3200201,Alegre,Município,2026,subfuncao,20,20692,AGRICULTURA,COMERCIALIZAÇÃO,0.5611
-3200201,Alegre,Município,2026,funcao_completa,02,,JUDICIÁRIA,,0.5894
-3200201,Alegre,Município,2026,subfuncao,02,02061,JUDICIÁRIA,AÇÃO JUDICIÁRIA,0.5894
-3200201,Alegre,Município,2026,funcao_completa,04,,ADMINISTRAÇÃO,,17.7429
-3200201,Alegre,Município,2026,subfuncao,04,04123,ADMINISTRAÇÃO,ADMINISTRAÇÃO FINANCEIRA,2.354
-3200201,Alegre,Município,2026,subfuncao,04,04124,ADMINISTRAÇÃO,CONTROLE INTERNO,0.1811
-3200201,Alegre,Município,2026,subfuncao,04,04122,ADMINISTRAÇÃO,ADMINISTRAÇÃO GERAL,15.2078
-3200201,Alegre,Município,2026,funcao_completa,10,,SAÚDE,,39.8203
-3200201,Alegre,Município,2026,subfuncao,10,10122,SAÚDE,ADMINISTRAÇÃO GERAL,25.2566
-3200201,Alegre,Município,2026,subfuncao,10,10304,SAÚDE,VIGILÂNCIA SANITÁRIA,0.0013
-3200201,Alegre,Município,2026,subfuncao,10,10305,SAÚDE,VIGILÂNCIA EPIDEMIOLÓGICA,0.6886
-3200201,Alegre,Município,2026,subfuncao,10,10301,SAÚDE,ATENÇÃO BÁSICA,9.7864
-3200201,Alegre,Município,2026,subfuncao,10,10302,SAÚDE,ASSISTÊNCIA HOSPITALAR E AMBULATORIAL,4.0874
-3200201,Alegre,Município,2026,funcao_completa,18,,GESTÃO AMBIENTAL,,1.3589
-3200201,Alegre,Município,2026,subfuncao,18,18541,GESTÃO AMBIENTAL,PRESERVAÇÃO E CONSERVAÇÃO AMBIENTAL,1.3391
-3200201,Alegre,Município,2026,subfuncao,18,18542,GESTÃO AMBIENTAL,CONTROLE AMBIENTAL,0.0198
-3200201,Alegre,Município,2026,funcao_completa,17,,SANEAMENTO,,4.5908
-3200201,Alegre,Município,2026,subfuncao,17,17122,SANEAMENTO,ADMINISTRAÇÃO GERAL,4.5042
-3200201,Alegre,Município,2026,subfuncao,17,17512,SANEAMENTO,SANEAMENTO BÁSICO URBANO,0.0866
-3200201,Alegre,Município,2026,funcao_completa,13,,CULTURA,,1.8415
-3200201,Alegre,Município,2026,subfuncao,13,13122,CULTURA,ADMINISTRAÇÃO GERAL,0.4979
-3200201,Alegre,Município,2026,subfuncao,13,13392,CULTURA,DIFUSÃO CULTURAL,1.3436
-3200201,Alegre,Município,2026,funcao_completa,19,,CIÊNCIA E TECNOLOGIA,,0.0517
-3200201,Alegre,Município,2026,subfuncao,19,19571,CIÊNCIA E TECNOLOGIA,DESENVOLVIMENTO CIENTÍFICO,0.0517
-3200201,Alegre,Município,2026,funcao_completa,15,,URBANISMO,,21.8279
-3200201,Alegre,Município,2026,subfuncao,15,15452,URBANISMO,SERVIÇOS URBANOS,12.0043
-3200201,Alegre,Município,2026,subfuncao,15,15451,URBANISMO,INFRA-ESTRUTURA URBANA,9.8235
-3200201,Alegre,Município,2026,funcao_completa,01,,LEGISLATIVA,,3.4169
-3200201,Alegre,Município,2026,subfuncao,01,01031,LEGISLATIVA,AÇÃO LEGISLATIVA,3.4169
-3200201,Alegre,Município,2026,funcao_completa,27,,DESPORTO E LAZER,,0.2267
-3200201,Alegre,Município,2026,subfuncao,27,27811,DESPORTO E LAZER,DESPORTO DE RENDIMENTO,0.0319
-3200201,Alegre,Município,2026,subfuncao,27,27813,DESPORTO E LAZER,LAZER,0.0199
-3200201,Alegre,Município,2026,subfuncao,27,27122,DESPORTO E LAZER,ADMINISTRAÇÃO GERAL,0.1317
-3200201,Alegre,Município,2026,subfuncao,27,27812,DESPORTO E LAZER,DESPORTO COMUNITÁRIO,0.0432
-3200201,Alegre,Município,2026,funcao_completa,12,,EDUCAÇÃO,,46.2152
-3200201,Alegre,Município,2026,subfuncao,12,12122,EDUCAÇÃO,ADMINISTRAÇÃO GERAL,11.7562
-3200201,Alegre,Município,2026,subfuncao,12,12364,EDUCAÇÃO,ENSINO SUPERIOR,2.4068
-3200201,Alegre,Município,2026,subfuncao,12,12306,EDUCAÇÃO,ALIMENTAÇÃO E NUTRIÇÃO,1.1104
-3200201,Alegre,Município,2026,subfuncao,12,12365,EDUCAÇÃO,EDUCAÇÃO INFANTIL,6.2265
-3200201,Alegre,Município,2026,subfuncao,12,12361,EDUCAÇÃO,ENSINO FUNDAMENTAL,24.7152
-3200201,Alegre,Município,2026,subfuncao,12,12366,EDUCAÇÃO,EDUCAÇÃO DE JOVENS E ADULTOS,0.0001
 3200300,Alfredo Chaves,Município,2019,funcao_destaque,,,Educação,,15.2779
 3200300,Alfredo Chaves,Município,2019,funcao_destaque,,,Saúde,,14.2393
 3200300,Alfredo Chaves,Município,2019,funcao_destaque,,,Administração,,11.7524
@@ -11082,43 +10978,6 @@
 3202009,Dores do Rio Preto,Município,2026,funcao_destaque,,,Administração,,6.088
 3202009,Dores do Rio Preto,Município,2026,funcao_destaque,,,Cultura,,5.0408
 3202009,Dores do Rio Preto,Município,2026,funcao_destaque,,,Outras Despesas,,16.6062
-3202009,Dores do Rio Preto,Município,2026,funcao_completa,09,,PREVIDÊNCIA SOCIAL,,3.9071
-3202009,Dores do Rio Preto,Município,2026,subfuncao,09,09272,PREVIDÊNCIA SOCIAL,PREVIDÊNCIA DO REGIME ESTATUTÁRIO,3.9071
-3202009,Dores do Rio Preto,Município,2026,funcao_completa,08,,ASSISTÊNCIA SOCIAL,,3.9763
-3202009,Dores do Rio Preto,Município,2026,subfuncao,08,08244,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA COMUNITÁRIA,3.9555
-3202009,Dores do Rio Preto,Município,2026,subfuncao,08,08243,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA À CRIANÇA E AO ADOLESCENTE,0.0209
-3202009,Dores do Rio Preto,Município,2026,funcao_completa,20,,AGRICULTURA,,4.7106
-3202009,Dores do Rio Preto,Município,2026,subfuncao,20,20606,AGRICULTURA,EXTENSÃO RURAL,4.7106
-3202009,Dores do Rio Preto,Município,2026,funcao_completa,02,,JUDICIÁRIA,,0.6351
-3202009,Dores do Rio Preto,Município,2026,subfuncao,02,02062,JUDICIÁRIA,DEFESA DO INTERESSE PÚBLICO NO PROCESSO  JUDICIÁRIO,0.6351
-3202009,Dores do Rio Preto,Município,2026,funcao_completa,04,,ADMINISTRAÇÃO,,6.088
-3202009,Dores do Rio Preto,Município,2026,subfuncao,04,04121,ADMINISTRAÇÃO,PLANEJAMENTO E ORÇAMENTO,0.1986
-3202009,Dores do Rio Preto,Município,2026,subfuncao,04,04124,ADMINISTRAÇÃO,CONTROLE INTERNO,0.2657
-3202009,Dores do Rio Preto,Município,2026,subfuncao,04,04122,ADMINISTRAÇÃO,ADMINISTRAÇÃO GERAL,5.6236
-3202009,Dores do Rio Preto,Município,2026,funcao_completa,10,,SAÚDE,,14.4709
-3202009,Dores do Rio Preto,Município,2026,subfuncao,10,10304,SAÚDE,VIGILÂNCIA SANITÁRIA,0.1473
-3202009,Dores do Rio Preto,Município,2026,subfuncao,10,10305,SAÚDE,VIGILÂNCIA EPIDEMIOLÓGICA,0.2476
-3202009,Dores do Rio Preto,Município,2026,subfuncao,10,10301,SAÚDE,ATENÇÃO BÁSICA,12.2794
-3202009,Dores do Rio Preto,Município,2026,subfuncao,10,10302,SAÚDE,ASSISTÊNCIA HOSPITALAR E AMBULATORIAL,1.7966
-3202009,Dores do Rio Preto,Município,2026,funcao_completa,18,,GESTÃO AMBIENTAL,,0.5465
-3202009,Dores do Rio Preto,Município,2026,subfuncao,18,18541,GESTÃO AMBIENTAL,PRESERVAÇÃO E CONSERVAÇÃO AMBIENTAL,0.5465
-3202009,Dores do Rio Preto,Município,2026,funcao_completa,13,,CULTURA,,5.0408
-3202009,Dores do Rio Preto,Município,2026,subfuncao,13,13122,CULTURA,ADMINISTRAÇÃO GERAL,0.7023
-3202009,Dores do Rio Preto,Município,2026,subfuncao,13,13392,CULTURA,DIFUSÃO CULTURAL,4.3385
-3202009,Dores do Rio Preto,Município,2026,funcao_completa,15,,URBANISMO,,8.6827
-3202009,Dores do Rio Preto,Município,2026,subfuncao,15,15452,URBANISMO,SERVIÇOS URBANOS,1.8487
-3202009,Dores do Rio Preto,Município,2026,subfuncao,15,15451,URBANISMO,INFRA-ESTRUTURA URBANA,6.834
-3202009,Dores do Rio Preto,Município,2026,funcao_completa,25,,ENERGIA,,0.4954
-3202009,Dores do Rio Preto,Município,2026,subfuncao,25,25752,ENERGIA,ENERGIA ELÉTRICA,0.4954
-3202009,Dores do Rio Preto,Município,2026,funcao_completa,01,,LEGISLATIVA,,1.624
-3202009,Dores do Rio Preto,Município,2026,subfuncao,01,01031,LEGISLATIVA,AÇÃO LEGISLATIVA,1.624
-3202009,Dores do Rio Preto,Município,2026,funcao_completa,27,,DESPORTO E LAZER,,0.7111
-3202009,Dores do Rio Preto,Município,2026,subfuncao,27,27122,DESPORTO E LAZER,ADMINISTRAÇÃO GERAL,0.7111
-3202009,Dores do Rio Preto,Município,2026,funcao_completa,12,,EDUCAÇÃO,,18.5134
-3202009,Dores do Rio Preto,Município,2026,subfuncao,12,12122,EDUCAÇÃO,ADMINISTRAÇÃO GERAL,0.83
-3202009,Dores do Rio Preto,Município,2026,subfuncao,12,12306,EDUCAÇÃO,ALIMENTAÇÃO E NUTRIÇÃO,0.249
-3202009,Dores do Rio Preto,Município,2026,subfuncao,12,12365,EDUCAÇÃO,EDUCAÇÃO INFANTIL,2.5914
-3202009,Dores do Rio Preto,Município,2026,subfuncao,12,12361,EDUCAÇÃO,ENSINO FUNDAMENTAL,14.8429
 3202108,Ecoporanga,Município,2019,funcao_destaque,,,Educação,,20.0847
 3202108,Ecoporanga,Município,2019,funcao_destaque,,,Saúde,,18.7275
 3202108,Ecoporanga,Município,2019,funcao_destaque,,,Urbanismo,,9.8684
@@ -19806,64 +19665,6 @@
 3203130,João Neiva,Município,2026,funcao_destaque,,,Administração,,13.7816
 3203130,João Neiva,Município,2026,funcao_destaque,,,Urbanismo,,11.0883
 3203130,João Neiva,Município,2026,funcao_destaque,,,Outras Despesas,,32.0928
-3203130,João Neiva,Município,2026,funcao_completa,09,,PREVIDÊNCIA SOCIAL,,15.3548
-3203130,João Neiva,Município,2026,subfuncao,09,09272,PREVIDÊNCIA SOCIAL,PREVIDÊNCIA DO REGIME ESTATUTÁRIO,14.3933
-3203130,João Neiva,Município,2026,subfuncao,09,09122,PREVIDÊNCIA SOCIAL,ADMINISTRAÇÃO GERAL,0.9615
-3203130,João Neiva,Município,2026,funcao_completa,28,,ENCARGOS ESPECIAIS,,5.5939
-3203130,João Neiva,Município,2026,subfuncao,28,28846,ENCARGOS ESPECIAIS,OUTROS ENCARGOS ESPECIAIS,5.5939
-3203130,João Neiva,Município,2026,funcao_completa,08,,ASSISTÊNCIA SOCIAL,,6.5992
-3203130,João Neiva,Município,2026,subfuncao,08,08122,ASSISTÊNCIA SOCIAL,ADMINISTRAÇÃO GERAL,1.9616
-3203130,João Neiva,Município,2026,subfuncao,08,08241,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA À PESSOA IDOSA,0.8641
-3203130,João Neiva,Município,2026,subfuncao,08,08245,ASSISTÊNCIA SOCIAL,SERVIÇOS SOCIOASSISTENCIAIS,1.482
-3203130,João Neiva,Município,2026,subfuncao,08,08243,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA À CRIANÇA E AO ADOLESCENTE,2.2916
-3203130,João Neiva,Município,2026,funcao_completa,24,,COMUNICAÇÕES,,0.01
-3203130,João Neiva,Município,2026,subfuncao,24,24131,COMUNICAÇÕES,COMUNICAÇÃO SOCIAL,0.01
-3203130,João Neiva,Município,2026,funcao_completa,20,,AGRICULTURA,,4.2241
-3203130,João Neiva,Município,2026,subfuncao,20,20608,AGRICULTURA,PROMOÇÃO DA PRODUÇÃO AGROPECUÁRIA,2.4929
-3203130,João Neiva,Município,2026,subfuncao,20,20122,AGRICULTURA,ADMINISTRAÇÃO GERAL,1.7311
-3203130,João Neiva,Município,2026,funcao_completa,16,,HABITAÇÃO,,0.5112
-3203130,João Neiva,Município,2026,subfuncao,16,16482,HABITAÇÃO,HABITAÇÃO URBANA,0.5112
-3203130,João Neiva,Município,2026,funcao_completa,04,,ADMINISTRAÇÃO,,13.7816
-3203130,João Neiva,Município,2026,subfuncao,04,04123,ADMINISTRAÇÃO,ADMINISTRAÇÃO FINANCEIRA,2.8107
-3203130,João Neiva,Município,2026,subfuncao,04,04121,ADMINISTRAÇÃO,PLANEJAMENTO E ORÇAMENTO,0.431
-3203130,João Neiva,Município,2026,subfuncao,04,04124,ADMINISTRAÇÃO,CONTROLE INTERNO,0.3875
-3203130,João Neiva,Município,2026,subfuncao,04,04122,ADMINISTRAÇÃO,ADMINISTRAÇÃO GERAL,9.6149
-3203130,João Neiva,Município,2026,subfuncao,04,04129,ADMINISTRAÇÃO,ADMINISTRAÇÃO DE RECEITAS,0.5375
-3203130,João Neiva,Município,2026,funcao_completa,10,,SAÚDE,,20.304
-3203130,João Neiva,Município,2026,subfuncao,10,10122,SAÚDE,ADMINISTRAÇÃO GERAL,2.0889
-3203130,João Neiva,Município,2026,subfuncao,10,10304,SAÚDE,VIGILÂNCIA SANITÁRIA,0.0872
-3203130,João Neiva,Município,2026,subfuncao,10,10305,SAÚDE,VIGILÂNCIA EPIDEMIOLÓGICA,0.7658
-3203130,João Neiva,Município,2026,subfuncao,10,10301,SAÚDE,ATENÇÃO BÁSICA,8.0453
-3203130,João Neiva,Município,2026,subfuncao,10,10302,SAÚDE,ASSISTÊNCIA HOSPITALAR E AMBULATORIAL,8.8488
-3203130,João Neiva,Município,2026,subfuncao,10,10303,SAÚDE,SUPORTE PROFILÁTICO E TERAPÊUTICO,0.468
-3203130,João Neiva,Município,2026,funcao_completa,18,,GESTÃO AMBIENTAL,,1.3675
-3203130,João Neiva,Município,2026,subfuncao,18,18541,GESTÃO AMBIENTAL,PRESERVAÇÃO E CONSERVAÇÃO AMBIENTAL,0.4827
-3203130,João Neiva,Município,2026,subfuncao,18,18122,GESTÃO AMBIENTAL,ADMINISTRAÇÃO GERAL,0.8849
-3203130,João Neiva,Município,2026,funcao_completa,17,,SANEAMENTO,,4.0051
-3203130,João Neiva,Município,2026,subfuncao,17,17122,SANEAMENTO,ADMINISTRAÇÃO GERAL,1.3943
-3203130,João Neiva,Município,2026,subfuncao,17,17121,SANEAMENTO,PLANEJAMENTO E ORÇAMENTO,2.6108
-3203130,João Neiva,Município,2026,funcao_completa,13,,CULTURA,,5.3005
-3203130,João Neiva,Município,2026,subfuncao,13,13122,CULTURA,ADMINISTRAÇÃO GERAL,0.7775
-3203130,João Neiva,Município,2026,subfuncao,13,13695,CULTURA,TURISMO,0.0135
-3203130,João Neiva,Município,2026,subfuncao,13,13392,CULTURA,DIFUSÃO CULTURAL,4.3156
-3203130,João Neiva,Município,2026,subfuncao,13,13391,CULTURA,"PATRIMÔNIO HISTÓRICO, ARTÍSTICO E ARQUEOLÓGICO",0.1939
-3203130,João Neiva,Município,2026,funcao_completa,06,,SEGURANÇA PÚBLICA,,0.0562
-3203130,João Neiva,Município,2026,subfuncao,06,06182,SEGURANÇA PÚBLICA,DEFESA CIVIL,0.0562
-3203130,João Neiva,Município,2026,funcao_completa,15,,URBANISMO,,11.0883
-3203130,João Neiva,Município,2026,subfuncao,15,15452,URBANISMO,SERVIÇOS URBANOS,7.6969
-3203130,João Neiva,Município,2026,subfuncao,15,15451,URBANISMO,INFRA-ESTRUTURA URBANA,3.3914
-3203130,João Neiva,Município,2026,funcao_completa,01,,LEGISLATIVA,,3.4799
-3203130,João Neiva,Município,2026,subfuncao,01,01031,LEGISLATIVA,AÇÃO LEGISLATIVA,3.4799
-3203130,João Neiva,Município,2026,funcao_completa,23,,COMÉRCIO E SERVIÇOS,,0.0282
-3203130,João Neiva,Município,2026,subfuncao,23,23334,COMÉRCIO E SERVIÇOS,FOMENTO AO TRABALHO,0.0282
-3203130,João Neiva,Município,2026,funcao_completa,27,,DESPORTO E LAZER,,0.917
-3203130,João Neiva,Município,2026,subfuncao,27,27122,DESPORTO E LAZER,ADMINISTRAÇÃO GERAL,0.5274
-3203130,João Neiva,Município,2026,subfuncao,27,27812,DESPORTO E LAZER,DESPORTO COMUNITÁRIO,0.3897
-3203130,João Neiva,Município,2026,funcao_completa,12,,EDUCAÇÃO,,24.4999
-3203130,João Neiva,Município,2026,subfuncao,12,12122,EDUCAÇÃO,ADMINISTRAÇÃO GERAL,2.7709
-3203130,João Neiva,Município,2026,subfuncao,12,12306,EDUCAÇÃO,ALIMENTAÇÃO E NUTRIÇÃO,0.7122
-3203130,João Neiva,Município,2026,subfuncao,12,12365,EDUCAÇÃO,EDUCAÇÃO INFANTIL,7.9131
-3203130,João Neiva,Município,2026,subfuncao,12,12361,EDUCAÇÃO,ENSINO FUNDAMENTAL,13.1037
 3203163,Laranja da Terra,Município,2019,funcao_destaque,,,Educação,,10.8271
 3203163,Laranja da Terra,Município,2019,funcao_destaque,,,Saúde,,10.3039
 3203163,Laranja da Terra,Município,2019,funcao_destaque,,,Administração,,7.5985
