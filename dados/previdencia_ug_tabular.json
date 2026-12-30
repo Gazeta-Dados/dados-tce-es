@@ -5902,7 +5902,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/alegre/previdencia/despesas/004E0800001",
-    "endpoints_capturados": 8,
+    "endpoints_capturados": 12,
     "resumo_quadros": "Receitas próprias do Município em destaque : Aposentadorias : 17,88M : Pensões : 3,18M : Outros benefícios previdenciários : 0,00"
   },
   {
@@ -6101,7 +6101,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/alegre/previdencia/resultadoAtuarial/004E0800001",
-    "endpoints_capturados": 10,
+    "endpoints_capturados": 5,
     "resumo_quadros": ""
   },
   {
@@ -8732,7 +8732,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/anchieta/previdencia/despesas/007E0800001",
-    "endpoints_capturados": 12,
+    "endpoints_capturados": 10,
     "resumo_quadros": "Receitas próprias do Município em destaque : Aposentadorias : 0,00 : Pensões : 0,00 : Outros benefícios previdenciários : 0,00"
   },
   {
@@ -8914,7 +8914,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/anchieta/previdencia/receitas/007E0800001",
-    "endpoints_capturados": 14,
+    "endpoints_capturados": 10,
     "resumo_quadros": "Receitas próprias do Município em destaque : Servidor : 0,00 : Aporte Atuarial : 0,00 : Compensação Previdenciária : 0,00 : Rendimentos de Aplicações : 3,86K : Patronal : 0,00 : Parcelamentos : 0,00"
   },
   {
@@ -12000,171 +12000,6 @@
     "ano": 2026,
     "ug": "009E0800001",
     "ug_nome": "Taxa de Administração",
-    "secao": "receitas",
-    "mes_num": 1,
-    "mes": "Jan",
-    "competencia": "Jan/2026",
-    "valor_1_mi": 17.1588,
-    "valor_2_mi": 6.4751,
-    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/aracruz/previdencia/receitas/009E0800001"
-  },
-  {
-    "codigo_ibge": "3200607",
-    "ente": "Aracruz",
-    "tipo": "Município",
-    "ano": 2026,
-    "ug": "009E0800001",
-    "ug_nome": "Taxa de Administração",
-    "secao": "receitas",
-    "mes_num": 2,
-    "mes": "Fev",
-    "competencia": "Fev/2026",
-    "valor_1_mi": 15.9855,
-    "valor_2_mi": 5.9453,
-    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/aracruz/previdencia/receitas/009E0800001"
-  },
-  {
-    "codigo_ibge": "3200607",
-    "ente": "Aracruz",
-    "tipo": "Município",
-    "ano": 2026,
-    "ug": "009E0800001",
-    "ug_nome": "Taxa de Administração",
-    "secao": "receitas",
-    "mes_num": 3,
-    "mes": "Mar",
-    "competencia": "Mar/2026",
-    "valor_1_mi": 12.2376,
-    "valor_2_mi": 6.0488,
-    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/aracruz/previdencia/receitas/009E0800001"
-  },
-  {
-    "codigo_ibge": "3200607",
-    "ente": "Aracruz",
-    "tipo": "Município",
-    "ano": 2026,
-    "ug": "009E0800001",
-    "ug_nome": "Taxa de Administração",
-    "secao": "receitas",
-    "mes_num": 4,
-    "mes": "Abr",
-    "competencia": "Abr/2026",
-    "valor_1_mi": 8.156,
-    "valor_2_mi": 6.1277,
-    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/aracruz/previdencia/receitas/009E0800001"
-  },
-  {
-    "codigo_ibge": "3200607",
-    "ente": "Aracruz",
-    "tipo": "Município",
-    "ano": 2026,
-    "ug": "009E0800001",
-    "ug_nome": "Taxa de Administração",
-    "secao": "receitas",
-    "mes_num": 5,
-    "mes": "Mai",
-    "competencia": "Mai/2026",
-    "valor_1_mi": 17.9047,
-    "valor_2_mi": 6.7611,
-    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/aracruz/previdencia/receitas/009E0800001"
-  },
-  {
-    "codigo_ibge": "3200607",
-    "ente": "Aracruz",
-    "tipo": "Município",
-    "ano": 2026,
-    "ug": "009E0800001",
-    "ug_nome": "Taxa de Administração",
-    "secao": "receitas",
-    "mes_num": 6,
-    "mes": "Jun",
-    "competencia": "Jun/2026",
-    "valor_1_mi": 11.8155,
-    "valor_2_mi": 6.486,
-    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/aracruz/previdencia/receitas/009E0800001"
-  },
-  {
-    "codigo_ibge": "3200607",
-    "ente": "Aracruz",
-    "tipo": "Município",
-    "ano": 2026,
-    "ug": "009E0800001",
-    "ug_nome": "Taxa de Administração",
-    "secao": "receitas",
-    "mes_num": 7,
-    "mes": "Jul",
-    "competencia": "Jul/2026",
-    "valor_1_mi": 14.7293,
-    "valor_2_mi": 6.1858,
-    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/aracruz/previdencia/receitas/009E0800001"
-  },
-  {
-    "codigo_ibge": "3200607",
-    "ente": "Aracruz",
-    "tipo": "Município",
-    "ano": 2026,
-    "ug": "009E0800001",
-    "ug_nome": "Taxa de Administração",
-    "secao": "receitas",
-    "mes_num": 8,
-    "mes": "Ago",
-    "competencia": "Ago/2026",
-    "valor_1_mi": 15.0416,
-    "valor_2_mi": 6.3078,
-    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/aracruz/previdencia/receitas/009E0800001"
-  },
-  {
-    "codigo_ibge": "3200607",
-    "ente": "Aracruz",
-    "tipo": "Município",
-    "ano": 2026,
-    "ug": "009E0800001",
-    "ug_nome": "Taxa de Administração",
-    "secao": "receitas",
-    "mes_num": 9,
-    "mes": "Set",
-    "competencia": "Set/2026",
-    "valor_1_mi": 19.8265,
-    "valor_2_mi": 6.2235,
-    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/aracruz/previdencia/receitas/009E0800001"
-  },
-  {
-    "codigo_ibge": "3200607",
-    "ente": "Aracruz",
-    "tipo": "Município",
-    "ano": 2026,
-    "ug": "009E0800001",
-    "ug_nome": "Taxa de Administração",
-    "secao": "receitas",
-    "mes_num": 10,
-    "mes": "Out",
-    "competencia": "Out/2026",
-    "valor_1_mi": 10.0403,
-    "valor_2_mi": 6.4087,
-    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/aracruz/previdencia/receitas/009E0800001"
-  },
-  {
-    "codigo_ibge": "3200607",
-    "ente": "Aracruz",
-    "tipo": "Município",
-    "ano": 2026,
-    "ug": "009E0800001",
-    "ug_nome": "Taxa de Administração",
-    "secao": "receitas",
-    "mes_num": 11,
-    "mes": "Nov",
-    "competencia": "Nov/2026",
-    "valor_1_mi": 22.7775,
-    "valor_2_mi": 6.2559,
-    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/aracruz/previdencia/receitas/009E0800001"
-  },
-  {
-    "codigo_ibge": "3200607",
-    "ente": "Aracruz",
-    "tipo": "Município",
-    "ano": 2026,
-    "ug": "009E0800001",
-    "ug_nome": "Taxa de Administração",
     "secao": "receitas_resumo",
     "mes_num": null,
     "mes": "",
@@ -12172,8 +12007,8 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/aracruz/previdencia/receitas/009E0800001",
-    "endpoints_capturados": 14,
-    "resumo_quadros": "Receitas próprias do Município em destaque : Servidor : 14,88M : Aporte Atuarial : 2,29M : Compensação Previdenciária : 5,76M : Rendimentos de Aplicações : 78,20M : Patronal : 60,84M : Parcelamentos : 2,21M"
+    "endpoints_capturados": 2,
+    "resumo_quadros": "Receitas próprias do Município em destaque : Obtendo os dados..."
   },
   {
     "codigo_ibge": "3200607",
@@ -12189,7 +12024,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/aracruz/previdencia/resultadoAtuarial/009E0800001",
-    "endpoints_capturados": 10,
+    "endpoints_capturados": 1,
     "resumo_quadros": ""
   },
   {
@@ -14871,7 +14706,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/barra-de-sao-francisco/previdencia/despesas/012E0800001",
-    "endpoints_capturados": 13,
+    "endpoints_capturados": 12,
     "resumo_quadros": "Receitas próprias do Município em destaque : Aposentadorias : 20,60M : Pensões : 2,43M : Outros benefícios previdenciários : 0,00"
   },
   {
@@ -15070,7 +14905,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/barra-de-sao-francisco/previdencia/resultadoAtuarial/012E0800001",
-    "endpoints_capturados": 9,
+    "endpoints_capturados": 8,
     "resumo_quadros": ""
   },
   {
@@ -18311,7 +18146,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/boa-esperanca/previdencia/receitas/013E0900001",
-    "endpoints_capturados": 14,
+    "endpoints_capturados": 10,
     "resumo_quadros": "Receitas próprias do Município em destaque : Servidor : 1,23M : Aporte Atuarial : 0,00 : Compensação Previdenciária : 612,94K : Rendimentos de Aplicações : 29,62K : Patronal : 1,98M : Parcelamentos : 0,00"
   },
   {
@@ -21027,7 +20862,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/cachoeiro-de-itapemirim/previdencia/despesas/016E0800001",
-    "endpoints_capturados": 12,
+    "endpoints_capturados": 13,
     "resumo_quadros": "Receitas próprias do Município em destaque : Aposentadorias : 61,07M : Pensões : 8,43M : Outros benefícios previdenciários : 0,00"
   },
   {
@@ -21209,7 +21044,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/cachoeiro-de-itapemirim/previdencia/receitas/016E0800001",
-    "endpoints_capturados": 8,
+    "endpoints_capturados": 13,
     "resumo_quadros": "Receitas próprias do Município em destaque : Servidor : 22,27M : Aporte Atuarial : 57,79M : Compensação Previdenciária : 5,11M : Rendimentos de Aplicações : 30,52M : Patronal : 26,47M : Parcelamentos : 2,64M"
   },
   {
@@ -21226,7 +21061,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/cachoeiro-de-itapemirim/previdencia/resultadoAtuarial/016E0800001",
-    "endpoints_capturados": 6,
+    "endpoints_capturados": 10,
     "resumo_quadros": ""
   },
   {
@@ -27149,7 +26984,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/castelo/previdencia/despesas/018E0800001",
-    "endpoints_capturados": 9,
+    "endpoints_capturados": 13,
     "resumo_quadros": "Receitas próprias do Município em destaque : Aposentadorias : 1,11M : Pensões : 863,79K : Outros benefícios previdenciários : 0,00"
   },
   {
@@ -32947,7 +32782,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/domingos-martins/previdencia/resultadoAtuarial/023E0800001",
-    "endpoints_capturados": 10,
+    "endpoints_capturados": 9,
     "resumo_quadros": ""
   },
   {
@@ -44854,7 +44689,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/estado/2026/previdencia/receitas/500E0900001",
-    "endpoints_capturados": 13,
+    "endpoints_capturados": 11,
     "resumo_quadros": "Receitas em destaque : Servidor : 111,96M : Inativo e Pensionista : 99,71M : Patronal : 119,78M : Compensação Previdenciária : 137,99M : Demais Restituições : 2,58M : Rendimento de Aplicações : 4,95M : Aporte Atuarial : 0,00 : Parcelamentos : 0,00"
   },
   {
@@ -44871,7 +44706,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/estado/2026/previdencia/resultadoAtuarial/500E0900001",
-    "endpoints_capturados": 1,
+    "endpoints_capturados": 3,
     "resumo_quadros": ""
   },
   {
@@ -45235,8 +45070,8 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/estado/2026/previdencia/receitas/500E0900002",
-    "endpoints_capturados": 12,
-    "resumo_quadros": "Receitas em destaque : Servidor : 249,97M : Inativo e Pensionista : 10,49M : Patronal : 250,12M : Compensação Previdenciária : 1,12M : Demais Restituições : 1,34M : Rendimento de Aplicações : 482,19M : Aporte Atuarial : 0,00 : Parcelamentos : 0,00"
+    "endpoints_capturados": 6,
+    "resumo_quadros": "Receitas em destaque : Obtendo os dados..."
   },
   {
     "codigo_ibge": "32",
@@ -45252,7 +45087,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/estado/2026/previdencia/resultadoAtuarial/500E0900002",
-    "endpoints_capturados": 10,
+    "endpoints_capturados": 2,
     "resumo_quadros": ""
   },
   {
@@ -47591,173 +47426,8 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/fundao/previdencia/despesas/026E0800001",
-    "endpoints_capturados": 13,
+    "endpoints_capturados": 12,
     "resumo_quadros": "Receitas próprias do Município em destaque : Aposentadorias : 5,29M : Pensões : 472,49K : Outros benefícios previdenciários : 0,00"
-  },
-  {
-    "codigo_ibge": "3202207",
-    "ente": "Fundão",
-    "tipo": "Município",
-    "ano": 2026,
-    "ug": "026E0800001",
-    "ug_nome": "Taxa de Administração",
-    "secao": "receitas",
-    "mes_num": 1,
-    "mes": "Jan",
-    "competencia": "Jan/2026",
-    "valor_1_mi": 1.9061,
-    "valor_2_mi": 0.5844,
-    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/fundao/previdencia/receitas/026E0800001"
-  },
-  {
-    "codigo_ibge": "3202207",
-    "ente": "Fundão",
-    "tipo": "Município",
-    "ano": 2026,
-    "ug": "026E0800001",
-    "ug_nome": "Taxa de Administração",
-    "secao": "receitas",
-    "mes_num": 2,
-    "mes": "Fev",
-    "competencia": "Fev/2026",
-    "valor_1_mi": 1.4646,
-    "valor_2_mi": 0.5411,
-    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/fundao/previdencia/receitas/026E0800001"
-  },
-  {
-    "codigo_ibge": "3202207",
-    "ente": "Fundão",
-    "tipo": "Município",
-    "ano": 2026,
-    "ug": "026E0800001",
-    "ug_nome": "Taxa de Administração",
-    "secao": "receitas",
-    "mes_num": 3,
-    "mes": "Mar",
-    "competencia": "Mar/2026",
-    "valor_1_mi": 1.7612,
-    "valor_2_mi": 0.5374,
-    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/fundao/previdencia/receitas/026E0800001"
-  },
-  {
-    "codigo_ibge": "3202207",
-    "ente": "Fundão",
-    "tipo": "Município",
-    "ano": 2026,
-    "ug": "026E0800001",
-    "ug_nome": "Taxa de Administração",
-    "secao": "receitas",
-    "mes_num": 4,
-    "mes": "Abr",
-    "competencia": "Abr/2026",
-    "valor_1_mi": 1.6075,
-    "valor_2_mi": 0.5582,
-    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/fundao/previdencia/receitas/026E0800001"
-  },
-  {
-    "codigo_ibge": "3202207",
-    "ente": "Fundão",
-    "tipo": "Município",
-    "ano": 2026,
-    "ug": "026E0800001",
-    "ug_nome": "Taxa de Administração",
-    "secao": "receitas",
-    "mes_num": 5,
-    "mes": "Mai",
-    "competencia": "Mai/2026",
-    "valor_1_mi": 1.4112,
-    "valor_2_mi": 0.5643,
-    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/fundao/previdencia/receitas/026E0800001"
-  },
-  {
-    "codigo_ibge": "3202207",
-    "ente": "Fundão",
-    "tipo": "Município",
-    "ano": 2026,
-    "ug": "026E0800001",
-    "ug_nome": "Taxa de Administração",
-    "secao": "receitas",
-    "mes_num": 6,
-    "mes": "Jun",
-    "competencia": "Jun/2026",
-    "valor_1_mi": 1.5444,
-    "valor_2_mi": 0.5587,
-    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/fundao/previdencia/receitas/026E0800001"
-  },
-  {
-    "codigo_ibge": "3202207",
-    "ente": "Fundão",
-    "tipo": "Município",
-    "ano": 2026,
-    "ug": "026E0800001",
-    "ug_nome": "Taxa de Administração",
-    "secao": "receitas",
-    "mes_num": 7,
-    "mes": "Jul",
-    "competencia": "Jul/2026",
-    "valor_1_mi": 1.695,
-    "valor_2_mi": 0.7424,
-    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/fundao/previdencia/receitas/026E0800001"
-  },
-  {
-    "codigo_ibge": "3202207",
-    "ente": "Fundão",
-    "tipo": "Município",
-    "ano": 2026,
-    "ug": "026E0800001",
-    "ug_nome": "Taxa de Administração",
-    "secao": "receitas",
-    "mes_num": 8,
-    "mes": "Ago",
-    "competencia": "Ago/2026",
-    "valor_1_mi": 1.4264,
-    "valor_2_mi": 0.4752,
-    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/fundao/previdencia/receitas/026E0800001"
-  },
-  {
-    "codigo_ibge": "3202207",
-    "ente": "Fundão",
-    "tipo": "Município",
-    "ano": 2026,
-    "ug": "026E0800001",
-    "ug_nome": "Taxa de Administração",
-    "secao": "receitas",
-    "mes_num": 9,
-    "mes": "Set",
-    "competencia": "Set/2026",
-    "valor_1_mi": 2.1508,
-    "valor_2_mi": 0.5929,
-    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/fundao/previdencia/receitas/026E0800001"
-  },
-  {
-    "codigo_ibge": "3202207",
-    "ente": "Fundão",
-    "tipo": "Município",
-    "ano": 2026,
-    "ug": "026E0800001",
-    "ug_nome": "Taxa de Administração",
-    "secao": "receitas",
-    "mes_num": 10,
-    "mes": "Out",
-    "competencia": "Out/2026",
-    "valor_1_mi": 1.2823,
-    "valor_2_mi": 0.6033,
-    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/fundao/previdencia/receitas/026E0800001"
-  },
-  {
-    "codigo_ibge": "3202207",
-    "ente": "Fundão",
-    "tipo": "Município",
-    "ano": 2026,
-    "ug": "026E0800001",
-    "ug_nome": "Taxa de Administração",
-    "secao": "receitas",
-    "mes_num": 11,
-    "mes": "Nov",
-    "competencia": "Nov/2026",
-    "valor_1_mi": 2.5615,
-    "valor_2_mi": 0.5908,
-    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/fundao/previdencia/receitas/026E0800001"
   },
   {
     "codigo_ibge": "3202207",
@@ -47773,8 +47443,8 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/fundao/previdencia/receitas/026E0800001",
-    "endpoints_capturados": 14,
-    "resumo_quadros": "Receitas próprias do Município em destaque : Servidor : 2,10M : Aporte Atuarial : 2,96M : Compensação Previdenciária : 414,20K : Rendimentos de Aplicações : 9,41M : Patronal : 3,30M : Parcelamentos : 632,41K"
+    "endpoints_capturados": 0,
+    "resumo_quadros": "Receitas próprias do Município em destaque : Obtendo os dados..."
   },
   {
     "codigo_ibge": "3202207",
@@ -50241,7 +49911,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/guacui/previdencia/despesas/027E0800001",
-    "endpoints_capturados": 10,
+    "endpoints_capturados": 12,
     "resumo_quadros": "Receitas próprias do Município em destaque : Aposentadorias : 16,77M : Pensões : 3,44M : Outros benefícios previdenciários : 0,00"
   },
   {
@@ -53285,7 +52955,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/guarapari/previdencia/despesas/028E0900001",
-    "endpoints_capturados": 13,
+    "endpoints_capturados": 12,
     "resumo_quadros": "Receitas próprias do Município em destaque : Aposentadorias : 48,33M : Pensões : 5,30M : Outros benefícios previdenciários : 0,00"
   },
   {
@@ -68484,6 +68154,171 @@
     "ano": 2026,
     "ug": "040E0800001",
     "ug_nome": "Taxa de Administração",
+    "secao": "despesas",
+    "mes_num": 1,
+    "mes": "Jan",
+    "competencia": "Jan/2026",
+    "valor_1_mi": 1.9183,
+    "valor_2_mi": 1.5022,
+    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/joao-neiva/previdencia/despesas/040E0800001"
+  },
+  {
+    "codigo_ibge": "3203130",
+    "ente": "João Neiva",
+    "tipo": "Município",
+    "ano": 2026,
+    "ug": "040E0800001",
+    "ug_nome": "Taxa de Administração",
+    "secao": "despesas",
+    "mes_num": 2,
+    "mes": "Fev",
+    "competencia": "Fev/2026",
+    "valor_1_mi": 1.1058,
+    "valor_2_mi": 1.2594,
+    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/joao-neiva/previdencia/despesas/040E0800001"
+  },
+  {
+    "codigo_ibge": "3203130",
+    "ente": "João Neiva",
+    "tipo": "Município",
+    "ano": 2026,
+    "ug": "040E0800001",
+    "ug_nome": "Taxa de Administração",
+    "secao": "despesas",
+    "mes_num": 3,
+    "mes": "Mar",
+    "competencia": "Mar/2026",
+    "valor_1_mi": 1.7393,
+    "valor_2_mi": 1.4146,
+    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/joao-neiva/previdencia/despesas/040E0800001"
+  },
+  {
+    "codigo_ibge": "3203130",
+    "ente": "João Neiva",
+    "tipo": "Município",
+    "ano": 2026,
+    "ug": "040E0800001",
+    "ug_nome": "Taxa de Administração",
+    "secao": "despesas",
+    "mes_num": 4,
+    "mes": "Abr",
+    "competencia": "Abr/2026",
+    "valor_1_mi": 1.2936,
+    "valor_2_mi": 1.3413,
+    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/joao-neiva/previdencia/despesas/040E0800001"
+  },
+  {
+    "codigo_ibge": "3203130",
+    "ente": "João Neiva",
+    "tipo": "Município",
+    "ano": 2026,
+    "ug": "040E0800001",
+    "ug_nome": "Taxa de Administração",
+    "secao": "despesas",
+    "mes_num": 5,
+    "mes": "Mai",
+    "competencia": "Mai/2026",
+    "valor_1_mi": 1.1615,
+    "valor_2_mi": 1.3822,
+    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/joao-neiva/previdencia/despesas/040E0800001"
+  },
+  {
+    "codigo_ibge": "3203130",
+    "ente": "João Neiva",
+    "tipo": "Município",
+    "ano": 2026,
+    "ug": "040E0800001",
+    "ug_nome": "Taxa de Administração",
+    "secao": "despesas",
+    "mes_num": 6,
+    "mes": "Jun",
+    "competencia": "Jun/2026",
+    "valor_1_mi": 1.1587,
+    "valor_2_mi": 2.4556,
+    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/joao-neiva/previdencia/despesas/040E0800001"
+  },
+  {
+    "codigo_ibge": "3203130",
+    "ente": "João Neiva",
+    "tipo": "Município",
+    "ano": 2026,
+    "ug": "040E0800001",
+    "ug_nome": "Taxa de Administração",
+    "secao": "despesas",
+    "mes_num": 7,
+    "mes": "Jul",
+    "competencia": "Jul/2026",
+    "valor_1_mi": 1.1296,
+    "valor_2_mi": 1.4246,
+    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/joao-neiva/previdencia/despesas/040E0800001"
+  },
+  {
+    "codigo_ibge": "3203130",
+    "ente": "João Neiva",
+    "tipo": "Município",
+    "ano": 2026,
+    "ug": "040E0800001",
+    "ug_nome": "Taxa de Administração",
+    "secao": "despesas",
+    "mes_num": 8,
+    "mes": "Ago",
+    "competencia": "Ago/2026",
+    "valor_1_mi": 2.8246,
+    "valor_2_mi": 1.3538,
+    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/joao-neiva/previdencia/despesas/040E0800001"
+  },
+  {
+    "codigo_ibge": "3203130",
+    "ente": "João Neiva",
+    "tipo": "Município",
+    "ano": 2026,
+    "ug": "040E0800001",
+    "ug_nome": "Taxa de Administração",
+    "secao": "despesas",
+    "mes_num": 9,
+    "mes": "Set",
+    "competencia": "Set/2026",
+    "valor_1_mi": 3.0266,
+    "valor_2_mi": 1.3915,
+    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/joao-neiva/previdencia/despesas/040E0800001"
+  },
+  {
+    "codigo_ibge": "3203130",
+    "ente": "João Neiva",
+    "tipo": "Município",
+    "ano": 2026,
+    "ug": "040E0800001",
+    "ug_nome": "Taxa de Administração",
+    "secao": "despesas",
+    "mes_num": 10,
+    "mes": "Out",
+    "competencia": "Out/2026",
+    "valor_1_mi": 2.3993,
+    "valor_2_mi": 1.3635,
+    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/joao-neiva/previdencia/despesas/040E0800001"
+  },
+  {
+    "codigo_ibge": "3203130",
+    "ente": "João Neiva",
+    "tipo": "Município",
+    "ano": 2026,
+    "ug": "040E0800001",
+    "ug_nome": "Taxa de Administração",
+    "secao": "despesas",
+    "mes_num": 11,
+    "mes": "Nov",
+    "competencia": "Nov/2026",
+    "valor_1_mi": 3.0966,
+    "valor_2_mi": 1.5315,
+    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/joao-neiva/previdencia/despesas/040E0800001"
+  },
+  {
+    "codigo_ibge": "3203130",
+    "ente": "João Neiva",
+    "tipo": "Município",
+    "ano": 2026,
+    "ug": "040E0800001",
+    "ug_nome": "Taxa de Administração",
     "secao": "despesas_resumo",
     "mes_num": null,
     "mes": "",
@@ -68491,7 +68326,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/joao-neiva/previdencia/despesas/040E0800001",
-    "endpoints_capturados": 4,
+    "endpoints_capturados": 13,
     "resumo_quadros": "Receitas próprias do Município em destaque : Aposentadorias : 13,17M : Pensões : 1,19M : Outros benefícios previdenciários : 0,00"
   },
   {
@@ -68673,7 +68508,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/joao-neiva/previdencia/receitas/040E0800001",
-    "endpoints_capturados": 10,
+    "endpoints_capturados": 14,
     "resumo_quadros": "Receitas próprias do Município em destaque : Servidor : 1,99M : Aporte Atuarial : 7,35M : Compensação Previdenciária : 1,61M : Rendimentos de Aplicações : 6,77M : Patronal : 3,12M : Parcelamentos : 0,00"
   },
   {
@@ -68690,7 +68525,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/joao-neiva/previdencia/resultadoAtuarial/040E0800001",
-    "endpoints_capturados": 6,
+    "endpoints_capturados": 10,
     "resumo_quadros": ""
   },
   {
@@ -71406,7 +71241,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/linhares/previdencia/resultadoAtuarial/042E0900001",
-    "endpoints_capturados": 6,
+    "endpoints_capturados": 11,
     "resumo_quadros": ""
   },
   {
@@ -77526,7 +77361,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/mimoso-do-sul/previdencia/despesas/047E0900001",
-    "endpoints_capturados": 6,
+    "endpoints_capturados": 11,
     "resumo_quadros": "Receitas próprias do Município em destaque : Aposentadorias : 11,84M : Pensões : 2,45M : Outros benefícios previdenciários : 0,00"
   },
   {
@@ -77725,7 +77560,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/mimoso-do-sul/previdencia/resultadoAtuarial/047E0900001",
-    "endpoints_capturados": 9,
+    "endpoints_capturados": 12,
     "resumo_quadros": ""
   },
   {
@@ -80407,7 +80242,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/pedro-canario/previdencia/despesas/054E0800001",
-    "endpoints_capturados": 13,
+    "endpoints_capturados": 10,
     "resumo_quadros": "Receitas próprias do Município em destaque : Aposentadorias : 8,33M : Pensões : 980,48K : Outros benefícios previdenciários : 0,00"
   },
   {
@@ -80589,7 +80424,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/pedro-canario/previdencia/receitas/054E0800001",
-    "endpoints_capturados": 14,
+    "endpoints_capturados": 9,
     "resumo_quadros": "Receitas próprias do Município em destaque : Servidor : 2,12M : Aporte Atuarial : 1,95M : Compensação Previdenciária : 344,43K : Rendimentos de Aplicações : 0,00 : Patronal : 2,99M : Parcelamentos : 198,69K"
   },
   {
@@ -83650,7 +83485,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/rio-bananal/previdencia/receitas/059E0800001",
-    "endpoints_capturados": 13,
+    "endpoints_capturados": 14,
     "resumo_quadros": "Receitas próprias do Município em destaque : Servidor : 3,14M : Aporte Atuarial : 4,02M : Compensação Previdenciária : 287,58K : Rendimentos de Aplicações : 23,44M : Patronal : 3,86M : Parcelamentos : 0,00"
   },
   {
@@ -86726,7 +86561,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/rio-novo-do-sul/previdencia/despesas/060E0800001",
-    "endpoints_capturados": 13,
+    "endpoints_capturados": 10,
     "resumo_quadros": "Receitas próprias do Município em destaque : Aposentadorias : 0,00 : Pensões : 0,00 : Outros benefícios previdenciários : 0,00"
   },
   {
@@ -86908,7 +86743,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/rio-novo-do-sul/previdencia/receitas/060E0800001",
-    "endpoints_capturados": 8,
+    "endpoints_capturados": 14,
     "resumo_quadros": "Receitas próprias do Município em destaque : Servidor : 0,00 : Aporte Atuarial : 0,00 : Compensação Previdenciária : 0,00 : Rendimentos de Aplicações : 0,00 : Patronal : 0,00 : Parcelamentos : 0,00"
   },
   {
@@ -86925,7 +86760,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/rio-novo-do-sul/previdencia/resultadoAtuarial/060E0800001",
-    "endpoints_capturados": 1,
+    "endpoints_capturados": 10,
     "resumo_quadros": ""
   },
   {
@@ -89806,7 +89641,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/santa-leopoldina/previdencia/resultadoAtuarial/061E0800001",
-    "endpoints_capturados": 10,
+    "endpoints_capturados": 1,
     "resumo_quadros": ""
   },
   {
@@ -93047,7 +92882,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/santa-maria-de-jetiba/previdencia/receitas/062E0800001",
-    "endpoints_capturados": 9,
+    "endpoints_capturados": 12,
     "resumo_quadros": "Receitas próprias do Município em destaque : Servidor : 6,92M : Aporte Atuarial : 5,64M : Compensação Previdenciária : 185,05K : Rendimentos de Aplicações : 19,53M : Patronal : 8,31M : Parcelamentos : 0,00"
   },
   {
@@ -93064,7 +92899,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/santa-maria-de-jetiba/previdencia/resultadoAtuarial/062E0800001",
-    "endpoints_capturados": 1,
+    "endpoints_capturados": 10,
     "resumo_quadros": ""
   },
   {
@@ -95756,6 +95591,171 @@
     "ano": 2026,
     "ug": "065E0800001",
     "ug_nome": "Taxa de Administração",
+    "secao": "receitas",
+    "mes_num": 1,
+    "mes": "Jan",
+    "competencia": "Jan/2026",
+    "valor_1_mi": 3.4873,
+    "valor_2_mi": 24.5998,
+    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/sao-gabriel-da-palha/previdencia/receitas/065E0800001"
+  },
+  {
+    "codigo_ibge": "3204708",
+    "ente": "São Gabriel da Palha",
+    "tipo": "Município",
+    "ano": 2026,
+    "ug": "065E0800001",
+    "ug_nome": "Taxa de Administração",
+    "secao": "receitas",
+    "mes_num": 2,
+    "mes": "Fev",
+    "competencia": "Fev/2026",
+    "valor_1_mi": 1.9297,
+    "valor_2_mi": 0.03,
+    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/sao-gabriel-da-palha/previdencia/receitas/065E0800001"
+  },
+  {
+    "codigo_ibge": "3204708",
+    "ente": "São Gabriel da Palha",
+    "tipo": "Município",
+    "ano": 2026,
+    "ug": "065E0800001",
+    "ug_nome": "Taxa de Administração",
+    "secao": "receitas",
+    "mes_num": 3,
+    "mes": "Mar",
+    "competencia": "Mar/2026",
+    "valor_1_mi": 5.0912,
+    "valor_2_mi": 0.1241,
+    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/sao-gabriel-da-palha/previdencia/receitas/065E0800001"
+  },
+  {
+    "codigo_ibge": "3204708",
+    "ente": "São Gabriel da Palha",
+    "tipo": "Município",
+    "ano": 2026,
+    "ug": "065E0800001",
+    "ug_nome": "Taxa de Administração",
+    "secao": "receitas",
+    "mes_num": 4,
+    "mes": "Abr",
+    "competencia": "Abr/2026",
+    "valor_1_mi": 2.8988,
+    "valor_2_mi": 0.1029,
+    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/sao-gabriel-da-palha/previdencia/receitas/065E0800001"
+  },
+  {
+    "codigo_ibge": "3204708",
+    "ente": "São Gabriel da Palha",
+    "tipo": "Município",
+    "ano": 2026,
+    "ug": "065E0800001",
+    "ug_nome": "Taxa de Administração",
+    "secao": "receitas",
+    "mes_num": 5,
+    "mes": "Mai",
+    "competencia": "Mai/2026",
+    "valor_1_mi": 2.7282,
+    "valor_2_mi": 0.0238,
+    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/sao-gabriel-da-palha/previdencia/receitas/065E0800001"
+  },
+  {
+    "codigo_ibge": "3204708",
+    "ente": "São Gabriel da Palha",
+    "tipo": "Município",
+    "ano": 2026,
+    "ug": "065E0800001",
+    "ug_nome": "Taxa de Administração",
+    "secao": "receitas",
+    "mes_num": 6,
+    "mes": "Jun",
+    "competencia": "Jun/2026",
+    "valor_1_mi": 2.9191,
+    "valor_2_mi": 0.0007,
+    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/sao-gabriel-da-palha/previdencia/receitas/065E0800001"
+  },
+  {
+    "codigo_ibge": "3204708",
+    "ente": "São Gabriel da Palha",
+    "tipo": "Município",
+    "ano": 2026,
+    "ug": "065E0800001",
+    "ug_nome": "Taxa de Administração",
+    "secao": "receitas",
+    "mes_num": 7,
+    "mes": "Jul",
+    "competencia": "Jul/2026",
+    "valor_1_mi": 2.6387,
+    "valor_2_mi": 0.0,
+    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/sao-gabriel-da-palha/previdencia/receitas/065E0800001"
+  },
+  {
+    "codigo_ibge": "3204708",
+    "ente": "São Gabriel da Palha",
+    "tipo": "Município",
+    "ano": 2026,
+    "ug": "065E0800001",
+    "ug_nome": "Taxa de Administração",
+    "secao": "receitas",
+    "mes_num": 8,
+    "mes": "Ago",
+    "competencia": "Ago/2026",
+    "valor_1_mi": 2.7428,
+    "valor_2_mi": 8.0114,
+    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/sao-gabriel-da-palha/previdencia/receitas/065E0800001"
+  },
+  {
+    "codigo_ibge": "3204708",
+    "ente": "São Gabriel da Palha",
+    "tipo": "Município",
+    "ano": 2026,
+    "ug": "065E0800001",
+    "ug_nome": "Taxa de Administração",
+    "secao": "receitas",
+    "mes_num": 9,
+    "mes": "Set",
+    "competencia": "Set/2026",
+    "valor_1_mi": 2.7745,
+    "valor_2_mi": 0.0038,
+    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/sao-gabriel-da-palha/previdencia/receitas/065E0800001"
+  },
+  {
+    "codigo_ibge": "3204708",
+    "ente": "São Gabriel da Palha",
+    "tipo": "Município",
+    "ano": 2026,
+    "ug": "065E0800001",
+    "ug_nome": "Taxa de Administração",
+    "secao": "receitas",
+    "mes_num": 10,
+    "mes": "Out",
+    "competencia": "Out/2026",
+    "valor_1_mi": 2.5883,
+    "valor_2_mi": 0.0094,
+    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/sao-gabriel-da-palha/previdencia/receitas/065E0800001"
+  },
+  {
+    "codigo_ibge": "3204708",
+    "ente": "São Gabriel da Palha",
+    "tipo": "Município",
+    "ano": 2026,
+    "ug": "065E0800001",
+    "ug_nome": "Taxa de Administração",
+    "secao": "receitas",
+    "mes_num": 11,
+    "mes": "Nov",
+    "competencia": "Nov/2026",
+    "valor_1_mi": 3.0058,
+    "valor_2_mi": 0.0008,
+    "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/sao-gabriel-da-palha/previdencia/receitas/065E0800001"
+  },
+  {
+    "codigo_ibge": "3204708",
+    "ente": "São Gabriel da Palha",
+    "tipo": "Município",
+    "ano": 2026,
+    "ug": "065E0800001",
+    "ug_nome": "Taxa de Administração",
     "secao": "receitas_resumo",
     "mes_num": null,
     "mes": "",
@@ -95763,8 +95763,8 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/sao-gabriel-da-palha/previdencia/receitas/065E0800001",
-    "endpoints_capturados": 3,
-    "resumo_quadros": "Receitas próprias do Município em destaque : Obtendo os dados..."
+    "endpoints_capturados": 14,
+    "resumo_quadros": "Receitas próprias do Município em destaque : Servidor : 4,70M : Aporte Atuarial : 0,00 : Compensação Previdenciária : 1,64M : Rendimentos de Aplicações : 10,43M : Patronal : 0,00 : Parcelamentos : 6,57M"
   },
   {
     "codigo_ibge": "3204708",
@@ -98445,7 +98445,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/sao-jose-do-calcado/previdencia/despesas/066E0800001",
-    "endpoints_capturados": 13,
+    "endpoints_capturados": 12,
     "resumo_quadros": "Receitas próprias do Município em destaque : Aposentadorias : 0,00 : Pensões : 0,00 : Outros benefícios previdenciários : 0,00"
   },
   {
@@ -98644,7 +98644,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/sao-jose-do-calcado/previdencia/resultadoAtuarial/066E0800001",
-    "endpoints_capturados": 10,
+    "endpoints_capturados": 4,
     "resumo_quadros": ""
   },
   {
@@ -107842,7 +107842,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/vargem-alta/previdencia/despesas/071E0800001",
-    "endpoints_capturados": 12,
+    "endpoints_capturados": 6,
     "resumo_quadros": "Receitas próprias do Município em destaque : Aposentadorias : 8,57M : Pensões : 1,13M : Outros benefícios previdenciários : 0,00"
   },
   {
@@ -108041,7 +108041,7 @@
     "valor_1_mi": null,
     "valor_2_mi": null,
     "url_fonte": "https://paineldecontrole.tcees.tc.br/municipio/2026/vargem-alta/previdencia/resultadoAtuarial/071E0800001",
-    "endpoints_capturados": 10,
+    "endpoints_capturados": 7,
     "resumo_quadros": ""
   },
   {
