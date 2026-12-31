@@ -5522,60 +5522,6 @@
 3200904,Barra de São Francisco,Município,2026,funcao_destaque,,,Previdência Social,,27.3006
 3200904,Barra de São Francisco,Município,2026,funcao_destaque,,,Urbanismo,,18.5329
 3200904,Barra de São Francisco,Município,2026,funcao_destaque,,,Outras Despesas,,38.1457
-3200904,Barra de São Francisco,Município,2026,funcao_completa,09,,PREVIDÊNCIA SOCIAL,,27.3006
-3200904,Barra de São Francisco,Município,2026,subfuncao,09,09272,PREVIDÊNCIA SOCIAL,PREVIDÊNCIA DO REGIME ESTATUTÁRIO,27.3006
-3200904,Barra de São Francisco,Município,2026,funcao_completa,08,,ASSISTÊNCIA SOCIAL,,5.0717
-3200904,Barra de São Francisco,Município,2026,subfuncao,08,08122,ASSISTÊNCIA SOCIAL,ADMINISTRAÇÃO GERAL,1.7135
-3200904,Barra de São Francisco,Município,2026,subfuncao,08,08241,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA À PESSOA IDOSA,0.7997
-3200904,Barra de São Francisco,Município,2026,subfuncao,08,08242,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA À PESSOA COM DEFICIÊNCIA,0.7478
-3200904,Barra de São Francisco,Município,2026,subfuncao,08,08244,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA COMUNITÁRIA,1.1308
-3200904,Barra de São Francisco,Município,2026,subfuncao,08,08243,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA À CRIANÇA E AO ADOLESCENTE,0.6798
-3200904,Barra de São Francisco,Município,2026,funcao_completa,20,,AGRICULTURA,,2.9833
-3200904,Barra de São Francisco,Município,2026,subfuncao,20,20122,AGRICULTURA,ADMINISTRAÇÃO GERAL,2.8708
-3200904,Barra de São Francisco,Município,2026,subfuncao,20,20606,AGRICULTURA,EXTENSÃO RURAL,0.1125
-3200904,Barra de São Francisco,Município,2026,funcao_completa,16,,HABITAÇÃO,,1.8917
-3200904,Barra de São Francisco,Município,2026,subfuncao,16,16122,HABITAÇÃO,ADMINISTRAÇÃO GERAL,0.4895
-3200904,Barra de São Francisco,Município,2026,subfuncao,16,16482,HABITAÇÃO,HABITAÇÃO URBANA,1.4022
-3200904,Barra de São Francisco,Município,2026,funcao_completa,04,,ADMINISTRAÇÃO,,59.8119
-3200904,Barra de São Francisco,Município,2026,subfuncao,04,04123,ADMINISTRAÇÃO,ADMINISTRAÇÃO FINANCEIRA,11.9286
-3200904,Barra de São Francisco,Município,2026,subfuncao,04,04121,ADMINISTRAÇÃO,PLANEJAMENTO E ORÇAMENTO,0.9902
-3200904,Barra de São Francisco,Município,2026,subfuncao,04,04124,ADMINISTRAÇÃO,CONTROLE INTERNO,0.4997
-3200904,Barra de São Francisco,Município,2026,subfuncao,04,04122,ADMINISTRAÇÃO,ADMINISTRAÇÃO GERAL,45.4237
-3200904,Barra de São Francisco,Município,2026,subfuncao,04,04422,ADMINISTRAÇÃO,"DIREITOS INDIVIDUAIS, COLETIVOS E DIFUSOS",0.902
-3200904,Barra de São Francisco,Município,2026,subfuncao,04,04243,ADMINISTRAÇÃO,ASSISTÊNCIA À CRIANÇA E AO ADOLESCENTE,0.0678
-3200904,Barra de São Francisco,Município,2026,funcao_completa,10,,SAÚDE,,47.0062
-3200904,Barra de São Francisco,Município,2026,subfuncao,10,10304,SAÚDE,VIGILÂNCIA SANITÁRIA,0.2275
-3200904,Barra de São Francisco,Município,2026,subfuncao,10,10305,SAÚDE,VIGILÂNCIA EPIDEMIOLÓGICA,1.2483
-3200904,Barra de São Francisco,Município,2026,subfuncao,10,10301,SAÚDE,ATENÇÃO BÁSICA,42.4938
-3200904,Barra de São Francisco,Município,2026,subfuncao,10,10302,SAÚDE,ASSISTÊNCIA HOSPITALAR E AMBULATORIAL,3.0366
-3200904,Barra de São Francisco,Município,2026,funcao_completa,18,,GESTÃO AMBIENTAL,,2.2704
-3200904,Barra de São Francisco,Município,2026,subfuncao,18,18541,GESTÃO AMBIENTAL,PRESERVAÇÃO E CONSERVAÇÃO AMBIENTAL,0.0034
-3200904,Barra de São Francisco,Município,2026,subfuncao,18,18122,GESTÃO AMBIENTAL,ADMINISTRAÇÃO GERAL,2.267
-3200904,Barra de São Francisco,Município,2026,funcao_completa,17,,SANEAMENTO,,0.088
-3200904,Barra de São Francisco,Município,2026,subfuncao,17,17512,SANEAMENTO,SANEAMENTO BÁSICO URBANO,0.088
-3200904,Barra de São Francisco,Município,2026,funcao_completa,13,,CULTURA,,3.0754
-3200904,Barra de São Francisco,Município,2026,subfuncao,13,13392,CULTURA,DIFUSÃO CULTURAL,3.0754
-3200904,Barra de São Francisco,Município,2026,funcao_completa,03,,ESSENCIAL À JUSTIÇA,,5.7917
-3200904,Barra de São Francisco,Município,2026,subfuncao,03,03092,ESSENCIAL À JUSTIÇA,REPRESENTAÇÃO JUDICIAL E EXTRAJUDICIAL,5.7917
-3200904,Barra de São Francisco,Município,2026,funcao_completa,15,,URBANISMO,,18.5329
-3200904,Barra de São Francisco,Município,2026,subfuncao,15,15512,URBANISMO,SANEAMENTO BÁSICO URBANO,0.3405
-3200904,Barra de São Francisco,Município,2026,subfuncao,15,15452,URBANISMO,SERVIÇOS URBANOS,4.8635
-3200904,Barra de São Francisco,Município,2026,subfuncao,15,15451,URBANISMO,INFRA-ESTRUTURA URBANA,13.3288
-3200904,Barra de São Francisco,Município,2026,funcao_completa,01,,LEGISLATIVA,,8.2116
-3200904,Barra de São Francisco,Município,2026,subfuncao,01,01031,LEGISLATIVA,AÇÃO LEGISLATIVA,8.2116
-3200904,Barra de São Francisco,Município,2026,funcao_completa,26,,TRANSPORTE,,4.6132
-3200904,Barra de São Francisco,Município,2026,subfuncao,26,26782,TRANSPORTE,TRANSPORTE RODOVIÁRIO,2.5292
-3200904,Barra de São Francisco,Município,2026,subfuncao,26,26122,TRANSPORTE,ADMINISTRAÇÃO GERAL,2.0841
-3200904,Barra de São Francisco,Município,2026,funcao_completa,23,,COMÉRCIO E SERVIÇOS,,0.9975
-3200904,Barra de São Francisco,Município,2026,subfuncao,23,23392,COMÉRCIO E SERVIÇOS,DIFUSÃO CULTURAL,0.9975
-3200904,Barra de São Francisco,Município,2026,funcao_completa,27,,DESPORTO E LAZER,,3.1513
-3200904,Barra de São Francisco,Município,2026,subfuncao,27,27812,DESPORTO E LAZER,DESPORTO COMUNITÁRIO,3.1513
-3200904,Barra de São Francisco,Município,2026,funcao_completa,12,,EDUCAÇÃO,,79.0717
-3200904,Barra de São Francisco,Município,2026,subfuncao,12,12122,EDUCAÇÃO,ADMINISTRAÇÃO GERAL,6.3491
-3200904,Barra de São Francisco,Município,2026,subfuncao,12,12364,EDUCAÇÃO,ENSINO SUPERIOR,0.6553
-3200904,Barra de São Francisco,Município,2026,subfuncao,12,12367,EDUCAÇÃO,EDUCAÇÃO ESPECIAL,1.4803
-3200904,Barra de São Francisco,Município,2026,subfuncao,12,12365,EDUCAÇÃO,EDUCAÇÃO INFANTIL,19.2731
-3200904,Barra de São Francisco,Município,2026,subfuncao,12,12361,EDUCAÇÃO,ENSINO FUNDAMENTAL,51.314
 3201001,Boa Esperança,Município,2019,funcao_destaque,,,Educação,,14.1711
 3201001,Boa Esperança,Município,2019,funcao_destaque,,,Saúde,,10.3004
 3201001,Boa Esperança,Município,2019,funcao_destaque,,,Urbanismo,,7.6471
@@ -26211,6 +26157,54 @@
 3204104,Pinheiros,Município,2026,funcao_destaque,,,Urbanismo,,22.4361
 3204104,Pinheiros,Município,2026,funcao_destaque,,,Assistência Social,,7.011
 3204104,Pinheiros,Município,2026,funcao_destaque,,,Outras Despesas,,17.2384
+3204104,Pinheiros,Município,2026,funcao_completa,08,,ASSISTÊNCIA SOCIAL,,7.011
+3204104,Pinheiros,Município,2026,subfuncao,08,08122,ASSISTÊNCIA SOCIAL,ADMINISTRAÇÃO GERAL,1.7279
+3204104,Pinheiros,Município,2026,subfuncao,08,08241,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA À PESSOA IDOSA,1.3851
+3204104,Pinheiros,Município,2026,subfuncao,08,08242,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA À PESSOA COM DEFICIÊNCIA,0.0631
+3204104,Pinheiros,Município,2026,subfuncao,08,08244,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA COMUNITÁRIA,2.6626
+3204104,Pinheiros,Município,2026,subfuncao,08,08243,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA À CRIANÇA E AO ADOLESCENTE,1.1722
+3204104,Pinheiros,Município,2026,funcao_completa,20,,AGRICULTURA,,5.5854
+3204104,Pinheiros,Município,2026,subfuncao,20,20605,AGRICULTURA,ABASTECIMENTO,5.3632
+3204104,Pinheiros,Município,2026,subfuncao,20,20122,AGRICULTURA,ADMINISTRAÇÃO GERAL,0.2223
+3204104,Pinheiros,Município,2026,funcao_completa,04,,ADMINISTRAÇÃO,,30.6377
+3204104,Pinheiros,Município,2026,subfuncao,04,04123,ADMINISTRAÇÃO,ADMINISTRAÇÃO FINANCEIRA,7.2487
+3204104,Pinheiros,Município,2026,subfuncao,04,04121,ADMINISTRAÇÃO,PLANEJAMENTO E ORÇAMENTO,5.6993
+3204104,Pinheiros,Município,2026,subfuncao,04,04122,ADMINISTRAÇÃO,ADMINISTRAÇÃO GERAL,16.4152
+3204104,Pinheiros,Município,2026,subfuncao,04,04129,ADMINISTRAÇÃO,ADMINISTRAÇÃO DE RECEITAS,1.2746
+3204104,Pinheiros,Município,2026,funcao_completa,10,,SAÚDE,,40.9908
+3204104,Pinheiros,Município,2026,subfuncao,10,10122,SAÚDE,ADMINISTRAÇÃO GERAL,15.6022
+3204104,Pinheiros,Município,2026,subfuncao,10,10304,SAÚDE,VIGILÂNCIA SANITÁRIA,0.3143
+3204104,Pinheiros,Município,2026,subfuncao,10,10305,SAÚDE,VIGILÂNCIA EPIDEMIOLÓGICA,0.8586
+3204104,Pinheiros,Município,2026,subfuncao,10,10301,SAÚDE,ATENÇÃO BÁSICA,13.4409
+3204104,Pinheiros,Município,2026,subfuncao,10,10302,SAÚDE,ASSISTÊNCIA HOSPITALAR E AMBULATORIAL,9.5613
+3204104,Pinheiros,Município,2026,subfuncao,10,10303,SAÚDE,SUPORTE PROFILÁTICO E TERAPÊUTICO,1.2136
+3204104,Pinheiros,Município,2026,funcao_completa,18,,GESTÃO AMBIENTAL,,0.3587
+3204104,Pinheiros,Município,2026,subfuncao,18,18541,GESTÃO AMBIENTAL,PRESERVAÇÃO E CONSERVAÇÃO AMBIENTAL,0.0012
+3204104,Pinheiros,Município,2026,subfuncao,18,18544,GESTÃO AMBIENTAL,RECURSOS HÍDRICOS,0.25
+3204104,Pinheiros,Município,2026,subfuncao,18,18122,GESTÃO AMBIENTAL,ADMINISTRAÇÃO GERAL,0.1075
+3204104,Pinheiros,Município,2026,funcao_completa,17,,SANEAMENTO,,0.1303
+3204104,Pinheiros,Município,2026,subfuncao,17,17512,SANEAMENTO,SANEAMENTO BÁSICO URBANO,0.1303
+3204104,Pinheiros,Município,2026,funcao_completa,13,,CULTURA,,4.5939
+3204104,Pinheiros,Município,2026,subfuncao,13,13122,CULTURA,ADMINISTRAÇÃO GERAL,4.3924
+3204104,Pinheiros,Município,2026,subfuncao,13,13392,CULTURA,DIFUSÃO CULTURAL,0.2015
+3204104,Pinheiros,Município,2026,funcao_completa,15,,URBANISMO,,22.4361
+3204104,Pinheiros,Município,2026,subfuncao,15,15813,URBANISMO,LAZER,2.7878
+3204104,Pinheiros,Município,2026,subfuncao,15,15451,URBANISMO,INFRA-ESTRUTURA URBANA,19.6468
+3204104,Pinheiros,Município,2026,subfuncao,15,15606,URBANISMO,EXTENSÃO RURAL,0.0015
+3204104,Pinheiros,Município,2026,funcao_completa,01,,LEGISLATIVA,,4.7369
+3204104,Pinheiros,Município,2026,subfuncao,01,01031,LEGISLATIVA,AÇÃO LEGISLATIVA,4.7369
+3204104,Pinheiros,Município,2026,funcao_completa,27,,DESPORTO E LAZER,,1.8331
+3204104,Pinheiros,Município,2026,subfuncao,27,27813,DESPORTO E LAZER,LAZER,1.6807
+3204104,Pinheiros,Município,2026,subfuncao,27,27122,DESPORTO E LAZER,ADMINISTRAÇÃO GERAL,0.1525
+3204104,Pinheiros,Município,2026,funcao_completa,12,,EDUCAÇÃO,,65.3782
+3204104,Pinheiros,Município,2026,subfuncao,12,12122,EDUCAÇÃO,ADMINISTRAÇÃO GERAL,21.096
+3204104,Pinheiros,Município,2026,subfuncao,12,12364,EDUCAÇÃO,ENSINO SUPERIOR,0.1236
+3204104,Pinheiros,Município,2026,subfuncao,12,12367,EDUCAÇÃO,EDUCAÇÃO ESPECIAL,0.0235
+3204104,Pinheiros,Município,2026,subfuncao,12,12362,EDUCAÇÃO,ENSINO MÉDIO,0.2506
+3204104,Pinheiros,Município,2026,subfuncao,12,12306,EDUCAÇÃO,ALIMENTAÇÃO E NUTRIÇÃO,2.752
+3204104,Pinheiros,Município,2026,subfuncao,12,12365,EDUCAÇÃO,EDUCAÇÃO INFANTIL,13.7958
+3204104,Pinheiros,Município,2026,subfuncao,12,12361,EDUCAÇÃO,ENSINO FUNDAMENTAL,27.2911
+3204104,Pinheiros,Município,2026,subfuncao,12,12366,EDUCAÇÃO,EDUCAÇÃO DE JOVENS E ADULTOS,0.0455
 3204203,Piúma,Município,2019,funcao_destaque,,,Educação,,27.2763
 3204203,Piúma,Município,2019,funcao_destaque,,,Saúde,,15.6533
 3204203,Piúma,Município,2019,funcao_destaque,,,Administração,,11.1174
@@ -31777,71 +31771,6 @@
 3204906,São Mateus,Município,2026,funcao_destaque,,,Administração,,51.6817
 3204906,São Mateus,Município,2026,funcao_destaque,,,Saneamento,,25.6548
 3204906,São Mateus,Município,2026,funcao_destaque,,,Outras Despesas,,125.8536
-3204906,São Mateus,Município,2026,funcao_completa,09,,PREVIDÊNCIA SOCIAL,,5.9432
-3204906,São Mateus,Município,2026,subfuncao,09,09272,PREVIDÊNCIA SOCIAL,PREVIDÊNCIA DO REGIME ESTATUTÁRIO,5.9185
-3204906,São Mateus,Município,2026,subfuncao,09,09122,PREVIDÊNCIA SOCIAL,ADMINISTRAÇÃO GERAL,0.0247
-3204906,São Mateus,Município,2026,funcao_completa,28,,ENCARGOS ESPECIAIS,,22.4325
-3204906,São Mateus,Município,2026,subfuncao,28,28846,ENCARGOS ESPECIAIS,OUTROS ENCARGOS ESPECIAIS,17.8778
-3204906,São Mateus,Município,2026,subfuncao,28,28843,ENCARGOS ESPECIAIS,SERVIÇO DA DÍVIDA INTERNA,4.5547
-3204906,São Mateus,Município,2026,funcao_completa,08,,ASSISTÊNCIA SOCIAL,,13.1561
-3204906,São Mateus,Município,2026,subfuncao,08,08122,ASSISTÊNCIA SOCIAL,ADMINISTRAÇÃO GERAL,2.3033
-3204906,São Mateus,Município,2026,subfuncao,08,08244,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA COMUNITÁRIA,9.9509
-3204906,São Mateus,Município,2026,subfuncao,08,08243,ASSISTÊNCIA SOCIAL,ASSISTÊNCIA À CRIANÇA E AO ADOLESCENTE,0.8844
-3204906,São Mateus,Município,2026,subfuncao,08,08131,ASSISTÊNCIA SOCIAL,COMUNICAÇÃO SOCIAL,0.0175
-3204906,São Mateus,Município,2026,funcao_completa,20,,AGRICULTURA,,14.6903
-3204906,São Mateus,Município,2026,subfuncao,20,20605,AGRICULTURA,ABASTECIMENTO,3.3308
-3204906,São Mateus,Município,2026,subfuncao,20,20122,AGRICULTURA,ADMINISTRAÇÃO GERAL,2.0909
-3204906,São Mateus,Município,2026,subfuncao,20,20606,AGRICULTURA,EXTENSÃO RURAL,9.2687
-3204906,São Mateus,Município,2026,funcao_completa,04,,ADMINISTRAÇÃO,,51.6817
-3204906,São Mateus,Município,2026,subfuncao,04,04126,ADMINISTRAÇÃO,TECNOLOGIA DA INFORMAÇÃO,0.9002
-3204906,São Mateus,Município,2026,subfuncao,04,04123,ADMINISTRAÇÃO,ADMINISTRAÇÃO FINANCEIRA,7.4844
-3204906,São Mateus,Município,2026,subfuncao,04,04121,ADMINISTRAÇÃO,PLANEJAMENTO E ORÇAMENTO,1.1611
-3204906,São Mateus,Município,2026,subfuncao,04,04124,ADMINISTRAÇÃO,CONTROLE INTERNO,0.9545
-3204906,São Mateus,Município,2026,subfuncao,04,04131,ADMINISTRAÇÃO,COMUNICAÇÃO SOCIAL,3.8488
-3204906,São Mateus,Município,2026,subfuncao,04,04122,ADMINISTRAÇÃO,ADMINISTRAÇÃO GERAL,35.4727
-3204906,São Mateus,Município,2026,subfuncao,04,04125,ADMINISTRAÇÃO,NORMATIZAÇÃO E FISCALIZAÇÃO,0.8656
-3204906,São Mateus,Município,2026,subfuncao,04,04128,ADMINISTRAÇÃO,FORMAÇÃO DE RECURSOS HUMANOS,0.0015
-3204906,São Mateus,Município,2026,subfuncao,04,04127,ADMINISTRAÇÃO,ORDENAMENTO TERRITORIAL,0.9929
-3204906,São Mateus,Município,2026,funcao_completa,10,,SAÚDE,,105.0779
-3204906,São Mateus,Município,2026,subfuncao,10,10122,SAÚDE,ADMINISTRAÇÃO GERAL,6.2127
-3204906,São Mateus,Município,2026,subfuncao,10,10304,SAÚDE,VIGILÂNCIA SANITÁRIA,1.7268
-3204906,São Mateus,Município,2026,subfuncao,10,10305,SAÚDE,VIGILÂNCIA EPIDEMIOLÓGICA,6.2528
-3204906,São Mateus,Município,2026,subfuncao,10,10301,SAÚDE,ATENÇÃO BÁSICA,32.7394
-3204906,São Mateus,Município,2026,subfuncao,10,10302,SAÚDE,ASSISTÊNCIA HOSPITALAR E AMBULATORIAL,54.3811
-3204906,São Mateus,Município,2026,subfuncao,10,10303,SAÚDE,SUPORTE PROFILÁTICO E TERAPÊUTICO,3.7651
-3204906,São Mateus,Município,2026,funcao_completa,18,,GESTÃO AMBIENTAL,,0.1199
-3204906,São Mateus,Município,2026,subfuncao,18,18542,GESTÃO AMBIENTAL,CONTROLE AMBIENTAL,0.1199
-3204906,São Mateus,Município,2026,funcao_completa,17,,SANEAMENTO,,25.6548
-3204906,São Mateus,Município,2026,subfuncao,17,17512,SANEAMENTO,SANEAMENTO BÁSICO URBANO,25.6548
-3204906,São Mateus,Município,2026,funcao_completa,13,,CULTURA,,7.1056
-3204906,São Mateus,Município,2026,subfuncao,13,13392,CULTURA,DIFUSÃO CULTURAL,6.8674
-3204906,São Mateus,Município,2026,subfuncao,13,13391,CULTURA,"PATRIMÔNIO HISTÓRICO, ARTÍSTICO E ARQUEOLÓGICO",0.2381
-3204906,São Mateus,Município,2026,funcao_completa,06,,SEGURANÇA PÚBLICA,,16.8009
-3204906,São Mateus,Município,2026,subfuncao,06,06182,SEGURANÇA PÚBLICA,DEFESA CIVIL,6.3037
-3204906,São Mateus,Município,2026,subfuncao,06,06512,SEGURANÇA PÚBLICA,SANEAMENTO BÁSICO URBANO,0.44
-3204906,São Mateus,Município,2026,subfuncao,06,06181,SEGURANÇA PÚBLICA,POLICIAMENTO,10.0572
-3204906,São Mateus,Município,2026,funcao_completa,15,,URBANISMO,,68.2539
-3204906,São Mateus,Município,2026,subfuncao,15,15452,URBANISMO,SERVIÇOS URBANOS,41.0003
-3204906,São Mateus,Município,2026,subfuncao,15,15451,URBANISMO,INFRA-ESTRUTURA URBANA,27.2536
-3204906,São Mateus,Município,2026,funcao_completa,03,,ESSENCIAL À JUSTIÇA,,3.4468
-3204906,São Mateus,Município,2026,subfuncao,03,03091,ESSENCIAL À JUSTIÇA,DEFESA DA ORDEM JURÍDICA,3.4468
-3204906,São Mateus,Município,2026,funcao_completa,01,,LEGISLATIVA,,17.9602
-3204906,São Mateus,Município,2026,subfuncao,01,01031,LEGISLATIVA,AÇÃO LEGISLATIVA,17.9602
-3204906,São Mateus,Município,2026,funcao_completa,26,,TRANSPORTE,,1.1208
-3204906,São Mateus,Município,2026,subfuncao,26,26782,TRANSPORTE,TRANSPORTE RODOVIÁRIO,1.113
-3204906,São Mateus,Município,2026,subfuncao,26,26781,TRANSPORTE,TRANSPORTE AÉREO,0.0077
-3204906,São Mateus,Município,2026,funcao_completa,23,,COMÉRCIO E SERVIÇOS,,18.9815
-3204906,São Mateus,Município,2026,subfuncao,23,23695,COMÉRCIO E SERVIÇOS,TURISMO,18.6204
-3204906,São Mateus,Município,2026,subfuncao,23,23122,COMÉRCIO E SERVIÇOS,ADMINISTRAÇÃO GERAL,0.3611
-3204906,São Mateus,Município,2026,funcao_completa,27,,DESPORTO E LAZER,,4.0959
-3204906,São Mateus,Município,2026,subfuncao,27,27813,DESPORTO E LAZER,LAZER,0.2368
-3204906,São Mateus,Município,2026,subfuncao,27,27812,DESPORTO E LAZER,DESPORTO COMUNITÁRIO,3.8591
-3204906,São Mateus,Município,2026,funcao_completa,12,,EDUCAÇÃO,,215.4205
-3204906,São Mateus,Município,2026,subfuncao,12,12122,EDUCAÇÃO,ADMINISTRAÇÃO GERAL,13.5444
-3204906,São Mateus,Município,2026,subfuncao,12,12367,EDUCAÇÃO,EDUCAÇÃO ESPECIAL,0.04
-3204906,São Mateus,Município,2026,subfuncao,12,12306,EDUCAÇÃO,ALIMENTAÇÃO E NUTRIÇÃO,21.8703
-3204906,São Mateus,Município,2026,subfuncao,12,12365,EDUCAÇÃO,EDUCAÇÃO INFANTIL,56.5948
-3204906,São Mateus,Município,2026,subfuncao,12,12361,EDUCAÇÃO,ENSINO FUNDAMENTAL,123.3709
 3204955,São Roque do Canaã,Município,2019,funcao_destaque,,,Educação,,9.406
 3204955,São Roque do Canaã,Município,2019,funcao_destaque,,,Saúde,,8.5046
 3204955,São Roque do Canaã,Município,2019,funcao_destaque,,,Urbanismo,,5.6071
